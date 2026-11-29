@@ -1232,5 +1232,47 @@ window.PCTT_DATA = [
     "contact": "Phòng Kinh tế, Hạ tầng và Đô thị; kế hoạch ghi 192 Thanh Đàm cho việc tổ dân phố nộp danh sách và kinh phí, chưa nêu số điện thoại.",
     "pdf": "assets/quy-pctt-2026/vinh-hung-226.pdf",
     "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/phamphananhthu/2026-11-27/vinh-hung.pdf"
+  },
+  {
+    "id": "thanh-tri",
+    "province": "Hà Nội",
+    "name": "Xã Thanh Trì",
+    "document": "Kế hoạch 304/KH-UBND",
+    "date": "09/07/2026",
+    "deadline": "Tổ chức kinh tế: tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026. Cán bộ, công chức, viên chức và người lao động thuộc cơ quan, đơn vị theo kế hoạch: trước 31/07/2026 (trang 4).",
+    "note": "Đã đọc đủ 6 trang PDF bản ký, đóng dấu do Thư Viện Pháp Luật công khai; chưa tìm được URL công bố khớp trên cổng UBND xã. Kế hoạch ghi tài khoản thu tại trang 5. Chứng từ ghi rõ đơn vị và năm nộp, sau đó gửi bản scan về Phòng Kinh tế xã qua email phongkinhtexathanhtri@gmail.com để theo dõi. Mốc 15/07/2026 là tổ dân phố/thôn hoàn thành thu và nộp về Phòng Kinh tế để xã chuyển Quỹ Thành phố; mốc 31/12 là báo cáo kết quả, không thay hạn nộp của doanh nghiệp. Phần đối tượng miễn đóng trong bản kế hoạch tháng 7 cần đối chiếu quy định hiện hành và hướng dẫn xã khi thực hiện.",
+    "accounts": [
+      {
+        "account": "3761.0.1146365.91049",
+        "payee": "Quỹ phòng chống thiên tai phòng Kinh tế xã Thanh Trì",
+        "bank": "Phòng giao dịch số 8 – Kho bạc Nhà nước Khu vực I",
+        "scope": "Cơ quan, đơn vị, doanh nghiệp và đối tượng thuộc Kế hoạch 304 của xã Thanh Trì; không áp dụng cho địa phương khác.",
+        "pages": "5"
+      }
+    ],
+    "contact": "Phòng Kinh tế xã Thanh Trì; email tiếp nhận bản scan chứng từ theo trang 5: phongkinhtexathanhtri@gmail.com.",
+    "pdf": "assets/quy-pctt-2026/thanh-tri-304.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/phamphananhthu/2026-11-27/304-KH-UBND.pdf"
+  },
+  {
+    "id": "quang-ngai-tra-giang",
+    "province": "Quảng Ngãi",
+    "name": "Xã Trà Giang",
+    "document": "Tin đôn đốc trên cổng xã, dẫn Công văn 2543/UBND ngày 03/09/2026",
+    "date": "05/11/2026 (ngày đăng tin)",
+    "deadline": "Tin đôn đốc đề nghị đơn vị, doanh nghiệp, hợp tác xã và các thôn chưa hoàn thành phấn đấu thu, nộp trước 10/11/2026. Mốc này đã qua; liên hệ xã để xác nhận tiến độ hiện hành. Bài chưa nêu hạn riêng xã chuyển tiền lên Quỹ tỉnh.",
+    "note": "Nguồn chính thức: Cổng thông tin UBND xã Trà Giang, bài đăng ngày 05/11/2026. Bài nêu tài khoản thu của xã, áp dụng cho các đơn vị thuộc phạm vi đôn đốc tại xã; không phải tài khoản dùng chung cho tỉnh Quảng Ngãi. Hiện có hướng dẫn trực tuyến, chưa có PDF Công văn 2543 đính kèm trong bài đã kiểm tra.",
+    "accounts": [
+      {
+        "account": "1059360395",
+        "payee": "Quỹ Phòng chống thiên tai xã Trà Giang",
+        "bank": "Vietcombank Quảng Ngãi",
+        "scope": "Cơ quan, đơn vị, trường học, doanh nghiệp, hợp tác xã và các thôn thuộc hướng dẫn thu Quỹ tại xã Trà Giang.",
+        "pages": ""
+      }
+    ],
+    "contact": "UBND xã Trà Giang; liên hệ cơ quan theo cổng xã: 0255.3856504; tragiang@quangngai.gov.vn (không phải kênh nộp chứng từ được bài đôn đốc chỉ định).",
+    "pdf": "",
+    "source": "https://tragiang.quangngai.gov.vn/tin-tuc/tin-tuc-tu-cac-don-vi/xa-tra-giang-don-doc-thu-nop-quy-phong-chong-thien-tai-nam-2026.html"
   }
 ];
