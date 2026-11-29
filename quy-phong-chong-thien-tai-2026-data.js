@@ -92,18 +92,33 @@ window.PCTT_DATA = [
   {
     "id": "nghia-do",
     "name": "Phường Nghĩa Đô",
-    "document": "Kế hoạch 176/KH-UBND",
-    "date": "08/05/2026",
-    "deadline": "Tổ chức kinh tế: tối thiểu 50% trước 31/07, phần còn lại trước 30/11/2026.",
-    "note": "Kế hoạch hướng dẫn chuyển vào tài khoản Quỹ của phường tại Kho bạc nhưng không ghi số tài khoản trong phần hướng dẫn. Liên hệ Phòng Kinh tế, Hạ tầng và Đô thị để xác nhận; gửi giấy nộp tiền sau khi nộp.",
+    "document": "Thông báo 890/TB-UBND; kèm Kế hoạch 176/KH-UBND để đối chiếu",
+    "date": "27/11/2026 (thông báo mới)",
+    "deadline": "Doanh nghiệp nộp trước 30/11/2026; người lao động nộp một lần theo kế hoạch phường.",
+    "note": "Đã đối chiếu bản ký Thông báo 890 ngày 27/11/2026. Tài khoản nhận tiền mới nêu tại trang 2 là 3761.0.1178838.91049, khác tài khoản trong kế hoạch cũ. Nội dung: tên doanh nghiệp – MST – đóng Quỹ PCTT năm 2026. Giữ kế hoạch cũ chỉ để tham khảo; dùng thông báo mới khi xác nhận thông tin nộp.",
     "account": "",
     "payee": "",
     "bank": "",
     "pages": "",
-    "contact": "",
-    "pdf": "assets/quy-pctt-2026/nghia-do.pdf",
+    "contact": "Vũ Thị Mai – 0969.326.691.",
+    "pdf": "assets/quy-pctt-2026/nghia-do-890.pdf",
     "province": "Hà Nội",
-    "source": "https://nghiado.hanoi.gov.vn/kinh-te-tai-chinh/ke-hoach-trien-khai-thu-quy-phong-chong-thien-tai-nam-2026-2816260511094809077.htm"
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-27/phuong-nghia-do.pdf",
+    "accounts": [
+      {
+        "account": "3761.0.1178838.91049",
+        "payee": "Phòng Hạ tầng – Đô thị và Môi trường phường Nghĩa Đô",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 9",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Nghĩa Đô theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "extraDocs": [
+      {
+        "label": "Kế hoạch 176 trước thông báo tháng 11 (tham khảo)",
+        "url": "assets/quy-pctt-2026/nghia-do.pdf"
+      }
+    ]
   },
   {
     "id": "thanh-xuan",
@@ -930,22 +945,28 @@ window.PCTT_DATA = [
     "id": "thanh-liet",
     "province": "Hà Nội",
     "name": "Phường Thanh Liệt",
-    "document": "Kế hoạch 143/KH-UBND",
-    "date": "29/04/2026",
+    "document": "Thông báo 771/TB-UBND – thay đổi tài khoản; kèm Kế hoạch 143",
+    "date": "25/11/2026 (thông báo mới)",
     "deadline": "Cá nhân: trước 31/07/2026. Tổ chức kinh tế: tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026. Tổ dân phố hoàn thành thu nộp về phường trước 30/06/2026 theo mục III.6.",
-    "note": "PDF ký, đóng dấu do Trường Mầm non Tân Triều đăng trong mục văn bản UBND phường Thanh Liệt. Chứng từ ghi rõ đơn vị và năm nộp Quỹ; gửi bản scan chứng từ đến phongkinhteketoan@gmail.com để tổng hợp (trang 6). Tài khoản được giữ nguyên theo trang 5–6, không sửa đầu 3722 thành 3761.",
+    "note": "Thông báo 771 ngày 25/11/2026 thay thông tin giao dịch từ ngày ký. Dùng tài khoản mới 3761.0.1178811.91049, tên Phòng Hạ tầng – Đô thị và Môi trường phường Thanh Liệt, PGD số 8 – KBNN Khu vực I. Kế hoạch 143 trước đây ghi đầu 3722, còn thông báo mới dẫn tài khoản cũ đầu 3761; không dùng các số cũ này để nộp. Ghi rõ tên đơn vị và năm nộp trên chứng từ; gửi bản scan theo địa chỉ email trong thông báo mới (ảnh email hơi mờ, cần xác nhận với phường trước khi gửi). Thông báo thay tài khoản không nêu thay đổi hạn nộp trong kế hoạch.",
     "accounts": [
       {
-        "account": "3722.0.1145874.91049",
-        "payee": "Quỹ phòng chống thiên tai Phòng Kinh tế, Hạ tầng và Đô thị phường Thanh Liệt",
-        "bank": "Kho bạc Nhà nước Khu vực I – PGD số 8",
-        "scope": "Cơ quan, đơn vị, tổ chức kinh tế – xã hội, lực lượng vũ trang, doanh nghiệp, trường học theo mục III.4.",
-        "pages": "5–6"
+        "account": "3761.0.1178811.91049",
+        "payee": "Phòng Hạ tầng - Đô thị và Môi trường phường Thanh Liệt",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 8",
+        "scope": "Cơ quan, đơn vị, tổ chức, cá nhân trên địa bàn phường Thanh Liệt theo Thông báo 771; áp dụng từ ngày ký 25/11/2026.",
+        "pages": "1"
       }
     ],
-    "contact": "Phòng Kinh tế, Hạ tầng và Đô thị phường; email nhận scan chứng từ: phongkinhteketoan@gmail.com.",
-    "pdf": "assets/quy-pctt-2026/thanh-liet-143.pdf",
-    "source": "https://mntantrieu.edu.vn/van-ban-cong-van/van-ban-cua-ubnd-phuong-thanh-liet/cong-van-ve-viec-thu-quy-phong-chong-thien-tai-tren-dia-ban-phuong-thanh-liet-nam-2026.html?categoryId=15042491"
+    "contact": "Phòng Hạ tầng – Đô thị và Môi trường phường Thanh Liệt; xác nhận email nhận scan theo thông báo mới.",
+    "pdf": "assets/quy-pctt-2026/thanh-liet-771.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/Thanh-liet-771-TB-UBND.pdf",
+    "extraDocs": [
+      {
+        "label": "Kế hoạch 143 trước thay đổi tài khoản (tham khảo)",
+        "url": "assets/quy-pctt-2026/thanh-liet-143.pdf"
+      }
+    ]
   },
   {
     "id": "hai-ba-trung",
@@ -1379,5 +1400,698 @@ window.PCTT_DATA = [
     "contact": "UBND phường Gia Định; thông báo chưa nêu số điện thoại tiếp nhận.",
     "pdf": "assets/quy-pctt-2026/hcm-gia-dinh-1340.pdf",
     "source": ""
+  },
+  {
+    "id": "hcm-tam-binh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Tam Bình",
+    "document": "Thông báo 1221/TB-UBND – đợt 2, thay Thông báo 911",
+    "date": "23/10/2026",
+    "deadline": "Nộp một lần trước 20/11/2026; mốc đã qua, liên hệ phường xác nhận tiến độ.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Thay Thông báo 911/TB-UBND ngày 16/07/2026. Doanh nghiệp đã đóng đủ Quỹ năm 2026 bỏ qua thông báo. QR tại trang 3 là danh sách doanh nghiệp/người lao động, không phải biểu mẫu nộp. Nội dung chuyển tiền ghi rõ phần doanh nghiệp và phần người lao động.",
+    "accounts": [
+      {
+        "account": "3723.0.1150596.91049",
+        "payee": "Phòng Hạ tầng phường Tam Bình",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 1",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Tam Bình theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Thị Chinh – 0987.783.789; Nguyễn Việt Cường – 0907.217.227, Phòng Hạ tầng.",
+    "pdf": "assets/quy-pctt-2026/hcm-tam-binh.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/MyDuyen/Thang-11/261125/TB1221-UBND.pdf"
+  },
+  {
+    "id": "hcm-phu-loi",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Phú Lợi",
+    "document": "Thông báo 739/TB-UBND",
+    "date": "20/11/2026",
+    "deadline": "Khoản tồn năm 2025 và đợt 1/2026: trước 23/11/2026 (đã qua); đợt 2/2026: trước 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Phân biệt năm nộp trong nội dung: Quỹ PCTT 2025 hoặc 2026, tên đơn vị, MST và số tiền doanh nghiệp/người lao động. Theo bảng trong văn bản, người lao động năm 2025 là 95.000 đồng, năm 2026 là 100.000 đồng/người/năm. Danh sách được dẫn qua Drive/QR tại trang 1.",
+    "accounts": [
+      {
+        "account": "1072915486",
+        "payee": "Phòng Hạ tầng phường Phú Lợi",
+        "bank": "Vietcombank – Phòng giao dịch Thủ Dầu Một",
+        "pages": "2–3",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Phú Lợi theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Võ Thị Tuyết Thanh – 0982.959.995; Phòng Hạ tầng, 438 đường Phú Lợi.",
+    "pdf": "assets/quy-pctt-2026/hcm-phu-loi.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/MyDuyen/Thang-11/261126/TB-739-UBND.pdf"
+  },
+  {
+    "id": "hcm-phu-thanh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Phú Thạnh",
+    "document": "Thông báo 333/TB-HT – đợt 2",
+    "date": "20/10/2026",
+    "deadline": "Trước ngày 20/11/2026; mốc đã qua, xác nhận tiến độ hiện hành với phường.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Nội dung nộp ghi tên doanh nghiệp, Quỹ PCTT Thành phố năm 2026 và số tiền. Văn bản nêu mức thu người lao động 100.000 đồng/người/năm; QR trang 2 dẫn kế hoạch và danh sách số phải nộp.",
+    "accounts": [
+      {
+        "account": "117003064002",
+        "payee": "Văn phòng HĐND và UBND phường Phú Thạnh",
+        "bank": "VietinBank – Chi nhánh Chợ Lớn",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Phú Thạnh theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Thái Hà Hoài Thư – 0938.882.910, Phòng Hạ tầng.",
+    "pdf": "assets/quy-pctt-2026/hcm-phu-thanh.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/333TB-HT-phuong-Phu-thanh.pdf"
+  },
+  {
+    "id": "hcm-binh-tan",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Bình Tân",
+    "document": "Công văn 5886/UBND – nhắc lần 4",
+    "date": "11/11/2026",
+    "deadline": "Trước ngày 30/11/2026 đối với Quỹ năm 2025 và 2026 còn phải nộp.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Thu cả năm 2025 và 2026; ghi rõ năm, tên đơn vị, MST và phần người lao động. Người lao động: năm 2025 là 95.000 đồng, năm 2026 là 100.000 đồng/người/năm theo văn bản. Đơn vị đã nộp đủ bỏ qua thông báo.",
+    "accounts": [
+      {
+        "account": "8600867986",
+        "payee": "Văn phòng HĐND và UBND phường Bình Tân",
+        "bank": "BIDV – Chi nhánh Bình Tân",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Bình Tân theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Đào Thị Thanh Thảo – 0938.322.977; Lê Mạnh Huy – 0903.660.710, Phòng Tài chính – Kế hoạch.",
+    "pdf": "assets/quy-pctt-2026/hcm-binh-tan.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-binh-tan.pdf"
+  },
+  {
+    "id": "hcm-ban-co",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Bàn Cờ",
+    "document": "Thông báo 3791/TB-UBND",
+    "date": "20/11/2026",
+    "deadline": "Chậm nhất ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Nộp tại ngân hàng bằng ủy nhiệm chi hoặc tiền mặt; thông báo yêu cầu không chuyển qua ứng dụng ngân hàng. Với ủy nhiệm chi chọn VietinBank Chi nhánh 3, ghi chuyển về PGD số 10 – KBNN Khu vực II. Nội dung: MST, tên công ty, nộp Quỹ PCTT 2026, số tiền.",
+    "accounts": [
+      {
+        "account": "3713.0.1157225.91049",
+        "payee": "Phòng Kinh tế Hạ tầng và Đô thị phường Bàn Cờ",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 10 (ủy nhiệm chi qua VietinBank Chi nhánh 3)",
+        "pages": "1–2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Bàn Cờ theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Trần Thị Mai Tiên – 090.112.7979; 611/20 Điện Biên Phủ.",
+    "pdf": "assets/quy-pctt-2026/hcm-ban-co.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/MyDuyen/Thang-11/261126/3791-TB-phuongbanco.pdf"
+  },
+  {
+    "id": "hcm-cat-lai",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Cát Lái",
+    "document": "Thông báo 625/TB-UBND – đợt 2",
+    "date": "26/10/2026",
+    "deadline": "Trước ngày 20/11/2026; mốc đã qua.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Tiêu đề và phần thu ghi năm 2026 nhưng cú pháp chuyển tiền tại trang 1 lại ghi năm 2025. Cần xác nhận năm trong nội dung nộp với phường, không sao chép nguyên cú pháp sai kỳ. Trang 2 yêu cầu đến trực tiếp ngân hàng chuyển khoản, không chuyển qua app.",
+    "accounts": [
+      {
+        "account": "3723.0.1147498.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Cát Lái",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 1",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Cát Lái theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Thanh Hương – 0933.848.890; 707 Nguyễn Thị Định.",
+    "pdf": "assets/quy-pctt-2026/hcm-cat-lai.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/TB625-phuong-cat-lai.pdf"
+  },
+  {
+    "id": "hcm-an-hoi-tay",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường An Hội Tây",
+    "document": "Thông báo 69/TB-KTHTĐT",
+    "date": "07/07/2026",
+    "deadline": "Nộp một lần trước 30/07/2026; mốc đã qua, cần xác nhận tiến độ hiện hành.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Có hai tài khoản được văn bản chỉ định. Nội dung ghi tên doanh nghiệp, MST, nộp Quỹ PCTT 2026 và tách rõ số tiền doanh nghiệp/người lao động. Email thông báo mức đóng theo văn bản: thongke.govap@tphcm.gov.vn.",
+    "accounts": [
+      {
+        "account": "3723.0.1150685.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường An Hội Tây",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 6",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường An Hội Tây theo văn bản; không áp dụng cho địa phương khác."
+      },
+      {
+        "account": "1091118999",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường An Hội Tây",
+        "bank": "Vietcombank – Chi nhánh Tân Sơn Nhất",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường An Hội Tây theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Phòng Kinh tế, Hạ tầng và Đô thị: 397 Phan Huy Ích; 0906.717.993; thongke.govap@tphcm.gov.vn.",
+    "pdf": "assets/quy-pctt-2026/hcm-an-hoi-tay.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-AN-HOI-TAY.pdf"
+  },
+  {
+    "id": "hcm-thanh-my-tay",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Thạnh Mỹ Tây",
+    "document": "Thông báo 342/TB-UBND-KTHTĐT",
+    "date": "07/10/2026",
+    "deadline": "Trước ngày 30/10/2026; mốc đã qua.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Đã đối chiếu bản PDF: ký hiệu là TB-UBND-KTHTĐT, bài tổng hợp ghi KH chưa chính xác. Thu cả khoản năm 2025 còn thiếu và năm 2026; nội dung chuyển ghi đúng năm, tên đơn vị, MST, số tiền doanh nghiệp và người lao động. Có thể nộp tiền mặt tại 85/8 Phạm Viết Chánh.",
+    "accounts": [
+      {
+        "account": "118003026529",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Thạnh Mỹ Tây",
+        "bank": "VietinBank – Chi nhánh 7",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Thạnh Mỹ Tây theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn An Sang – 0903.065.051; Trần Thị Thanh Mỹ – 0902.484.351.",
+    "pdf": "assets/quy-pctt-2026/hcm-thanh-my-tay.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/HaiYen/t11-2026/342-TB-UBND-KTHTDT.pdf"
+  },
+  {
+    "id": "hcm-binh-trung",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Bình Trưng",
+    "document": "Kế hoạch 500/KH-UBND – đợt 2",
+    "date": "12/10/2026",
+    "deadline": "Doanh nghiệp và người lao động nộp một lần trước 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Dùng tài khoản Quỹ phường tại trang 3 để nộp theo khoản 4 mục I. Tài khoản 3761.0.3024684.91049 ở phần phân bổ 72% là phường chuyển lên Quỹ Thành phố, không thay tài khoản phường nhận tiền doanh nghiệp.",
+    "accounts": [
+      {
+        "account": "1060947393",
+        "payee": "Quỹ Phòng chống thiên tai phường Bình Trưng",
+        "bank": "Vietcombank – Chi nhánh Gia Định, Phòng giao dịch Đảo Kim Cương",
+        "pages": "3",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Bình Trưng theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Liên hệ UBND và phòng chuyên môn của địa phương để xác nhận; tài liệu chưa nêu số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hcm-binh-trung.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-binh-trung.pdf"
+  },
+  {
+    "id": "hcm-linh-xuan",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Linh Xuân",
+    "document": "Thông báo 157/TB-UBND",
+    "date": "09/07/2026",
+    "deadline": "Chậm nhất ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Nội dung: số thứ tự – tên doanh nghiệp, nộp Quỹ PCTT năm 2026. Văn bản có hai tài khoản nhận tiền và QR danh sách doanh nghiệp. Có yêu cầu hoàn tất phần Quỹ năm 2025 còn thiếu; ghi rõ năm nộp khi thực hiện.",
+    "accounts": [
+      {
+        "account": "3723.0.1149336.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Linh Xuân",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 1",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Linh Xuân theo văn bản; không áp dụng cho địa phương khác."
+      },
+      {
+        "account": "113003067859",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Linh Xuân",
+        "bank": "VietinBank – Chi nhánh Thủ Đức",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Linh Xuân theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Đinh Thùy Mai – 0918.644.833; Dương Lê Đại – 0961.60.60.90; 1262 Kha Vạn Cân.",
+    "pdf": "assets/quy-pctt-2026/hcm-linh-xuan.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/TB-Linh-xuan.pdf"
+  },
+  {
+    "id": "hcm-an-khanh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường An Khánh",
+    "document": "Kế hoạch 499/KH-UBND – đợt 2",
+    "date": "30/10/2026",
+    "deadline": "Doanh nghiệp và người lao động nộp một lần trước 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Kế hoạch nói tài khoản thu của Phòng Hạ tầng sẽ được đính kèm thông báo gửi từng doanh nghiệp, chưa nêu số cụ thể. Tài khoản 3761.0.3024684.91049 tại phần phân bổ tối thiểu 72% là phường chuyển lên Quỹ Thành phố. Chưa đưa số đó thành tài khoản doanh nghiệp sử dụng; cần lấy thông báo riêng của phường. Phân biệt Phường An Khánh TP.HCM với Xã An Khánh Hà Nội.",
+    "accounts": [],
+    "contact": "Liên hệ UBND và phòng chuyên môn của địa phương để xác nhận; tài liệu chưa nêu số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hcm-an-khanh.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-An-Khanh.pdf"
+  },
+  {
+    "id": "hcm-phu-an",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Phú An",
+    "document": "Thông báo 701/TB-UBND",
+    "date": "10/11/2026",
+    "deadline": "Mục 1 ghi chậm nhất hết 30/11/2026; phần đôn đốc cuối văn bản ghi trước 30/11/2026, nên hoàn thành trước mốc này.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Nội dung doanh nghiệp: TenDN_MST_Nop_Quy_PCTT_2026. Nếu truy nộp Quỹ năm 2025, tách hai giao dịch và ghi rõ từng năm. Có thể nộp tiền mặt tại Phòng Kinh tế, Hạ tầng và Đô thị, 143 Nguyễn Đức Cảnh, khu phố Hiệp An 4.",
+    "accounts": [
+      {
+        "account": "125000145839",
+        "payee": "Phòng Kinh tế Hạ tầng và Đô thị phường Phú An",
+        "bank": "VietinBank – Chi nhánh Bình Dương, Phòng giao dịch Tân Đông Hiệp",
+        "pages": "2–3",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Phú An theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Vũ Trung Kiên – 0382.862.642.",
+    "pdf": "assets/quy-pctt-2026/hcm-phu-an.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-phu-an.pdf"
+  },
+  {
+    "id": "hcm-xuan-hoa",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Xuân Hòa",
+    "document": "Thông báo 562/TB-UBND",
+    "date": "13/07/2026",
+    "deadline": "Trước ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Lập ủy nhiệm chi giấy qua VietinBank Chi nhánh 3 hoặc nộp tiền mặt tại quầy VietinBank/Agribank theo thông báo; không chuyển nhanh từ app. Nội dung ghi tên công ty, Quỹ PCTT 2026, số tiền, MST và chuyển về PGD số 10 – KBNN Khu vực II.",
+    "accounts": [
+      {
+        "account": "3713.0.1147620.91049",
+        "payee": "Văn phòng HĐND và UBND phường Xuân Hòa",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 10 (ủy nhiệm chi qua VietinBank Chi nhánh 3)",
+        "pages": "1–2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Xuân Hòa theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Trần Hồng Kim Vy – 0764.446.459; 99 Trần Quốc Thảo.",
+    "pdf": "assets/quy-pctt-2026/hcm-xuan-hoa.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/Quy-PCTT-Phuong-Xuan-Hoa.pdf"
+  },
+  {
+    "id": "hcm-tan-son",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Tân Sơn",
+    "document": "Thông báo 156/TB-UBND",
+    "date": "09/06/2026",
+    "deadline": "Doanh nghiệp nộp tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Tài khoản Vietcombank dành cho doanh nghiệp và người lao động doanh nghiệp. Tài khoản Kho bạc 3723.0.1150928.91049 trong mục 2 dành cho cán bộ, công chức và đơn vị nêu tại mục đó; không gộp với tài khoản doanh nghiệp. Mốc 15/11 là khu phố nộp khoản thu khác.",
+    "accounts": [
+      {
+        "account": "2371428888",
+        "payee": "VP HOI DONG NHAN DAN VA UBND PHUONG TAN SON",
+        "bank": "Vietcombank Tân Bình",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Tân Sơn – doanh nghiệp và người lao động trong doanh nghiệp theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Trương Anh Tuấn – 097.437.6457; Phòng Kinh tế, Hạ tầng và Đô thị, 822 Trường Chinh.",
+    "pdf": "assets/quy-pctt-2026/hcm-tan-son.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-tan-son.pdf"
+  },
+  {
+    "id": "hcm-an-hoi-dong",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường An Hội Đông",
+    "document": "Thông báo 5284/TB-UBND",
+    "date": "12/11/2026",
+    "deadline": "Chậm nhất hết ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Rà soát khoản năm 2025 còn thiếu và năm 2026; không thu trùng khoản đã nộp. Nội dung chuyển tiền không dấu, ghi tên đơn vị, MST và năm nộp. Sau khi nộp tiền, gửi chứng từ và nhập thông tin theo đường dẫn tại trang 3 để đối chiếu/nhận biên lai; đó là bước sau thanh toán, không thay chuyển khoản.",
+    "accounts": [
+      {
+        "account": "4159666888",
+        "payee": "PHÒNG KINH TẾ, HẠ TẦNG VÀ ĐÔ THỊ PHƯỜNG AN HỘI ĐÔNG",
+        "bank": "MB Bank – Chi nhánh Bắc Sài Gòn",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường An Hội Đông theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Kỳ Thúy Anh – 0909.771.135; 328 Thống Nhất.",
+    "pdf": "assets/quy-pctt-2026/hcm-an-hoi-dong.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-an-hoi-dong.pdf"
+  },
+  {
+    "id": "hcm-nhieu-loc",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Nhiêu Lộc",
+    "document": "Thông báo 373/TB-UBND",
+    "date": "19/11/2026 (ngày ghi đầu văn bản)",
+    "deadline": "Chậm nhất ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Nộp trực tiếp tại ngân hàng, không chuyển qua ứng dụng. Tài khoản tại PGD số 10 – KBNN Khu vực II; nội dung ghi tên công ty, Quỹ PCTT 2026, số tiền, MST. Đầu văn bản ngày 19/11 nhưng phần diễn giải nhắc tình hình đến 20/11; giữ nguyên ngày ghi trên bản ký.",
+    "accounts": [
+      {
+        "account": "3713.0.1149570.91049",
+        "payee": "Văn phòng HĐND và UBND phường Nhiêu Lộc",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 10",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Nhiêu Lộc theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Lê Hồng Hạnh – 0938.231.291; Dương Thị Ngọc Phượng – 0938.069.787; 82 Bà Huyện Thanh Quan.",
+    "pdf": "assets/quy-pctt-2026/hcm-nhieu-loc.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-nhieu-loc.pdf"
+  },
+  {
+    "id": "hcm-go-vap",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Gò Vấp",
+    "document": "Thông báo 4907/TB-UBND – nhắc lần 3",
+    "date": "12/11/2026",
+    "deadline": "Trước ngày 20/11/2026; mốc đã qua.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Thu Quỹ năm 2025 còn thiếu và năm 2026. Ghi riêng năm trong nội dung chuyển tiền. Sau khi chuyển nộp, gửi bản sao chứng từ và danh sách người lao động đã nộp về Phòng Kinh tế, Hạ tầng và Đô thị để đối chiếu.",
+    "accounts": [
+      {
+        "account": "123000149167",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị P. Gò Vấp",
+        "bank": "VietinBank – Chi nhánh 9",
+        "pages": "3",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Gò Vấp theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Ngọc Mai Vy – 0902.647.638.",
+    "pdf": "assets/quy-pctt-2026/hcm-go-vap.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-27/phuong-go-vap.pdf"
+  },
+  {
+    "id": "hcm-cau-ong-lanh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Cầu Ông Lãnh",
+    "document": "Thông báo 1402/TB-UBND – nhắc lần 2",
+    "date": "09/11/2026",
+    "deadline": "Người lao động: trước 31/07/2026; tổ chức kinh tế tối thiểu 50% trước 31/07, phần còn lại trước 30/11/2026 theo mục 4.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Có hướng dẫn ủy nhiệm chi tại trang 4: không chuyển nhanh/24/7/Napas. Chọn Agribank CN TP.HCM, mã ngân hàng 79701033. Ghi đúng năm 2025 hoặc 2026, doanh nghiệp, MST, số tiền và cụm bắt buộc: vào TK 3713.0.1149561.91049 Văn phòng HĐND và UBND P.Cầu Ông Lãnh tại KBKVII PGD11. Văn bản ghi KBNN Khu vực II ở tài khoản nhưng KVII trong nội dung; giữ nguyên mẫu và xác nhận với phường khi lập lệnh.",
+    "accounts": [
+      {
+        "account": "3713.0.1149561.91049",
+        "payee": "Văn phòng Hội đồng nhân dân và Ủy ban nhân dân phường Cầu Ông Lãnh",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 11",
+        "pages": "2, 4",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Cầu Ông Lãnh theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Liên hệ UBND và phòng chuyên môn của địa phương để xác nhận; tài liệu chưa nêu số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hcm-cau-ong-lanh.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-27/phuong-cau-ong-lanh.pdf"
+  },
+  {
+    "id": "hcm-binh-thanh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Bình Thạnh",
+    "document": "Thông báo 12/TB-KTHTĐT – đợt 2",
+    "date": "30/10/2026",
+    "deadline": "Trước ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Số tài khoản trong PDF kết thúc 91049; bảng tổng hợp thừa số 2 ở cuối (910492). Dùng số đã đối chiếu với bản ký. Nội dung ghi Quỹ PCTT đợt 2/2026 hoặc Quỹ 2025, tên đơn vị, MST và phần doanh nghiệp/người lao động. Có thể chuyển khoản hoặc nộp trực tiếp tại VietinBank.",
+    "accounts": [
+      {
+        "account": "3723.0.1147929.91049",
+        "payee": "Văn phòng Hội đồng nhân dân và Ủy ban nhân dân phường Bình Thạnh",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 6",
+        "pages": "1–2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Bình Thạnh theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Lê Võ Nguyện – 028.35104106.",
+    "pdf": "assets/quy-pctt-2026/hcm-binh-thanh.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-27/phuong-binh-thanh.pdf"
+  },
+  {
+    "id": "hcm-dong-thanh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Xã Đông Thạnh",
+    "document": "Thông báo 6483/TB-UBND-TCKH",
+    "date": "26/11/2026",
+    "deadline": "Trước ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Khẩn trương nộp khoản của doanh nghiệp và người lao động, gồm năm 2025 còn thiếu và năm 2026. Nội dung ghi tên đơn vị, MST, Quỹ PCTT và đúng năm; khoản người lao động ghi rõ của NLĐ. Văn bản nêu mức người lao động năm 2025 là 95.000 đồng, năm 2026 là 100.000 đồng/người/năm.",
+    "accounts": [
+      {
+        "account": "7103206868",
+        "payee": "Phòng Tài chính - Kế hoạch xã Đông Thạnh",
+        "bank": "Vietcombank – Chi nhánh Thống Nhất",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn xã Đông Thạnh theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Thị Thùy Dung – 0396.968.315; Nguyễn Thị Giang Thùy – 0777.717.346.",
+    "pdf": "assets/quy-pctt-2026/hcm-dong-thanh.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/xa-dong-thanh.pdf"
+  },
+  {
+    "id": "hcm-tan-son-nhat",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Tân Sơn Nhất",
+    "document": "Thông báo 116/TB-UBND – đợt 2",
+    "date": "14/10/2026",
+    "deadline": "Nộp một lần trước ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Nội dung: Quỹ PCTT 2026 – tên doanh nghiệp – MST – DN: số tiền theo thông báo – NLĐ: số tiền. Nêu đủ tên doanh nghiệp và MST để phường đối chiếu; PDF có trang cuối không có nội dung hướng dẫn.",
+    "accounts": [
+      {
+        "account": "128000149735",
+        "payee": "Phòng Kinh tế Hạ tầng và Đô thị phường Tân Sơn Nhất",
+        "bank": "VietinBank – Chi nhánh 12, TP.HCM (366 Trường Chinh)",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Tân Sơn Nhất theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Phi Hoàn Vũ – 0902.551.541 (KP 1–12); Võ Thành Tâm – 0767.764.103 (KP 13–18); Huỳnh Thanh Tín – 0903.664.523 (KP 19–23).",
+    "pdf": "assets/quy-pctt-2026/hcm-tan-son-nhat.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/phuong-tan-son-nhat.pdf"
+  },
+  {
+    "id": "hcm-tan-hung",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Tân Hưng",
+    "document": "Thông báo 6461/TB-UBND-KTHTĐT – lần 2",
+    "date": "13/11/2026",
+    "deadline": "Nộp 100% trước ngày 30/11/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Tách rõ nội dung khoản doanh nghiệp và khoản người lao động: mã số doanh nghiệp – Quỹ PCTT 2026; hoặc mã số doanh nghiệp – NLĐ – Quỹ PCTT 2026. QR nhận tiền nằm tại trang 2.",
+    "accounts": [
+      {
+        "account": "7401288888",
+        "payee": "VP HĐND và UBND phường Tân Hưng",
+        "bank": "Vietcombank",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Tân Hưng theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Bùi Minh Bảo – 0909.300.876, Phòng Kinh tế, Hạ tầng và Đô thị.",
+    "pdf": "assets/quy-pctt-2026/hcm-tan-hung.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/phuong-tan-hung.pdf"
+  },
+  {
+    "id": "hcm-tan-uyen",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Tân Uyên",
+    "document": "Thông báo 865/TB-UBND – lần 3",
+    "date": "05/11/2026",
+    "deadline": "Quỹ năm 2026: nộp đủ 100% trước 30/11/2026 theo mục II.3.4.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Năm 2026 dùng tài khoản Kho bạc 3723.0.1151282.91049, lập ủy nhiệm chi/giấy nộp tại Agribank CN Tân Uyên, Vietcombank CN Bình Dương hoặc CN Phú Giáo. Khoản tiếp tục thu năm 2025 dùng tài khoản BIDV riêng 8600091009, không dùng lẫn hai năm. Tách phiếu cho phần doanh nghiệp và người lao động, ghi đủ tên, địa chỉ, năm và loại khoản nộp.",
+    "accounts": [
+      {
+        "account": "3723.0.1151282.91049",
+        "payee": "Phòng Hạ tầng phường Tân Uyên",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 20",
+        "pages": "3",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Tân Uyên – Quỹ năm 2026 theo văn bản; không áp dụng cho địa phương khác."
+      },
+      {
+        "account": "8600091009",
+        "payee": "Phòng Hạ tầng phường Tân Uyên",
+        "bank": "BIDV – Chi nhánh Bình Dương",
+        "pages": "4",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Tân Uyên – chỉ khoản tiếp tục thu năm 2025 theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Thị Diễm – 0938.113.157, Phòng Hạ tầng.",
+    "pdf": "assets/quy-pctt-2026/hcm-tan-uyen.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/khoinghiep/2026/11/23/thong-bao-865.pdf"
+  },
+  {
+    "id": "hcm-dong-hoa",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Đông Hòa",
+    "document": "Đầu mối trong bài tổng hợp – chờ công văn xác nhận",
+    "date": "26/11/2026 (ngày bài tổng hợp)",
+    "deadline": "Chưa xác minh hạn riêng của địa phương.",
+    "note": "Bài tổng hợp có nêu số tài khoản nhưng cột công văn đang cập nhật. Chưa đối chiếu được bản gốc có ký, đóng dấu hoặc thông báo trên cổng địa phương; tạm chưa hiển thị tài khoản để chuyển tiền. Liên hệ UBND phường lấy thông báo thu Quỹ năm 2026 trước khi nộp.",
+    "accounts": [],
+    "contact": "UBND phường và phòng chuyên môn phụ trách Quỹ PCTT.",
+    "pdf": "",
+    "source": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/tong-hop-so-tai-khoan-nop-quy-phong-chong-thien-tai-2026-tai-xa-phuong-tphcm-ra-sao-237152.html"
+  },
+  {
+    "id": "hcm-xom-chieu",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Xóm Chiếu",
+    "document": "Đầu mối trong bài tổng hợp – chờ công văn xác nhận",
+    "date": "26/11/2026 (ngày bài tổng hợp)",
+    "deadline": "Chưa xác minh hạn riêng của địa phương.",
+    "note": "Bài tổng hợp có nêu số tài khoản nhưng cột công văn đang cập nhật. Chưa đối chiếu được bản gốc có ký, đóng dấu hoặc thông báo trên cổng địa phương; tạm chưa hiển thị tài khoản để chuyển tiền. Liên hệ UBND phường lấy thông báo thu Quỹ năm 2026 trước khi nộp.",
+    "accounts": [],
+    "contact": "UBND phường và phòng chuyên môn phụ trách Quỹ PCTT.",
+    "pdf": "",
+    "source": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/tong-hop-so-tai-khoan-nop-quy-phong-chong-thien-tai-2026-tai-xa-phuong-tphcm-ra-sao-237152.html"
+  },
+  {
+    "id": "hcm-binh-dong",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Bình Đông",
+    "document": "Đầu mối trong bài tổng hợp – chờ công văn xác nhận",
+    "date": "26/11/2026 (ngày bài tổng hợp)",
+    "deadline": "Chưa xác minh hạn riêng của địa phương.",
+    "note": "Bài tổng hợp có nêu số tài khoản nhưng cột công văn đang cập nhật. Chưa đối chiếu được bản gốc có ký, đóng dấu hoặc thông báo trên cổng địa phương; tạm chưa hiển thị tài khoản để chuyển tiền. Liên hệ UBND phường lấy thông báo thu Quỹ năm 2026 trước khi nộp.",
+    "accounts": [],
+    "contact": "UBND phường và phòng chuyên môn phụ trách Quỹ PCTT.",
+    "pdf": "",
+    "source": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/tong-hop-so-tai-khoan-nop-quy-phong-chong-thien-tai-2026-tai-xa-phuong-tphcm-ra-sao-237152.html"
+  },
+  {
+    "id": "hcm-thoi-hoa",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Thới Hòa",
+    "document": "Đầu mối trong bài tổng hợp – chờ công văn xác nhận",
+    "date": "26/11/2026 (ngày bài tổng hợp)",
+    "deadline": "Chưa xác minh hạn riêng của địa phương.",
+    "note": "Bài tổng hợp có nêu số tài khoản nhưng cột công văn đang cập nhật. Chưa đối chiếu được bản gốc có ký, đóng dấu hoặc thông báo trên cổng địa phương; tạm chưa hiển thị tài khoản để chuyển tiền. Liên hệ UBND phường lấy thông báo thu Quỹ năm 2026 trước khi nộp.",
+    "accounts": [],
+    "contact": "UBND phường và phòng chuyên môn phụ trách Quỹ PCTT.",
+    "pdf": "",
+    "source": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/tong-hop-so-tai-khoan-nop-quy-phong-chong-thien-tai-2026-tai-xa-phuong-tphcm-ra-sao-237152.html"
+  },
+  {
+    "id": "hcm-binh-loi-trung",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Bình Lợi Trung",
+    "document": "Đầu mối trong bài tổng hợp – chờ công văn xác nhận",
+    "date": "26/11/2026 (ngày bài tổng hợp)",
+    "deadline": "Chưa xác minh hạn riêng của địa phương.",
+    "note": "Bài tổng hợp có nêu số tài khoản nhưng cột công văn đang cập nhật. Chưa đối chiếu được bản gốc có ký, đóng dấu hoặc thông báo trên cổng địa phương; tạm chưa hiển thị tài khoản để chuyển tiền. Liên hệ UBND phường lấy thông báo thu Quỹ năm 2026 trước khi nộp.",
+    "accounts": [],
+    "contact": "UBND phường và phòng chuyên môn phụ trách Quỹ PCTT.",
+    "pdf": "",
+    "source": "https://thuvienphapluat.vn/ma-so-thue/bai-viet/tong-hop-so-tai-khoan-nop-quy-phong-chong-thien-tai-2026-tai-xa-phuong-tphcm-ra-sao-237152.html"
+  },
+  {
+    "id": "hn-phu-luong",
+    "province": "Hà Nội",
+    "name": "Phường Phú Lương",
+    "document": "Công văn 3322/UBND-KT",
+    "date": "27/11/2026",
+    "deadline": "Văn bản đôn đốc thực hiện ngay; không nêu ngày hết hạn riêng.",
+    "note": "Ảnh công văn có chữ ký, đóng dấu được Thư Viện Pháp Luật công khai. Sau khi nộp, photo giấy nộp tiền gửi UBND phường qua Phòng Hạ tầng – Đô thị và Môi trường, gặp Tuấn Anh, phòng 102 tầng 1.",
+    "accounts": [
+      {
+        "account": "3761.0.1148751.91049",
+        "payee": "Quỹ phòng chống thiên tai phường Phú Lương",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 4",
+        "pages": "1",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Phú Lương theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Tuấn Anh – 0932.330.565; phòng 102 tầng 1.",
+    "pdf": "",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/MyDuyen/Thang-11/phuong-phu-luong.jpg",
+    "extraDocs": [
+      {
+        "label": "Mở ảnh công văn có chữ ký, đóng dấu",
+        "url": "assets/quy-pctt-2026/hn-phu-luong.jpg"
+      }
+    ]
+  },
+  {
+    "id": "hn-thuong-tin",
+    "province": "Hà Nội",
+    "name": "Xã Thường Tín",
+    "document": "Kế hoạch 215/KH-UBND",
+    "date": "14/05/2026",
+    "deadline": "Tổ chức kinh tế tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026; cá nhân trước 31/07/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Nội dung ghi đơn vị/người nộp, Quỹ PCTT 2026 và số điện thoại. Sau nộp gửi bản scan/bản sao chứng từ cho Nguyễn Thị Vân Anh qua số liên hệ trong kế hoạch. Mốc 30/06 và 31/12 là xã chuyển số thu lên Quỹ Thành phố, không phải hạn nộp doanh nghiệp.",
+    "accounts": [
+      {
+        "account": "3761.0.1152073.91049",
+        "payee": "Phòng Kinh tế xã Thường Tín",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 13",
+        "pages": "6",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn xã Thường Tín theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Nguyễn Thị Vân Anh – 0977.293.079; nguyenthivananh2_thuongtin@hanoi.gov.vn; số 1 đường Thượng Phúc.",
+    "pdf": "assets/quy-pctt-2026/hn-thuong-tin.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-27/xa-thuong-tin.pdf"
+  },
+  {
+    "id": "hn-son-dong",
+    "province": "Hà Nội",
+    "name": "Xã Sơn Đồng",
+    "document": "Kế hoạch 240/KH-UBND",
+    "date": "29/05/2026",
+    "deadline": "Mục III: tổ chức kinh tế tối thiểu 50% trước 31/10/2026, phần còn lại trước 30/11/2026; cá nhân trước 30/09/2026.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Mục IV.11 còn yêu cầu cơ quan, đơn vị hoàn thành thu nộp trước 25/10/2026, khác lịch ở mục III; cần xác nhận tiến độ với xã. Mốc 30/12/2026 là xã gửi báo cáo quyết toán, không phải hạn nộp doanh nghiệp.",
+    "accounts": [
+      {
+        "account": "3761.0.1150058.91049",
+        "payee": "Quỹ Phòng chống thiên tai xã Sơn Đồng",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 17",
+        "pages": "4",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn xã Sơn Đồng theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Phòng Kinh tế xã Sơn Đồng; kế hoạch chưa nêu số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hn-son-dong.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-27/xa-Son-dong.pdf"
+  },
+  {
+    "id": "hn-kim-lien",
+    "province": "Hà Nội",
+    "name": "Phường Kim Liên",
+    "document": "Công văn 1926/UBND-KTHTĐT",
+    "date": "02/06/2026",
+    "deadline": "Công văn chưa nêu ngày hết hạn riêng; xác nhận tiến độ hiện hành với phường.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Chuyển khoản vào Quỹ phường; nêu đúng năm và thông tin đơn vị để đối chiếu. Văn bản dẫn Kế hoạch 218/KH-UBND ngày 29/04/2026. Không tự suy ra số phòng giao dịch Kho bạc vì công văn chưa ghi.",
+    "accounts": [
+      {
+        "account": "3761.0.1148720.91049",
+        "payee": "Quỹ Phòng chống thiên tai phường Kim Liên",
+        "bank": "Kho bạc Nhà nước Khu vực I",
+        "pages": "2",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Kim Liên theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Đ/c Thư – chuyên viên Phòng Kinh tế, Hạ tầng và Đô thị; 096.655.1088.",
+    "pdf": "assets/quy-pctt-2026/hn-kim-lien.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/phuong-kim-lien.pdf"
+  },
+  {
+    "id": "hn-dinh-cong",
+    "province": "Hà Nội",
+    "name": "Phường Định Công",
+    "document": "Kế hoạch 166/KH-UBND",
+    "date": "23/04/2026",
+    "deadline": "Doanh nghiệp tối thiểu 50% trước 30/05/2026, phần còn lại trước 30/09/2026 theo mục II.3.1; mốc đã qua.",
+    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Giữ nguyên đầu số tài khoản 3722 như bản ký, không tự sửa thành 3761. Các hạn trong kế hoạch tháng 4 đã qua; cần xác nhận tiến độ hiện hành với phường. Phần miễn đóng là nội dung kế hoạch tại thời điểm ban hành, cần đối chiếu hướng dẫn hiện hành khi thực hiện.",
+    "accounts": [
+      {
+        "account": "3722.0.1149169.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Định Công",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 8",
+        "pages": "4",
+        "scope": "Đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Định Công theo văn bản; không áp dụng cho địa phương khác."
+      }
+    ],
+    "contact": "Phùng Thị Thu Hiền – 090.419.1214; số 1 ngõ 282 Kim Giang.",
+    "pdf": "assets/quy-pctt-2026/hn-dinh-cong.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/phuong-dinh-cong.pdf"
+  },
+  {
+    "id": "duong-noi",
+    "province": "Hà Nội",
+    "name": "Phường Dương Nội",
+    "document": "Thông báo 06/TB-KT – thay đổi thông tin tài khoản",
+    "date": "20/11/2026",
+    "deadline": "Thông báo thay tài khoản không nêu hạn nộp riêng; xác nhận với Phòng Kinh tế.",
+    "note": "Bản ký 2 trang do Thư Viện Pháp Luật đăng lại. Tài khoản mới được thông báo áp dụng từ 10/10/2026; không nhầm ngày này với ngày ban hành 20/11/2026 hoặc hạn nộp. Nội dung chuyển tiền: tên đơn vị/tổ dân phố – MST – nộp Quỹ PCTT năm 2026. Mã đơn vị quan hệ ngân sách ghi trong văn bản: 1148762.",
+    "accounts": [
+      {
+        "account": "3761.0.1148762.91049",
+        "payee": "Phòng kinh tế phường Dương Nội",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 4",
+        "scope": "Cơ quan, tổ chức, doanh nghiệp, hợp tác xã, hộ kinh doanh và cá nhân trên địa bàn phường Dương Nội theo Thông báo 06.",
+        "pages": "1"
+      }
+    ],
+    "contact": "Vũ Mai Phương – Phòng Kinh tế; 0944.182.818.",
+    "pdf": "assets/quy-pctt-2026/duong-noi-06.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/phuong-duong-noi.pdf"
   }
 ];
