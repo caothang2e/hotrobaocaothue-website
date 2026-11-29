@@ -1274,5 +1274,110 @@ window.PCTT_DATA = [
     "contact": "UBND xã Trà Giang; liên hệ cơ quan theo cổng xã: 0255.3856504; tragiang@quangngai.gov.vn (không phải kênh nộp chứng từ được bài đôn đốc chỉ định).",
     "pdf": "",
     "source": "https://tragiang.quangngai.gov.vn/tin-tuc/tin-tuc-tu-cac-don-vi/xa-tra-giang-don-doc-thu-nop-quy-phong-chong-thien-tai-nam-2026.html"
+  },
+  {
+    "id": "hai-phong-le-chan",
+    "province": "Hải Phòng",
+    "name": "Phường Lê Chân",
+    "document": "Công văn 3795/UBND-XD&MT – thay thế Công văn 1970/UBND-KTHT&ĐT",
+    "date": "16/07/2026",
+    "deadline": "Mục 6 yêu cầu hoàn thành trước 31/07/2026 (mốc đã qua). Phần thời hạn chung tại trang 2 còn nêu tổ chức kinh tế nộp tối thiểu 50% trước 31/07, phần còn lại trước 30/11 hằng năm; cần xác nhận tiến độ hiện hành với phường.",
+    "note": "Bản ký 3 trang do người dùng cung cấp, đã đối chiếu nội dung và con dấu. Trang 3 xác nhận công văn này thay Công văn 1970/UBND-KTHT&ĐT ngày 20/04/2026. Trang 3 nêu tài khoản và Kho bạc nhưng chưa nêu đầy đủ tên đơn vị thụ hưởng; cần xác nhận tên tài khoản với phường trước khi lập lệnh. Sau khi nộp gửi một bản sao chứng từ về UBND phường qua Phòng Xây dựng và Môi trường để tổng hợp. Mốc 20/07 là hạn cơ quan Thuế cung cấp dữ liệu, không phải hạn doanh nghiệp nộp Quỹ.",
+    "accounts": [
+      {
+        "account": "3761.0.1172662.91049",
+        "payee": "Công văn chưa nêu tên tài khoản; xác nhận với Phòng Xây dựng và Môi trường phường Lê Chân trước khi nộp.",
+        "bank": "Kho bạc Nhà nước Khu vực III – Phòng giao dịch số 1",
+        "scope": "Tổ chức, đơn vị, doanh nghiệp thuộc hướng dẫn thu Quỹ tại phường Lê Chân.",
+        "pages": "3"
+      }
+    ],
+    "contact": "Phạm Thành Đạt – Chuyên viên Phòng Xây dựng và Môi trường; 0961.006.926.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-le-chan-3795.pdf",
+    "source": ""
+  },
+  {
+    "id": "hai-phong-gia-vien",
+    "province": "Hải Phòng",
+    "name": "Phường Gia Viên",
+    "document": "Thông báo 707/TB-UBND",
+    "date": "22/10/2026",
+    "deadline": "Nộp một lần trước ngày 30/11/2026 theo mục 2 trang 2.",
+    "note": "Bản ký 2 trang do người dùng cung cấp, cùng nội dung với hai ảnh đính kèm. Mục 2 trang 2 chỉ định tài khoản Quỹ phường cho tổ chức kinh tế trong nước và nước ngoài trên địa bàn. Cá nhân nộp tiền mặt qua Tổ trưởng tổ dân phố, chuyển về UBND phường qua Phòng Xây dựng và Môi trường. Thông báo dẫn Kế hoạch 132/KH-UBND ngày 12/05/2026; chưa nêu hạn riêng phường chuyển lên Quỹ Thành phố.",
+    "accounts": [
+      {
+        "account": "3751.0.1172656.00000",
+        "payee": "Tiền gửi của các tổ chức (Phòng Xây dựng và Môi trường phường Gia Viên)",
+        "bank": "Kho bạc Nhà nước Khu vực III",
+        "scope": "Chuyển khoản đối với tổ chức kinh tế trong nước và nước ngoài trên địa bàn phường Gia Viên, theo mục 2.",
+        "pages": "2"
+      }
+    ],
+    "contact": "Trần Mạnh Hùng – Phòng Xây dựng và Môi trường; 0936.591.888.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-gia-vien-707.pdf",
+    "source": ""
+  },
+  {
+    "id": "hai-phong-ngo-quyen",
+    "province": "Hải Phòng",
+    "name": "Phường Ngô Quyền",
+    "document": "Thông báo 549/TB-UBND – sử dụng số tài khoản mới",
+    "date": "21/07/2026",
+    "deadline": "Thông báo chưa nêu ngày hết hạn nộp; liên hệ phường để xác nhận.",
+    "note": "Bản ký 1 trang do người dùng cung cấp, thông báo tài khoản mới và đôn đốc thu, nộp Quỹ năm 2026. Mã QHNS ghi trên văn bản: 72658. Nội dung nộp: tên cơ quan/mã số thuế + nộp quỹ PCTT + đối tượng nộp + năm. Không sử dụng ngày ban hành làm hạn nộp; thông báo không nêu số phòng giao dịch Kho bạc.",
+    "accounts": [
+      {
+        "account": "3751.0.1172658.00000",
+        "payee": "Tiền gửi của các tổ chức (Phòng Xây dựng và Môi trường Phường Ngô Quyền)",
+        "bank": "Kho bạc Nhà nước Khu vực III",
+        "scope": "Cơ quan, đơn vị, doanh nghiệp, tổ chức và cá nhân trên địa bàn phường Ngô Quyền.",
+        "pages": "1"
+      }
+    ],
+    "contact": "Đinh Thị Kim Dung – Phòng Xây dựng và Môi trường; 0904.090.078.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-ngo-quyen-549.pdf",
+    "source": ""
+  },
+  {
+    "id": "hcm-tan-dinh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Tân Định",
+    "document": "Thông báo 226/TB-UBND",
+    "date": "17/07/2026",
+    "deadline": "Doanh nghiệp nộp tối thiểu 50% trước 31/07/2026; số còn lại trước 30/11/2026.",
+    "note": "Bản scan ký, đóng dấu do người dùng cung cấp, gồm 4 trang (trang cuối không có nội dung hướng dẫn). Trang 2 yêu cầu chuyển thường/ủy nhiệm chi, không chuyển nhanh 24/7 hoặc Napas; tự nhập số tài khoản và tên đơn vị nhận. Số viết liền: 37130116607791049. Hướng dẫn chọn Agribank CN TP HCM, mã 79701033. Nội dung theo thông báo: KBNN KVII – PGD số 11, <Tên doanh nghiệp> nộp Quỹ PCTT TP 2026, <MST>, <Số tiền> và của NLĐ <số tiền>. Văn bản ghi Kho bạc Khu vực II ở thông tin tài khoản nhưng ghi KVII trong nội dung chuyển khoản; giữ nguyên cách ghi và xác nhận với đầu mối phường khi lập lệnh. File chưa kèm danh sách số tiền từng doanh nghiệp được nhắc trong thông báo. Mức thu nêu trong thông báo địa phương: doanh nghiệp 0,02% tổng tài sản theo báo cáo tài chính ngày 31/12/2025, tối thiểu 500.000 đồng, tối đa 100.000.000 đồng; người lao động 100.000 đồng/người/năm. Đây là mức ghi trong văn bản của phường, không áp dụng chung cho địa phương khác.",
+    "accounts": [
+      {
+        "account": "3713.0.1166077.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Tân Định",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 11",
+        "scope": "Tổ chức kinh tế trong nước và nước ngoài hoạt động đầu tư kinh doanh trên địa bàn phường Tân Định.",
+        "pages": "2"
+      }
+    ],
+    "contact": "Lưu Kim Luyến – 0919.656.948; Đồng Thị Minh Hậu – 0937.00.77.86. Lầu 3, 58B Nguyễn Đình Chiểu, phường Tân Định, TP. Hồ Chí Minh.",
+    "pdf": "assets/quy-pctt-2026/hcm-tan-dinh-226.pdf",
+    "source": ""
+  },
+  {
+    "id": "hcm-gia-dinh",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Gia Định",
+    "document": "Thông báo 1340/TB-UBND – thu, nộp Quỹ năm 2026 đợt 2",
+    "date": "27/10/2026",
+    "deadline": "Doanh nghiệp và người lao động trong doanh nghiệp nộp một lần trước ngày 30/11/2026.",
+    "note": "Bản ký 2 trang do người dùng cung cấp. Nội dung nộp: Quỹ PCTT 2026 – Công ty/Đơn vị…, số tiền nộp (doanh nghiệp + người lao động). Trang 2 có QR 01 tra cứu danh sách nộp tiền, QR 02 danh sách thu theo người lao động và QR 03 biểu mẫu thông tin. Sau khi nộp tiền, doanh nghiệp quét QR 03 trong PDF và điền thông tin để phường kiểm tra, đối chiếu; đây là bước khai thông tin sau nộp, không thay thế chuyển khoản. Chưa có số điện thoại liên hệ trong thông báo. Mức thu nêu trong thông báo địa phương: doanh nghiệp 0,02% tổng tài sản theo báo cáo tài chính ngày 31/12/2025, tối thiểu 500.000 đồng, tối đa 100.000.000 đồng; người lao động 100.000 đồng/người/năm. Đây là mức ghi trong văn bản của phường, không áp dụng chung cho địa phương khác.",
+    "accounts": [
+      {
+        "account": "3723.0.1147870.91049",
+        "payee": "Văn phòng Hội đồng nhân dân và Ủy ban nhân dân phường Gia Định",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 6",
+        "scope": "Doanh nghiệp và người lao động trong doanh nghiệp trên địa bàn phường Gia Định, theo thông báo thu đợt 2.",
+        "pages": "1"
+      }
+    ],
+    "contact": "UBND phường Gia Định; thông báo chưa nêu số điện thoại tiếp nhận.",
+    "pdf": "assets/quy-pctt-2026/hcm-gia-dinh-1340.pdf",
+    "source": ""
   }
 ];
