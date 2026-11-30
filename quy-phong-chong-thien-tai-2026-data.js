@@ -2435,22 +2435,20 @@ window.PCTT_DATA = [
     "id": "hai-phong-hai-duong",
     "province": "Hải Phòng",
     "name": "Phường Hải Dương",
-    "document": "Kế hoạch 01/KH-BCH",
+    "document": "Kế hoạch 01/KH-BCH và Thông báo 112/TB-UBND – chờ xác nhận tài khoản",
     "date": "13/04/2026",
     "deadline": "Theo mục IV.2: các đơn vị, tổ dân phố tổ chức thu từ 15/04 đến 31/05/2026; nộp về Ban Chỉ huy phường từ 01/06 đến 30/06/2026. Đây là tiến độ trong kế hoạch tháng 4; liên hệ phường xác nhận việc tiếp nhận hiện tại.",
-    "note": "Nguồn PDF 5 trang trên cổng thông tin Hải Phòng. Đã đối chiếu trực quan số/ngày tại trang 1, tài khoản và tiến độ tại trang 4. Nội dung nộp ghi tên, địa chỉ đơn vị, nộp Quỹ PCTT năm 2026 và số điện thoại liên hệ. Một số viện dẫn về lương tối thiểu và miễn đóng trong bản kế hoạch cần đối chiếu quy định hiện hành, không dùng để tự suy ra mức đóng hoặc điều kiện miễn của doanh nghiệp.",
-    "accounts": [
-      {
-        "account": "3761.0.1144309.91049",
-        "payee": "Văn phòng HĐND & UBND phường Hải Dương",
-        "bank": "Phòng Giao dịch số 5 – Kho bạc Nhà nước Khu vực III",
-        "pages": "4",
-        "scope": "Các đơn vị, tổ dân phố nộp về Ban Chỉ huy PCTT, TKCN và Phòng thủ dân sự phường Hải Dương theo mục IV.2 Kế hoạch 01; xác nhận khoản của doanh nghiệp với bộ phận tiếp nhận."
-      }
-    ],
+    "note": "Đối chiếu bổ sung Thông báo 112/TB-UBND ngày 13/04/2026 (1 trang, có chữ ký, con dấu) trên cổng Hải Phòng. Cùng ngày, Kế hoạch 01/KH-BCH trang 4 ghi 3761.0.1144309.91049, trong khi Thông báo 112 ghi 3713.0.1144309.00000; cùng tên Văn phòng HĐND & UBND phường và cùng Kho bạc khu vực III – Phòng Giao dịch số 5. Chưa có văn bản đính chính để xác định tài khoản áp dụng; tạm không hiển thị tài khoản sử dụng, cần gọi Nguyễn Thị Thu Hà xác nhận trước khi nộp. Thông báo yêu cầu hoàn thành trước 30/06/2026, không phải thông báo gia hạn cuối năm. Giữ cả hai PDF để đối chiếu.",
+    "accounts": [],
     "contact": "Nguyễn Thị Thu Hà – Chuyên viên Phòng Kinh tế, Hạ tầng và Đô thị; 0355.737.495.",
     "pdf": "assets/quy-pctt-2026/hai-phong-hai-duong-01.pdf",
-    "source": "https://cdn.haiphong.gov.vn/gov-hpg/6804/tintuc/2026/4/ke-hoach-thu-quy-pctt-2026.signed639118663042646379.pdf"
+    "source": "https://cdn.haiphong.gov.vn/gov-hpg/6804/tintuc/2026/4/ke-hoach-thu-quy-pctt-2026.signed639118663042646379.pdf",
+    "extraDocs": [
+      {
+        "label": "Thông báo 112/TB-UBND – tài khoản khác kế hoạch, cần xác nhận",
+        "url": "assets/quy-pctt-2026/hai-phong-hai-duong-112.pdf"
+      }
+    ]
   },
   {
     "id": "tuyen-quang-binh-thuan",
@@ -2546,21 +2544,48 @@ window.PCTT_DATA = [
   {
     "id": "khanh-hoa-quy-tinh",
     "province": "Khánh Hòa",
-    "name": "Quỹ PCTT tỉnh Khánh Hòa – thông tin do chủ web cung cấp",
-    "document": "Trích mục 3 hướng dẫn chuyển nộp Quỹ – chưa có bản công văn đầy đủ",
+    "name": "Quỹ PCTT tỉnh Khánh Hòa – chờ công văn năm 2026",
+    "document": "Thông tin chủ web cung cấp – đang đối chiếu với văn bản cũ",
     "date": "Chưa rõ ngày văn bản; tiếp nhận thông tin 30/11/2026",
     "deadline": "Đoạn trích chưa nêu thời hạn nộp. Cần đối chiếu công văn đầy đủ để xác định kỳ thu, đối tượng và hạn áp dụng.",
-    "note": "Thông tin do chủ web cung cấp qua đoạn trích mục 3: các cơ quan, đơn vị, địa phương thực hiện thu Quỹ và gửi vào tài khoản Quỹ PCTT tỉnh Khánh Hòa. Nội dung nộp: Nộp quỹ PCTT năm 2026 – ghi rõ tên đơn vị nộp. Chưa có số, ngày văn bản hoặc PDF đầy đủ để đối chiếu; chưa xác minh độc lập số tài khoản qua nguồn công khai. Đây là hướng dẫn chuyển số tiền đã thu về Quỹ cấp tỉnh, chưa đủ căn cứ áp dụng chung tài khoản này cho mọi doanh nghiệp nộp trực tiếp. Tên nơi mở được giữ theo đoạn trích, chưa xác nhận tên đơn vị Kho bạc hiện hành. Cần xác nhận với cơ quan quản lý Quỹ trước khi chuyển tiền.",
-    "accounts": [
-      {
-        "account": "3761.0.1122654.91099",
-        "payee": "Quỹ phòng, chống thiên tai tỉnh Khánh Hòa",
-        "bank": "Kho bạc Nhà nước tỉnh Khánh Hòa (tên theo đoạn trích được cung cấp)",
-        "scope": "Theo đoạn trích do chủ web cung cấp: các cơ quan, đơn vị, địa phương thực hiện thu Quỹ và chuyển nộp về Quỹ cấp tỉnh; chưa xác minh bản công văn đầy đủ."
-      }
-    ],
+    "note": "Chủ web cung cấp đoạn trích mục 3 có số tài khoản 3761.0.1122654.91099 nhưng chưa có số, ngày văn bản hoặc PDF đầy đủ. Khi rà soát lại, cùng số tài khoản này xuất hiện trong Quyết định 1318/QĐ-UBND ngày 16/05/2018 về kế hoạch thu Quỹ năm 2018. Chưa đủ căn cứ kết luận đoạn trích được lấy từ văn bản năm 2018, cũng chưa xác nhận tài khoản còn áp dụng năm 2026. Tạm không hiển thị ô tài khoản nhận tiền; chờ công văn năm 2026 hoặc xác nhận của cơ quan quản lý Quỹ. Không dùng văn bản cũ để hướng dẫn nộp kỳ hiện tại.",
+    "accounts": [],
     "contact": "Cơ quan quản lý Quỹ PCTT tỉnh Khánh Hòa; đoạn trích chưa có địa chỉ, điện thoại hoặc email.",
     "pdf": "",
-    "source": ""
+    "source": "https://vanbanphapluat.co/quyet-dinh-1318-qd-ubnd-2018-phe-duyet-ke-hoach-thu-quy-phong-chong-thien-tai-khanh-hoa"
+  },
+  {
+    "id": "hai-phong-phu-thai",
+    "province": "Hải Phòng",
+    "name": "Xã Phú Thái",
+    "document": "Kế hoạch 112/KH-UBND",
+    "date": "26/03/2026",
+    "deadline": "Tổ chức kinh tế: tối thiểu 50% trước 30/06/2026, phần còn lại trước 30/11/2026. Cá nhân là cán bộ, công chức, viên chức, người lao động trong cơ quan, đơn vị, trường học: trước 30/06/2026 theo kế hoạch.",
+    "note": "PDF 8 trang trên cổng chính thức Hải Phòng; đã đối chiếu số/ngày trang 1, tài khoản trang 3 và thời hạn trang 4, 6. Nội dung nộp: Tên đơn vị – nộp Quỹ Phòng, chống thiên tai năm 2026. Mốc 15/04/2026 là hạn gửi số liệu kế hoạch thu và đề xuất miễn, giảm, tạm hoãn, không phải hạn chuyển tiền của doanh nghiệp. Tài liệu nhắc Phụ lục 01, 02 nhưng PDF tải được chưa kèm bảng biểu phụ lục; liên hệ xã khi cần mẫu. Đây là kế hoạch ban hành tháng 3, không phải thông báo mới tháng 11.",
+    "accounts": [
+      {
+        "account": "3761.0.1144469.91049",
+        "payee": "Văn phòng HĐND và UBND xã Phú Thái",
+        "bank": "Phòng Giao dịch số 9 – Kho bạc Nhà nước khu vực III",
+        "pages": "3",
+        "scope": "Phòng, ban, ngành, đơn vị, trường học, doanh nghiệp, hợp tác xã và các thôn trên địa bàn xã Phú Thái theo Kế hoạch 112."
+      }
+    ],
+    "contact": "Nguyễn Thị Dung – Phòng Kinh tế xã Phú Thái; 0975.670.685.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-phu-thai-112.pdf",
+    "source": "https://cdn.haiphong.gov.vn/gov-hpg/6847/tintuc/2026/4/112.-ke-hoach-thu-quy-pctt-2026-xa-phu-thai-ct.signed639110918697796781.pdf"
+  },
+  {
+    "id": "hcm-xuan-thoi-son",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Xã Xuân Thới Sơn",
+    "document": "Thông tin triển khai đợt 2; dẫn Thông báo 276/TB-TCKH",
+    "date": "03/11/2026 (ngày đăng và ngày thông báo được bài dẫn)",
+    "deadline": "Trước ngày 30/11/2026 theo bài công bố đợt 2 trên cổng UBND xã.",
+    "note": "Cổng UBND xã Xuân Thới Sơn công bố hướng dẫn các cơ quan, đơn vị, doanh nghiệp và tổ chức trên địa bàn thực hiện thu Quỹ năm 2026 (đợt 2), dẫn Thông báo 276/TB-TCKH ngày 03/11/2026 của Phòng Tài chính – Kế hoạch. Nội dung bài chưa nêu tài khoản; ảnh công khai đọc được là ảnh tiêu đề thông tin đợt 2, chưa phải bản thông báo đầy đủ. Chưa tìm thấy tệp công văn đính kèm để xác nhận tài khoản và mức đóng; cần liên hệ bộ phận tiếp nhận của xã, không dùng tài khoản xã khác.",
+    "accounts": [],
+    "contact": "Phòng Tài chính – Kế hoạch xã Xuân Thới Sơn theo nguồn công bố; bài chưa nêu điện thoại.",
+    "pdf": "",
+    "source": "https://xuanthoison.gov.vn/tin-tuc/xuan-thoi-son-thong-tin-ve-viec-dong-quy-phong-chong-thien-tai-nam-2026-dot-2"
   }
 ];
