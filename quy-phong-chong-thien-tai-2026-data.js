@@ -2542,5 +2542,25 @@ window.PCTT_DATA = [
     "accounts": [],
     "contact": "Phòng Kinh tế xã Tây Phương; bài hướng dẫn chưa nêu điện thoại cán bộ tiếp nhận.",
     "source": "https://tayphuong.hanoi.gov.vn/tin-tuc-su-kien/tay-phuong-trien-khai-chinh-sach-ho-ngheo-ho-can-ngheo-va-quy-phong-chong-thien-tai-nam-2026-27692605071807218.htm"
+  },
+  {
+    "id": "khanh-hoa-quy-tinh",
+    "province": "Khánh Hòa",
+    "name": "Quỹ PCTT tỉnh Khánh Hòa – thông tin do chủ web cung cấp",
+    "document": "Trích mục 3 hướng dẫn chuyển nộp Quỹ – chưa có bản công văn đầy đủ",
+    "date": "Chưa rõ ngày văn bản; tiếp nhận thông tin 30/11/2026",
+    "deadline": "Đoạn trích chưa nêu thời hạn nộp. Cần đối chiếu công văn đầy đủ để xác định kỳ thu, đối tượng và hạn áp dụng.",
+    "note": "Thông tin do chủ web cung cấp qua đoạn trích mục 3: các cơ quan, đơn vị, địa phương thực hiện thu Quỹ và gửi vào tài khoản Quỹ PCTT tỉnh Khánh Hòa. Nội dung nộp: Nộp quỹ PCTT năm 2026 – ghi rõ tên đơn vị nộp. Chưa có số, ngày văn bản hoặc PDF đầy đủ để đối chiếu; chưa xác minh độc lập số tài khoản qua nguồn công khai. Đây là hướng dẫn chuyển số tiền đã thu về Quỹ cấp tỉnh, chưa đủ căn cứ áp dụng chung tài khoản này cho mọi doanh nghiệp nộp trực tiếp. Tên nơi mở được giữ theo đoạn trích, chưa xác nhận tên đơn vị Kho bạc hiện hành. Cần xác nhận với cơ quan quản lý Quỹ trước khi chuyển tiền.",
+    "accounts": [
+      {
+        "account": "3761.0.1122654.91099",
+        "payee": "Quỹ phòng, chống thiên tai tỉnh Khánh Hòa",
+        "bank": "Kho bạc Nhà nước tỉnh Khánh Hòa (tên theo đoạn trích được cung cấp)",
+        "scope": "Theo đoạn trích do chủ web cung cấp: các cơ quan, đơn vị, địa phương thực hiện thu Quỹ và chuyển nộp về Quỹ cấp tỉnh; chưa xác minh bản công văn đầy đủ."
+      }
+    ],
+    "contact": "Cơ quan quản lý Quỹ PCTT tỉnh Khánh Hòa; đoạn trích chưa có địa chỉ, điện thoại hoặc email.",
+    "pdf": "",
+    "source": ""
   }
 ];
