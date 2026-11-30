@@ -2479,5 +2479,64 @@ window.PCTT_DATA = [
         "url": "assets/quy-pctt-2026/ha-tinh-duc-thinh-phu-luc.pdf"
       }
     ]
+  },
+  {
+    "id": "hcm-binh-thoi",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Bình Thới",
+    "document": "Công văn 2857/UBND-KTHTĐT – đôn đốc doanh nghiệp nộp Quỹ",
+    "date": "24/07/2026",
+    "deadline": "Tổ chức kinh tế trên địa bàn: nộp tối thiểu 50% trước 31/07/2026; số còn lại trước 30/11/2026 theo công văn.",
+    "note": "Bản sao ký số 10 trang được Thư Viện Pháp Luật đăng lại, gồm công văn và danh sách doanh nghiệp. Đã đối chiếu trực quan trang 1–2: đây là Công văn 2857, không phải Kế hoạch như nhãn trong bài tổng hợp. Công văn dẫn Kế hoạch 2318/KH-UBND ngày 22/06/2026 và Thông báo 2535/TB-UBND ngày 03/07/2026. Nội dung chuyển khoản: Mã số thuế – Tên đơn vị – Nộp Quỹ PCTT 2026. Doanh nghiệp kiểm tra danh sách kèm theo và xác nhận với phường nếu chưa rõ khoản phải nộp.",
+    "accounts": [
+      {
+        "account": "123000176610",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Bình Thới",
+        "bank": "VietinBank – Chi nhánh 11",
+        "pages": "1",
+        "scope": "Doanh nghiệp trên địa bàn phường Bình Thới theo công văn và danh sách kèm theo."
+      }
+    ],
+    "contact": "Phòng Kinh tế, Hạ tầng và Đô thị phường Bình Thới; công văn chưa nêu điện thoại. Địa chỉ ngân hàng ghi trong công văn: 1443–1445–1447 đường 3/2, phường Minh Phụng.",
+    "pdf": "assets/quy-pctt-2026/hcm-binh-thoi-2857.pdf",
+    "source": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tong-hop-cong-van-nop-quy-phong-chong-thien-tai-168-phuong-xa-tphcm-2026-chi-tiet-nhu-the-nao-138112149.html"
+  },
+  {
+    "id": "hcm-binh-hung",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Xã Bình Hưng",
+    "document": "Thông báo 4562/TB-UBND – bản chụp hai trang",
+    "date": "13/11/2026",
+    "deadline": "Thông báo ghi hoàn thành trước 30/12/2026, khác mốc chung trước 30/11. Chưa có quyết định điều chỉnh hạn của UBND cấp tỉnh để đối chiếu; cần xác nhận với UBND xã, không tự coi đây là quyết định gia hạn.",
+    "note": "Bản chụp hai trang có chữ ký, con dấu được Thư Viện Pháp Luật đăng lại; chưa tìm được bản PDF gốc trên cổng xã. Đối chiếu tài khoản tại mục 3 trang 1: tài khoản ngân hàng ủy nhiệm thu là 6440203100039; số 3723.0.1168899.91049 là tài khoản của Phòng Kinh tế xã được yêu cầu ghi trong nội dung nộp. Nội dung: Tên đơn vị – số tiền Quỹ của doanh nghiệp – số tiền Quỹ thu từ người lao động – Nộp Quỹ PCTT Thành phố năm 2026 vào TK 3723.0.1168899.91049 của Phòng Kinh tế xã Bình Hưng. Thông báo còn ghi mức người lao động cố định 100.000 đồng/người/năm; cần xác nhận cách tính, không áp dụng số này cho đơn vị ngoài phạm vi thông báo. Giữ nguyên bản chụp để người nộp đối chiếu.",
+    "accounts": [
+      {
+        "account": "6440203100039",
+        "payee": "Kho bạc Nhà nước Khu vực II – Phòng giao dịch số 5",
+        "bank": "Agribank – Chi nhánh Nam TP. Hồ Chí Minh (tài khoản ủy nhiệm thu)",
+        "pages": "1 của bản chụp hai trang",
+        "scope": "Doanh nghiệp, tổ chức kinh tế thuộc danh sách triển khai thu Quỹ tại xã Bình Hưng theo Thông báo 4562; phải ghi tài khoản Phòng Kinh tế xã trong nội dung nộp và xác nhận khoản thu với xã."
+      }
+    ],
+    "contact": "Phòng Kinh tế xã Bình Hưng; bản chụp chưa nêu điện thoại.",
+    "source": "https://thuvienphapluat.vn/hoi-dap-phap-luat/tong-hop-stk-nop-quy-phong-chong-thien-tai-168-phuong-xa-tphcm-2026-chi-tiet-nhu-the-nao-138112168.html",
+    "extraDocs": [
+      {
+        "label": "Mở bản chụp thông báo (hai trang)",
+        "url": "assets/quy-pctt-2026/hcm-binh-hung-4562.jpg"
+      }
+    ]
+  },
+  {
+    "id": "hn-tay-phuong",
+    "province": "Hà Nội",
+    "name": "Xã Tây Phương",
+    "document": "Thông tin chính thức về triển khai thu Quỹ PCTT năm 2026",
+    "date": "09/05/2026 (ngày đăng tin)",
+    "deadline": "Bài công bố trên cổng xã nêu cá nhân hoàn thành trước 31/07/2026; tổ chức, doanh nghiệp hoàn thành trước 30/11/2026.",
+    "note": "Nguồn cổng thông tin điện tử xã Tây Phương: hội nghị ngày 07/05/2026 triển khai công tác thu, chi Quỹ năm 2026. Bài viết hướng dẫn các cơ quan, đơn vị, trường học, doanh nghiệp và người lao động đóng góp theo quy định, rà soát các trường hợp miễn, giảm. Đây là thông tin triển khai của địa phương, chưa phải bản công văn đính kèm. Chưa tìm thấy số, ngày kế hoạch hoặc tài khoản nhận tiền trong nguồn này; liên hệ Phòng Kinh tế xã để xác nhận trước khi nộp.",
+    "accounts": [],
+    "contact": "Phòng Kinh tế xã Tây Phương; bài hướng dẫn chưa nêu điện thoại cán bộ tiếp nhận.",
+    "source": "https://tayphuong.hanoi.gov.vn/tin-tuc-su-kien/tay-phuong-trien-khai-chinh-sach-ho-ngheo-ho-can-ngheo-va-quy-phong-chong-thien-tai-nam-2026-27692605071807218.htm"
   }
 ];
