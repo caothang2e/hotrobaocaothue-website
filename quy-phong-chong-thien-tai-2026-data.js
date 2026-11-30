@@ -972,14 +972,32 @@ window.PCTT_DATA = [
     "id": "hai-ba-trung",
     "province": "Hà Nội",
     "name": "Phường Hai Bà Trưng",
-    "document": "Kế hoạch 177/KH-UBND",
-    "date": "13/05/2026",
-    "deadline": "Cá nhân: trước 31/07/2026. Tổ chức kinh tế: tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026. Tổ dân phố nộp danh sách và tiền về Phòng Văn hóa – Xã hội trước 20/07/2026.",
-    "note": "Đã đối chiếu trực quan: số kế hoạch trên bản gốc là 177/KH-UBND, không lấy số 41 từ tên file trên kho đính kèm. PDF 5 trang chưa công bố số tài khoản cụ thể; chưa hiển thị thông tin chuyển khoản, cần xác nhận với phường. Tài liệu có nhắc biểu chi tiết nhưng file tìm được chưa có biểu đó.",
-    "accounts": [],
-    "contact": "Phòng Kinh tế, Hạ tầng và Đô thị phường (theo phần tổ chức thực hiện; tài liệu chưa nêu điện thoại).",
-    "pdf": "assets/quy-pctt-2026/hai-ba-trung-177.pdf",
-    "source": "https://haibatrung.hanoi.gov.vn/trang-chu/ke-hoach-trien-khai-thuc-hien-thu-quy-phong-chong-thien-tai-tren-dia-ban-phuong-hbt-nam-2026-2814260515205743365.htm"
+    "document": "Công văn 3168/UBND-HTĐT&MT",
+    "date": "24/11/2026",
+    "deadline": "Hoàn thành trước ngày 30/11/2026, theo mục 5 của công văn đôn đốc.",
+    "note": "Bản ký 2 trang do người dùng cung cấp; đã đối chiếu số/ngày trên trang 1 và tài khoản tại trang 2. Bổ sung thông tin thu mới so với Kế hoạch 177/KH-UBND trước đây chưa có số tài khoản. Nội dung chuyển tiền của doanh nghiệp: Nộp quỹ Phòng chống thiên tai năm 2026 của – Tên doanh nghiệp/Tên tổ chức kinh doanh – Mã số thuế – phường Hai Bà Trưng. Tổ trưởng tổ dân phố nộp tiền thu được về Phòng Văn hóa – Xã hội phường; không nhầm với hướng dẫn chuyển khoản dành cho cơ quan, đơn vị và doanh nghiệp. Công văn dẫn Kế hoạch 441/KH-UBND của Thành phố, nhưng tệp được cung cấp chưa kèm kế hoạch này. Giữ Kế hoạch 177 để tham khảo, không coi tài liệu cũ là nguồn công bố công văn mới.",
+    "accounts": [
+      {
+        "account": "3761.0.1176833.91049",
+        "payee": "Phòng Hạ tầng - Đô thị và Môi trường phường Hai Bà Trưng",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng Giao dịch số 2",
+        "pages": "2",
+        "scope": "Cơ quan, đơn vị, tổ chức, doanh nghiệp và tổ chức kinh doanh trên địa bàn phường Hai Bà Trưng theo Công văn 3168."
+      }
+    ],
+    "contact": "Phòng Hạ tầng, Đô thị và Môi trường phường Hai Bà Trưng là đầu mối theo dõi, đôn đốc, hướng dẫn; công văn chưa nêu số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hai-ba-trung-3168.pdf",
+    "source": "",
+    "extraDocs": [
+      {
+        "label": "Kế hoạch 177/KH-UBND ngày 13/05/2026 – tài liệu cũ",
+        "url": "assets/quy-pctt-2026/hai-ba-trung-177.pdf"
+      },
+      {
+        "label": "Nguồn công bố Kế hoạch 177 – tài liệu cũ",
+        "url": "https://haibatrung.hanoi.gov.vn/trang-chu/ke-hoach-trien-khai-thuc-hien-thu-quy-phong-chong-thien-tai-tren-dia-ban-phuong-hbt-nam-2026-2814260515205743365.htm"
+      }
+    ]
   },
   {
     "id": "phu-thuong",
