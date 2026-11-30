@@ -2413,5 +2413,71 @@ window.PCTT_DATA = [
     ],
     "contact": "Phòng Kinh tế xã Hát Môn; thông báo chưa nêu số điện thoại.",
     "pdf": "assets/quy-pctt-2026/hn-hat-mon-160.pdf"
+  },
+  {
+    "id": "hai-phong-bac-an-phu",
+    "province": "Hải Phòng",
+    "name": "Phường Bắc An Phụ",
+    "document": "Kế hoạch 117/KH-UBND",
+    "date": "14/04/2026",
+    "deadline": "Cá nhân: trước 31/07/2026. Tổ chức kinh tế trong nước trên địa bàn: tối thiểu 50% trước 31/07, phần còn lại trước 30/11/2026.",
+    "note": "Nguồn PDF 8 trang trên cổng thông tin Hải Phòng, kèm phụ lục kế hoạch thu. Đã đối chiếu số/ngày tại trang 1 và tiến độ tại trang 3. Các cơ quan, đơn vị trực thuộc Đảng ủy, UBND, MTTQ và tổ chức chính trị – xã hội nộp trực tiếp tại Phòng Kinh tế, Hạ tầng và Đô thị trước 31/07/2026. Văn bản chưa nêu số tài khoản chuyển khoản cho doanh nghiệp; liên hệ phường để xác nhận nơi tiếp nhận và tình trạng nộp hiện tại.",
+    "accounts": [],
+    "contact": "Phòng Kinh tế, Hạ tầng và Đô thị phường Bắc An Phụ; văn bản chưa nêu điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-bac-an-phu-117.pdf",
+    "source": "https://cdn.haiphong.gov.vn/gov-hpg/6780/tintuc/2026/4/21.4-ke-hoach-thu-quy-phong-chong-thien-tai639123832347315906.pdf"
+  },
+  {
+    "id": "hai-phong-hai-duong",
+    "province": "Hải Phòng",
+    "name": "Phường Hải Dương",
+    "document": "Kế hoạch 01/KH-BCH",
+    "date": "13/04/2026",
+    "deadline": "Theo mục IV.2: các đơn vị, tổ dân phố tổ chức thu từ 15/04 đến 31/05/2026; nộp về Ban Chỉ huy phường từ 01/06 đến 30/06/2026. Đây là tiến độ trong kế hoạch tháng 4; liên hệ phường xác nhận việc tiếp nhận hiện tại.",
+    "note": "Nguồn PDF 5 trang trên cổng thông tin Hải Phòng. Đã đối chiếu trực quan số/ngày tại trang 1, tài khoản và tiến độ tại trang 4. Nội dung nộp ghi tên, địa chỉ đơn vị, nộp Quỹ PCTT năm 2026 và số điện thoại liên hệ. Một số viện dẫn về lương tối thiểu và miễn đóng trong bản kế hoạch cần đối chiếu quy định hiện hành, không dùng để tự suy ra mức đóng hoặc điều kiện miễn của doanh nghiệp.",
+    "accounts": [
+      {
+        "account": "3761.0.1144309.91049",
+        "payee": "Văn phòng HĐND & UBND phường Hải Dương",
+        "bank": "Phòng Giao dịch số 5 – Kho bạc Nhà nước Khu vực III",
+        "pages": "4",
+        "scope": "Các đơn vị, tổ dân phố nộp về Ban Chỉ huy PCTT, TKCN và Phòng thủ dân sự phường Hải Dương theo mục IV.2 Kế hoạch 01; xác nhận khoản của doanh nghiệp với bộ phận tiếp nhận."
+      }
+    ],
+    "contact": "Nguyễn Thị Thu Hà – Chuyên viên Phòng Kinh tế, Hạ tầng và Đô thị; 0355.737.495.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-hai-duong-01.pdf",
+    "source": "https://cdn.haiphong.gov.vn/gov-hpg/6804/tintuc/2026/4/ke-hoach-thu-quy-pctt-2026.signed639118663042646379.pdf"
+  },
+  {
+    "id": "tuyen-quang-binh-thuan",
+    "province": "Tuyên Quang",
+    "name": "Phường Bình Thuận",
+    "document": "Kế hoạch 119/KH-UBND",
+    "date": "08/05/2026",
+    "deadline": "Riêng năm 2026: thu, nộp xong trước 30/05/2026 theo mục II.3. Các mốc 31/07 và 30/11 ở phần kế tiếp được ghi cho các năm tiếp theo, không phải thông báo gia hạn năm 2026.",
+    "note": "Nguồn PDF 4 trang từ kho dữ liệu chính thức tỉnh Tuyên Quang; đối chiếu số/ngày tại trang 1 và tiến độ tại trang 3. Tổ dân phố, cơ quan, đơn vị, công ty, doanh nghiệp thuộc phạm vi quản lý của Thuế cơ sở có trụ sở trên địa bàn nộp về Quỹ PCTT phường Bình Thuận để tổng hợp nộp cấp trên. Tài liệu chưa nêu số tài khoản; chưa kèm bảng phụ lục được nhắc trong kế hoạch. Liên hệ phường xác nhận thông tin tiếp nhận hiện tại.",
+    "accounts": [],
+    "contact": "UBND phường Bình Thuận, Tuyên Quang; văn bản chưa nêu điện thoại.",
+    "pdf": "assets/quy-pctt-2026/tuyen-quang-binh-thuan-119.pdf",
+    "source": "https://khodulieu.sohoa.tuyenquang.gov.vn/congthongtin/media/456b17c75cfc380c94bb54a3513fe7bc.pdf"
+  },
+  {
+    "id": "ha-tinh-duc-thinh",
+    "province": "Hà Tĩnh",
+    "name": "Xã Đức Thịnh",
+    "document": "Kế hoạch 1500/KH-UBND và phụ lục thu Quỹ",
+    "date": "22/05/2026",
+    "deadline": "Theo mục V: hoàn thành thu và nộp Quỹ trước 31/05/2026. Mốc trước 07/06/2026 là đối chiếu, quyết toán và báo cáo cấp trên, không phải hạn nộp của doanh nghiệp.",
+    "note": "Kế hoạch 5 trang và phụ lục 8 trang từ cổng thông tin xã Đức Thịnh. Doanh nghiệp kê khai, nộp khoản của tổ chức và người lao động; các khoản thu nộp về Phòng Kinh tế xã. Hai tài liệu ghi khác nhau về tỷ lệ giữ lại/chuyển cấp trên của địa phương; cần xác nhận với Phòng Kinh tế, không dùng tỷ lệ phân bổ nội bộ để giảm khoản doanh nghiệp phải đóng. Tài liệu chưa nêu số tài khoản; liên hệ xã xác nhận tiến độ và cách nộp hiện tại.",
+    "accounts": [],
+    "contact": "Phòng Kinh tế xã Đức Thịnh, Hà Tĩnh; kế hoạch chưa nêu điện thoại.",
+    "pdf": "assets/quy-pctt-2026/ha-tinh-duc-thinh-1500.pdf",
+    "source": "https://ducthinh.hatinh.gov.vn/vi/bai-viet/ke-hoach-thu-quy-phong-chong-thien-tai-nam-2026-cua-xa-duc-thinh",
+    "extraDocs": [
+      {
+        "label": "Phụ lục kế hoạch thu PDF",
+        "url": "assets/quy-pctt-2026/ha-tinh-duc-thinh-phu-luc.pdf"
+      }
+    ]
   }
 ];
