@@ -2241,5 +2241,59 @@ window.PCTT_DATA = [
     ],
     "contact": "Phòng Xây dựng và Môi trường phường Hải An.",
     "pdf": "assets/quy-pctt-2026/hai-phong-hai-an-4456.pdf"
+  },
+  {
+    "id": "hai-phong-ha-bac",
+    "province": "Hải Phòng",
+    "name": "Xã Hà Bắc",
+    "document": "Kế hoạch 135/KH-UBND",
+    "date": "01/04/2026",
+    "deadline": "Cá nhân: trước 31/07/2026; tổ chức kinh tế: tối thiểu 50% trước 31/07, số còn lại trước 30/11/2026.",
+    "note": "Kế hoạch gốc trên kho công khai của cổng Hải Phòng, áp dụng trên địa bàn xã Hà Bắc. Doanh nghiệp lập kế hoạch đóng góp của đơn vị và thu khoản của người lao động do mình quản lý. Văn bản nêu nộp vào tài khoản Quỹ của xã nhưng không công bố số tài khoản; cần liên hệ Phòng Kinh tế để lấy thông tin nhận tiền hiện hành. Đây là kế hoạch thu của xã, không phải thông báo thay tài khoản hoặc gia hạn.",
+    "accounts": [],
+    "contact": "Phòng Kinh tế xã Hà Bắc.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-ha-bac-135.pdf",
+    "source": "https://cdn.haiphong.gov.vn/gov-hpg/6799/tintuc/2026/4/kh-thu-quy-pctt-nam-2026.signed639112864865429909.pdf"
+  },
+  {
+    "id": "hai-phong-bach-dang",
+    "province": "Hải Phòng",
+    "name": "Phường Bạch Đằng",
+    "document": "Thông báo 463/TB-UBND",
+    "date": "18/05/2026",
+    "deadline": "Cá nhân: trước 31/07/2026; tổ chức kinh tế: tối thiểu 50% trước 30/07, số còn lại trước 30/11/2026 (theo văn bản).",
+    "note": "Đã đối chiếu số/ngày trên trang 1, thời hạn tại trang 2 và tài khoản tại trang 3 của PDF gốc. Ngày 20/05/2026 là hạn gửi danh sách rà soát/kế hoạch và đề xuất miễn, giảm, không phải hạn chuyển tiền. Nội dung nộp tiền: Nộp quỹ Phòng chống thiên tai năm 2026 (hoặc nợ cũ nếu có). Cấp chứng từ cho người lao động để tránh thu trùng tại nơi cư trú. Thông báo ghi mốc tối thiểu 50% trước 30/07; giữ nguyên theo tài liệu, xác nhận với phường nếu cần làm rõ.",
+    "accounts": [
+      {
+        "account": "3761.0.9130056.91049",
+        "payee": "Ban Chỉ huy phòng thủ dân sự phường Bạch Đằng",
+        "bank": "Kho bạc Nhà nước Khu vực III – Phòng giao dịch số 2; văn bản hướng dẫn nộp qua BIDV",
+        "pages": "3",
+        "scope": "Doanh nghiệp, hợp tác xã, quỹ tín dụng, văn phòng đại diện, chi nhánh sản xuất – kinh doanh trên địa bàn phường Bạch Đằng theo Thông báo 463."
+      }
+    ],
+    "contact": "Đinh Thị Hà Oanh – 0382.130.496; dinhthihaoanh87@haiphong.gov.vn; Phòng Kinh tế, Hạ tầng và Đô thị, số 23 Trần Quốc Bảo, TDP Hoàng Tôn.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-bach-dang-463.pdf",
+    "source": "https://cdn.haiphong.gov.vn/gov-hpg/6782/tintuc/2026/5/tb-463-ve-viec-ra-soat-xay-dung-ke-hoach-thu-quy-phong-chong-thien-tai-va-de-xuat-danh-sach-mien-giam-tam-hoan-dong-gop-quy-phong-chong-thien-tai-nam-2026639147125716920406.pdf"
+  },
+  {
+    "id": "hcm-tan-phuoc",
+    "province": "TP. Hồ Chí Minh",
+    "name": "Phường Tân Phước",
+    "document": "Hướng dẫn triển khai thu Quỹ năm 2026 (đợt 2) trên cổng phường",
+    "date": "14/10/2026 (ngày đăng hướng dẫn)",
+    "deadline": "Doanh nghiệp, tổ chức kinh tế thuộc danh sách triển khai đợt 2: hoàn thành trước 30/11/2026.",
+    "note": "Nguồn là bài hướng dẫn trên cổng thông tin UBND phường Tân Phước, chưa kèm PDF công văn ký để lưu. Áp dụng cho tổ chức kinh tế, doanh nghiệp và người lao động thuộc diện đóng trên địa bàn phường; không suy rộng mức thu người lao động trong bài cho nơi khác. Nội dung chuyển khoản ghi rõ tên đơn vị nộp Quỹ năm 2026, số tiền Quỹ của doanh nghiệp và số tiền thu từ người lao động. Chưa thấy bài nêu số/ngày ban hành công văn riêng.",
+    "accounts": [
+      {
+        "account": "3723.0.1148808.91049",
+        "payee": "Phòng Kinh tế Hạ tầng và Đô thị phường Tân Phước",
+        "bank": "Kho bạc Nhà nước Khu vực II – Phòng Giao dịch số 13",
+        "scope": "Doanh nghiệp, tổ chức kinh tế thuộc danh sách đợt 2 tại phường Tân Phước, TP. Hồ Chí Minh; theo bài hướng dẫn của phường."
+      }
+    ],
+    "contact": "Văn phòng UBND phường Tân Phước: (0254) 3.936807; số 2102 Quốc lộ 51, KP. Tân Lộc.",
+    "pdf": "",
+    "source": "https://phuongtanphuoc.gov.vn/thong-bao-trien-khai-thu-quy-phong-chong-thien-tai-nam-2026-dot-2/"
   }
 ];
