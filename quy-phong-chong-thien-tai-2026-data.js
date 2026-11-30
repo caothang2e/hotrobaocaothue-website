@@ -2598,13 +2598,21 @@ window.PCTT_DATA = [
     "id": "hn-long-bien",
     "province": "Hà Nội",
     "name": "Phường Long Biên",
-    "document": "Đầu mối Công văn 3670/UBND-HTĐT&MT – chờ đối chiếu bản ký",
-    "date": "12/11/2026 (theo bài tổng hợp)",
-    "deadline": "Nguồn tổng hợp nêu đợt nộp từ 16/11/2026 đến 25/11/2026; đã qua thời gian này, cần liên hệ phường để xác nhận việc tiếp nhận.",
-    "note": "Rà soát ngày 30/11/2026: tìm thấy bài Thư Viện Pháp Luật đăng lúc 14:59 cùng ngày dẫn Công văn 3670 về thay đổi tài khoản thu Quỹ. Chưa tải được bản công văn ký để kiểm tra, vì vậy chưa hiển thị tài khoản chuyển tiền. Không coi ngày đăng bài là ngày ban hành công văn hoặc gia hạn nộp. Chờ đối chiếu tài liệu gốc trước khi cập nhật tài khoản.",
-    "accounts": [],
+    "document": "Công văn 3670/UBND-HTĐT&MT",
+    "date": "12/11/2026",
+    "deadline": "Thời gian nộp theo công văn: từ 16/11/2026 đến 25/11/2026. Đã qua thời gian này; liên hệ phường để xác nhận tiếp nhận, chưa có căn cứ gia hạn.",
+    "note": "Đã đối chiếu trực tiếp bản công văn có chữ ký, đóng dấu do người dùng cung cấp ngày 30/11/2026. Văn bản thay đổi thông tin tài khoản, dẫn Công văn 3576/UBND-HTĐT&MT ngày 06/11/2026 về đôn đốc nộp Quỹ. File nhận được gồm 1 trang công văn; biểu chi tiết được nhắc trong văn bản chưa có trong file này.",
+    "accounts": [
+      {
+        "account": "3761.0.1148757.91049",
+        "payee": "Phòng Hạ tầng - Đô thị và Môi trường phường Long Biên",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 6",
+        "pages": "1",
+        "scope": "Các phòng, ban, đơn vị, tổ chức và cá nhân trên địa bàn phường Long Biên theo Công văn 3670."
+      }
+    ],
     "contact": "",
-    "pdf": "",
-    "source": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/stk-nop-quy-phong-chong-thien-tai-phuong-long-bien-tp-ha-noi-2026-chi-tiet-thoi-han-nop-quy-thien-t-304797.html"
+    "pdf": "assets/quy-pctt-2026/long-bien-3670.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/tranthikhanhphuong/2026-11-30/CV-3670-1.pdf"
   }
 ];
