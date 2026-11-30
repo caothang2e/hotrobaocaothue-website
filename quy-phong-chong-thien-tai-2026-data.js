@@ -2614,5 +2614,26 @@ window.PCTT_DATA = [
     "contact": "",
     "pdf": "assets/quy-pctt-2026/long-bien-3670.pdf",
     "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/tranthikhanhphuong/2026-11-30/CV-3670-1.pdf"
+  },
+  {
+    "id": "hn-van-mieu-quoc-tu-giam",
+    "province": "Hà Nội",
+    "name": "Phường Văn Miếu - Quốc Tử Giám",
+    "document": "Công văn 238/UBND-HTĐTMT",
+    "date": "27/11/2026",
+    "deadline": "Các cơ quan, tổ chức, doanh nghiệp và cá nhân chưa nộp hoặc nộp chưa đủ Quỹ năm 2026: hoàn thành từ 30/11/2026 đến hết 10/12/2026 (mục 3, trang 3).",
+    "note": "Đối chiếu bản PDF 4 trang có chữ ký, đóng dấu do người dùng cung cấp ngày 30/11/2026. Doanh nghiệp đóng 0,02% tổng tài sản theo báo cáo tài chính lập ngày 31/12 năm trước, tối thiểu 500.000 đồng, tối đa 100 triệu đồng; thu, nộp riêng phần người lao động thuộc diện đóng. Nội dung chuyển khoản: [Tên đơn vị] - [Mã số thuế] nộp Quỹ PCTT năm 2026. Sau khi nộp, gửi chứng từ và danh sách cán bộ, người lao động đã đóng về Phòng Kinh tế để đối chiếu. Mốc 15/02/2027 ở trang 4 là hạn quyết toán của cơ quan phường, không phải hạn nộp của doanh nghiệp.",
+    "accounts": [
+      {
+        "account": "3761.0.1148812.91049",
+        "payee": "Quỹ phòng, chống thiên tai",
+        "bank": "Kho bạc Nhà nước khu vực I - Phòng Kinh tế phường Văn Miếu - Quốc Tử Giám (ghi theo mục 4.2 của văn bản)",
+        "pages": "3",
+        "scope": "Cơ quan, đơn vị, tổ chức kinh tế, doanh nghiệp trên địa bàn phường Văn Miếu - Quốc Tử Giám."
+      }
+    ],
+    "contact": "Phòng Kinh tế: đồng chí Nguyễn Thị Ngọc Hà, số 118 Đê La Thành; nhận chứng từ và danh sách người đã đóng. Cá nhân thuộc tổ dân phố: nộp qua tổ trưởng, gửi về Văn phòng HĐND và UBND phường (bộ phận Kế toán), số 188 phố Kim Hoa.",
+    "pdf": "assets/quy-pctt-2026/van-mieu-quoc-tu-giam-238.pdf",
+    "source": ""
   }
 ];
