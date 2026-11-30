@@ -94,6 +94,48 @@ const laborEmails = {
 const laborCities = ['Cần Thơ', 'Đà Nẵng', 'Đồng Nai', 'Hà Nội', 'Hải Phòng', 'Hồ Chí Minh', 'Huế'];
 
 const laborEntries = {
+  "Thái Nguyên": [
+  {
+    "name": "Sở Nội vụ tỉnh Thái Nguyên",
+    "deadline": "Trước ngày 05/12/2026",
+    "skipPaperInstruction": true,
+    "note": "Công văn 10062/SNV-LĐVL ngày 17/11/2026: sử dụng Mẫu 01/PLI. Trường hợp nộp bản giấy, gửi đến Sở Nội vụ tại số 17 đường Đội Cấn, phường Phan Đình Phùng; đồng thời nhập số liệu qua biểu mẫu được công văn dẫn, đính kèm PDF đã ký số hoặc bản scan có ký tên, đóng dấu và file Excel (.xls, .xlsx). Thông báo cho cơ quan BHXH nơi đặt trụ sở, chi nhánh, văn phòng đại diện. Đơn vị trong KCN còn phải gửi Ban Quản lý KCN theo mục 2. Sở ghi không tiếp nhận sau hạn. Đã đối chiếu số/ngày, chữ ký, con dấu và link trong PDF 3 trang được Thư Viện Pháp Luật đăng lại; chưa truy cập được nội dung biểu mẫu do yêu cầu đăng nhập hoặc quyền truy cập, chưa kiểm tra câu hỏi bên trong và không gửi thử. Công văn không chỉ định email tiếp nhận báo cáo.",
+    "links": [
+      [
+        "Xem Công văn 10062/SNV-LĐVL ngày 17/11/2026 (PDF)",
+        "assets/bao-cao-lao-dong-2026/thai-nguyen-10062.pdf"
+      ],
+      [
+        "Mở biểu mẫu theo công văn (cần đăng nhập/quyền truy cập)",
+        "https://forms.gle/xNtbbFq4KZvs1EHb7",
+        "submit"
+      ],
+      [
+        "Nguồn bản công văn Thái Nguyên (PDF đăng lại)",
+        "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat-doanh-nghiep/ngothituyetnhi/2026-11-28/Cong-van-10062.pdf"
+      ]
+    ]
+  }
+],
+  "Phú Thọ": [
+  {
+    "name": "Sở Nội vụ tỉnh Phú Thọ · Hướng dẫn định kỳ",
+    "deadline": "Báo cáo cả năm: trước ngày 05/12/2026 theo hướng dẫn định kỳ",
+    "skipPaperInstruction": true,
+    "note": "Công văn 5023/SNV-LĐVL ngày 10/06/2026 hướng dẫn cả báo cáo 6 tháng đầu năm và báo cáo cả năm theo Mẫu 01/PLI. Khi nộp bản giấy, gửi trực tiếp đến Sở Nội vụ, số 370 đường Nguyễn Tất Thành, phường Việt Trì, tỉnh Phú Thọ. Doanh nghiệp trong KCN gửi báo cáo về Ban Quản lý các KCN tỉnh theo mục 3. Văn bản nhắc đồng thời thông báo đến cơ quan BHXH. Đã đối chiếu số/ngày, địa chỉ, phạm vi và hạn cả năm trong PDF 2 trang có chữ ký, con dấu được Thư Viện Pháp Luật đăng lại. Đây là văn bản ban hành tháng 6 có hướng dẫn báo cáo năm, không phải công văn mới tháng 11. Chưa có biểu mẫu nộp trực tuyến riêng hoặc email tiếp nhận được chỉ định trong tài liệu này.",
+    "links": [
+      [
+        "Xem Công văn 5023/SNV-LĐVL ngày 10/06/2026 (PDF)",
+        "assets/bao-cao-lao-dong-2026/phu-tho-5023.pdf"
+      ],
+      [
+        "Nguồn bản công văn Phú Thọ (PDF đăng lại)",
+        "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/hoi-dap-phap-luat/tathanhthao/2026-11-30/Huong-dan-nop-bao-cao-tinh-hinh-su-dung-lao-dong.pdf"
+      ]
+    ]
+  }
+],
+
   'Cần Thơ': [{
     name: 'Sở Nội vụ TP. Cần Thơ',
     deadline: 'Báo cáo năm: trước ngày 05/12/2026',
