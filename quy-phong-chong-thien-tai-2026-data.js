@@ -2635,5 +2635,32 @@ window.PCTT_DATA = [
     "contact": "Phòng Kinh tế: đồng chí Nguyễn Thị Ngọc Hà, số 118 Đê La Thành; nhận chứng từ và danh sách người đã đóng. Cá nhân thuộc tổ dân phố: nộp qua tổ trưởng, gửi về Văn phòng HĐND và UBND phường (bộ phận Kế toán), số 188 phố Kim Hoa.",
     "pdf": "assets/quy-pctt-2026/van-mieu-quoc-tu-giam-238.pdf",
     "source": ""
+  },
+  {
+    "id": "hai-phong-pham-su-manh",
+    "province": "Hải Phòng",
+    "name": "Phường Phạm Sư Mạnh",
+    "document": "Thông báo 195/TB-UBND",
+    "date": "29/09/2026",
+    "deadline": "Theo mục 3 của thông báo: doanh nghiệp, tổ chức kinh tế nộp ít nhất 50% trước 30/11/2026, phần còn lại trước 25/12/2026; cơ quan, đơn vị chuyển khoản trước 25/12/2026. Lao động tự do nộp qua tổ dân phố trước 30/11/2026.",
+    "note": "Đối chiếu bản quét có chữ ký, đóng dấu trên cổng phường (bài đăng 10/11/2026), rà soát ngày 30/11/2026. Giữ nguyên PDF 12 trang, gồm 2 trang thông báo và các bảng kế hoạch thu kèm theo. Mốc 25/12/2026 là tiến độ nêu trong thông báo riêng của phường; không áp dụng cho địa phương khác. Đơn vị còn nợ Quỹ năm 2025 được yêu cầu nộp bổ sung cùng đợt năm 2026. Mức thu người lao động theo bảng kèm được lập cho các đối tượng cụ thể; cần đối chiếu danh sách, miễn giảm và trường hợp đã đóng trước khi nộp.",
+    "accounts": [
+      {
+        "account": "3761.0.9130688.91049",
+        "payee": "Quỹ phòng chống thiên tai phường Phạm Sư Mạnh",
+        "bank": "Kho bạc Nhà nước khu vực III – Phòng giao dịch số 9",
+        "pages": "2",
+        "scope": "Các cơ quan, đơn vị, doanh nghiệp, tổ chức kinh tế và cá nhân trên địa bàn phường Phạm Sư Mạnh theo Thông báo 195."
+      }
+    ],
+    "contact": "Ông Nguyễn Lê Hưng – Phòng Kinh tế, Hạ tầng và Đô thị phường; 0904 567 828 (trang 2).",
+    "pdf": "assets/quy-pctt-2026/hai-phong-pham-su-manh-195.pdf",
+    "source": "https://phamsumanh.haiphong.gov.vn/nguoi-dan-doanh-nghiep/thong-bao-thu-nop-quy-phong-chong-thien-tai-nam-2026-tren-dia-ban-phuong-pham-su-manh-1024721",
+    "extraDocs": [
+      {
+        "label": "PDF gốc trên cổng Hải Phòng",
+        "url": "https://cdn.haiphong.gov.vn/gov-hpg/6845/tintuc/2026/11/tb-thu-quy-pctt-2026639316270637067150.pdf"
+      }
+    ]
   }
 ];
