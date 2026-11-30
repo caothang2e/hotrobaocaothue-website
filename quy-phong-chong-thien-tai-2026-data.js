@@ -2201,5 +2201,45 @@ window.PCTT_DATA = [
       }
     ],
     "contact": "Nguyễn Thị Minh Tuyết – Chuyên viên Phòng Kinh tế xã; 0973.256.106."
+  },
+  {
+    "id": "hai-phong-kien-an",
+    "province": "Hải Phòng",
+    "name": "Phường Kiến An",
+    "document": "Kế hoạch 352/KH-UBND",
+    "date": "06/10/2026",
+    "deadline": "Cá nhân: nộp một lần trước 15/11/2026; tổ chức kinh tế: nộp một lần trước 30/11/2026.",
+    "note": "Tài liệu do người dùng cung cấp, đã đối chiếu số/ngày văn bản trên trang 1 và thông tin nộp trên trang 4. Nội dung nộp: tên đơn vị – nộp Quỹ Phòng, chống thiên tai năm 2026. Các tổ dân phố nộp trực tiếp về Phòng Xây dựng, Nông nghiệp và Môi trường phường. Kế hoạch yêu cầu gửi số liệu kế hoạch thu và đề xuất miễn, giảm, tạm hoãn về UBND phường qua phòng này; có nhắc Phụ lục 01, 02 nhưng file được cung cấp chưa có bảng biểu các phụ lục đó.",
+    "accounts": [
+      {
+        "account": "3761.0.1172650.91049",
+        "payee": "Phòng Xây dựng, Nông nghiệp và Môi trường phường Kiến An",
+        "bank": "Kho bạc Nhà nước Khu vực III",
+        "pages": "4",
+        "scope": "Các phòng, ban, đơn vị, trường học, doanh nghiệp và hợp tác xã trên địa bàn phường Kiến An theo Kế hoạch 352."
+      }
+    ],
+    "contact": "Phòng Xây dựng, Nông nghiệp và Môi trường phường Kiến An.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-kien-an-352.pdf"
+  },
+  {
+    "id": "hai-phong-hai-an",
+    "province": "Hải Phòng",
+    "name": "Phường Hải An",
+    "document": "Công văn 4456/UBND-XDMT",
+    "date": "26/08/2026",
+    "deadline": "Công văn yêu cầu hoàn thành trước 15/09/2026; mốc đã qua, liên hệ phường để xác nhận hướng dẫn hiện tại.",
+    "note": "Bản scan 3 trang do người dùng cung cấp; đã đối chiếu tài khoản tại trang 3. Nội dung là đôn đốc thu, nộp Quỹ năm 2026 tại phường Hải An, dẫn Kế hoạch 117/KH-UBND và Thông báo 477/TB-UBND. Cơ quan, đơn vị và doanh nghiệp thu khoản đóng góp thuộc phạm vi quản lý, cấp chứng từ cho cá nhân để tránh thu trùng tại nơi cư trú. Dòng tài khoản trong bản scan ghi 3751.0.1172654.00000; giữ nguyên theo tài liệu, không tự đổi đầu số. Cần xác nhận với bộ phận tiếp nhận nếu có thông báo thay tài khoản sau văn bản này.",
+    "accounts": [
+      {
+        "account": "3751.0.1172654.00000",
+        "payee": "Phòng Xây dựng và Môi trường phường Hải An (Quỹ phòng, chống thiên tai phường Hải An)",
+        "bank": "Kho bạc Nhà nước Khu vực III",
+        "pages": "3",
+        "scope": "Các đơn vị, doanh nghiệp và đối tượng trên địa bàn phường Hải An theo Công văn 4456; xác nhận thông báo mới nếu nộp sau thời hạn văn bản."
+      }
+    ],
+    "contact": "Phòng Xây dựng và Môi trường phường Hải An.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-hai-an-4456.pdf"
   }
 ];
