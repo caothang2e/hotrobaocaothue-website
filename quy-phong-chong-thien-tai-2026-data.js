@@ -2302,10 +2302,10 @@ window.PCTT_DATA = [
     "id": "hcm-tan-phuoc",
     "province": "TP. Hồ Chí Minh",
     "name": "Phường Tân Phước",
-    "document": "Hướng dẫn triển khai thu Quỹ năm 2026 (đợt 2) trên cổng phường",
+    "document": "Hướng dẫn thu Quỹ đợt 2; dẫn Thông báo 522/TB-UBND ngày 09/10/2026",
     "date": "14/10/2026 (ngày đăng hướng dẫn)",
     "deadline": "Doanh nghiệp, tổ chức kinh tế thuộc danh sách triển khai đợt 2: hoàn thành trước 30/11/2026.",
-    "note": "Nguồn là bài hướng dẫn trên cổng thông tin UBND phường Tân Phước, chưa kèm PDF công văn ký để lưu. Áp dụng cho tổ chức kinh tế, doanh nghiệp và người lao động thuộc diện đóng trên địa bàn phường; không suy rộng mức thu người lao động trong bài cho nơi khác. Nội dung chuyển khoản ghi rõ tên đơn vị nộp Quỹ năm 2026, số tiền Quỹ của doanh nghiệp và số tiền thu từ người lao động. Chưa thấy bài nêu số/ngày ban hành công văn riêng.",
+    "note": "Nguồn là bài hướng dẫn trên cổng thông tin UBND phường Tân Phước, chưa kèm PDF công văn ký để lưu. Áp dụng cho tổ chức kinh tế, doanh nghiệp và người lao động thuộc diện đóng trên địa bàn phường; không suy rộng mức thu người lao động trong bài cho nơi khác. Nội dung chuyển khoản ghi rõ tên đơn vị nộp Quỹ năm 2026, số tiền Quỹ của doanh nghiệp và số tiền thu từ người lao động. Cổng phường dẫn Thông báo 522/TB-UBND ngày 09/10/2026 và bảng tra cứu số tiền đóng của doanh nghiệp; chưa tải được bản ký của thông báo này. Bảng trực tuyến là danh sách tra cứu, không phải biểu mẫu nộp báo cáo.",
     "accounts": [
       {
         "account": "3723.0.1148808.91049",
@@ -2316,7 +2316,13 @@ window.PCTT_DATA = [
     ],
     "contact": "Văn phòng UBND phường Tân Phước: (0254) 3.936807; số 2102 Quốc lộ 51, KP. Tân Lộc.",
     "pdf": "",
-    "source": "https://phuongtanphuoc.gov.vn/thong-bao-trien-khai-thu-quy-phong-chong-thien-tai-nam-2026-dot-2/"
+    "source": "https://phuongtanphuoc.gov.vn/thong-bao-trien-khai-thu-quy-phong-chong-thien-tai-nam-2026-dot-2/",
+    "extraDocs": [
+      {
+        "label": "Tra cứu danh sách đóng Quỹ đợt 2 (cổng phường dẫn)",
+        "url": "https://docs.google.com/spreadsheets/d/1NmtznWaZyegF9JnWNuYePMnrbooYiRCe1XM6gQ6vlP4/edit"
+      }
+    ]
   },
   {
     "id": "hn-o-dien",
@@ -2587,5 +2593,18 @@ window.PCTT_DATA = [
     "contact": "Phòng Tài chính – Kế hoạch xã Xuân Thới Sơn theo nguồn công bố; bài chưa nêu điện thoại.",
     "pdf": "",
     "source": "https://xuanthoison.gov.vn/tin-tuc/xuan-thoi-son-thong-tin-ve-viec-dong-quy-phong-chong-thien-tai-nam-2026-dot-2"
+  },
+  {
+    "id": "hn-long-bien",
+    "province": "Hà Nội",
+    "name": "Phường Long Biên",
+    "document": "Đầu mối Công văn 3670/UBND-HTĐT&MT – chờ đối chiếu bản ký",
+    "date": "12/11/2026 (theo bài tổng hợp)",
+    "deadline": "Nguồn tổng hợp nêu đợt nộp từ 16/11/2026 đến 25/11/2026; đã qua thời gian này, cần liên hệ phường để xác nhận việc tiếp nhận.",
+    "note": "Rà soát ngày 30/11/2026: tìm thấy bài Thư Viện Pháp Luật đăng lúc 14:59 cùng ngày dẫn Công văn 3670 về thay đổi tài khoản thu Quỹ. Chưa tải được bản công văn ký để kiểm tra, vì vậy chưa hiển thị tài khoản chuyển tiền. Không coi ngày đăng bài là ngày ban hành công văn hoặc gia hạn nộp. Chờ đối chiếu tài liệu gốc trước khi cập nhật tài khoản.",
+    "accounts": [],
+    "contact": "",
+    "pdf": "",
+    "source": "https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/stk-nop-quy-phong-chong-thien-tai-phuong-long-bien-tp-ha-noi-2026-chi-tiet-thoi-han-nop-quy-thien-t-304797.html"
   }
 ];
