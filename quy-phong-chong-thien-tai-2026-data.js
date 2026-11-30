@@ -2393,5 +2393,25 @@ window.PCTT_DATA = [
     ],
     "contact": "Phòng Kinh tế phường Thiên Hương; địa chỉ tài khoản: TDP Thiên Hương 4, phường Thiên Hương, Hải Phòng.",
     "pdf": "assets/quy-pctt-2026/hai-phong-thien-huong-279.pdf"
+  },
+  {
+    "id": "hn-hat-mon",
+    "province": "Hà Nội",
+    "name": "Xã Hát Môn",
+    "document": "Thông báo 160/TB-UBND – thay đổi tài khoản",
+    "date": "27/03/2026",
+    "deadline": "Thông báo thay đổi tài khoản không ấn định hạn nộp Quỹ; ngày 25/03/2026 là ngày dừng sử dụng tài khoản cũ.",
+    "note": "Bản ký do người dùng cung cấp; đã đối chiếu trực quan số/ngày văn bản và thông tin tài khoản trên trang 1. Tài khoản cũ 3722.0.1154111.91049 dừng sử dụng kể từ 25/03/2026. Tài khoản giao dịch mới là 3761.0.1154111.91049, cùng tên Phòng Kinh tế xã Hát Môn và cùng nơi mở. Thông báo không nêu riêng ngày bắt đầu dùng tài khoản mới hoặc nội dung chuyển khoản; không tự coi ngày ban hành hay ngày dừng tài khoản cũ là hạn nộp.",
+    "accounts": [
+      {
+        "account": "3761.0.1154111.91049",
+        "payee": "Phòng Kinh tế xã Hát Môn",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 12",
+        "pages": "1",
+        "scope": "Phòng, ban, ngành, đơn vị sự nghiệp công lập, trường học, thôn dân cư, cơ quan, đơn vị và doanh nghiệp trên địa bàn xã Hát Môn theo Thông báo 160."
+      }
+    ],
+    "contact": "Phòng Kinh tế xã Hát Môn; thông báo chưa nêu số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hn-hat-mon-160.pdf"
   }
 ];
