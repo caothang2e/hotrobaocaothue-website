@@ -126,12 +126,12 @@ window.PCTT_DATA = [
     "document": "Kế hoạch 157/KH-UBND",
     "date": "08/05/2026",
     "deadline": "Cơ quan, đơn vị sử dụng ngân sách và lao động khác: trước 31/07. Tổ chức kinh tế: tối thiểu 50% trước 31/07, phần còn lại trước 30/11/2026.",
-    "note": "Có thể nộp tiền mặt tại Phòng Kinh tế, Hạ tầng và Đô thị, tầng 4, số 9 đường Khuất Duy Tiến theo kế hoạch.",
+    "note": "Đã đối chiếu bản Kế hoạch 157 ngày 08/05/2026 gồm 15 trang do người dùng cung cấp, kèm các phụ biểu. Tài khoản và thời hạn tại trang 4; trang này chưa ghi số Phòng Giao dịch, không tự điền số. Có thể nộp tiền mặt tại Phòng Kinh tế, Hạ tầng và Đô thị, tầng 4, số 9 đường Khuất Duy Tiến. Nội dung chuyển tiền ghi tên đơn vị và nộp Quỹ PCTT năm 2026. Câu kết tại trang 6 ghi năm 2025, khác tiêu đề và nội dung chính năm 2026; liên hệ chuyên viên nếu cần làm rõ.",
     "account": "3761.0.1151424.91049",
     "payee": "Phòng Kinh tế, Hạ tầng và Đô thị (Quỹ phòng, chống thiên tai năm 2026)",
-    "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 5",
-    "pages": "4, 6",
-    "contact": "",
+    "bank": "Kho bạc Nhà nước Khu vực I (bản kế hoạch chưa ghi số Phòng Giao dịch)",
+    "pages": "4",
+    "contact": "Lưu Thị Thanh Bình – 0983.529.889; Lê Trà My – 0393.244.889, chuyên viên Phòng Kinh tế, Hạ tầng và Đô thị.",
     "pdf": "assets/quy-pctt-2026/thanh-xuan.pdf",
     "province": "Hà Nội"
   },
@@ -2313,5 +2313,85 @@ window.PCTT_DATA = [
     "contact": "Văn phòng UBND phường Tân Phước: (0254) 3.936807; số 2102 Quốc lộ 51, KP. Tân Lộc.",
     "pdf": "",
     "source": "https://phuongtanphuoc.gov.vn/thong-bao-trien-khai-thu-quy-phong-chong-thien-tai-nam-2026-dot-2/"
+  },
+  {
+    "id": "hn-o-dien",
+    "province": "Hà Nội",
+    "name": "Xã Ô Diên",
+    "document": "Kế hoạch 280/KH-UBND",
+    "date": "26/05/2026",
+    "deadline": "Mục III.1: cá nhân trước 31/07; tổ chức kinh tế tối thiểu 50% trước 31/07, phần còn lại trước 30/11/2026. Mục IV còn giao các đơn vị, doanh nghiệp hoàn thành trước 30/10/2026; cần xác nhận tiến độ hiện tại với xã.",
+    "note": "Tài liệu 6 trang do người dùng cung cấp; đối chiếu số/ngày tại trang 1, tài khoản tại trang 3. Nội dung nộp: Nộp quỹ phòng chống thiên tai năm 2026, tên người nộp, tên đơn vị nộp. Sau nộp, gửi bản scan chứng từ về Phòng Kinh tế để đối chiếu. Văn bản có nội dung chưa thống nhất: trang 2 hướng dẫn khoản người lao động trong doanh nghiệp nộp tài khoản Quỹ Thành phố, trong khi mục III.2 và IV hướng dẫn tài khoản xã. Doanh nghiệp cần xác nhận nơi nhận cho từng khoản và mốc tiến độ trước khi chuyển; không coi tài khoản xã là hướng dẫn thống nhất cho mọi khoản.",
+    "accounts": [
+      {
+        "account": "3761.0.1152053.91049",
+        "payee": "Quỹ Phòng, chống thiên tai xã Ô Diên",
+        "bank": "Kho bạc Nhà nước Khu vực I – Phòng giao dịch số 17",
+        "pages": "3",
+        "scope": "Tài khoản xã được ghi tại mục III.2. Doanh nghiệp cần xác nhận phạm vi khoản phải nộp với Phòng Kinh tế do các mục trong kế hoạch chưa thống nhất."
+      }
+    ],
+    "contact": "Nguyễn Thị Nguyệt Anh – Chuyên viên Phòng Kinh tế; 0984.208.066.",
+    "pdf": "assets/quy-pctt-2026/hn-o-dien-280.pdf"
+  },
+  {
+    "id": "hai-phong-hong-bang",
+    "province": "Hải Phòng",
+    "name": "Phường Hồng Bàng",
+    "document": "Thông báo 590/TB-UBND – thay đổi tài khoản",
+    "date": "17/08/2026",
+    "deadline": "Tài khoản mới áp dụng từ 01/07/2026; thông báo không nêu hạn nộp Quỹ riêng.",
+    "note": "Bản ký 2 trang do người dùng cung cấp; đối chiếu số/ngày và hai tài khoản tại trang 1. Tài khoản cũ 3761.0.1144537.91049 không tiếp nhận tiền kể từ 29/06/2026. Chỉ hiển thị tài khoản mới của Phòng Kinh tế; không nhầm ngày bắt đầu áp dụng 01/07/2026 với hạn nộp.",
+    "accounts": [
+      {
+        "account": "3761.0.1172648.91049",
+        "payee": "Phòng Kinh tế phường Hồng Bàng",
+        "bank": "Kho bạc Nhà nước khu vực III – Phòng Kế toán Nhà nước",
+        "pages": "1",
+        "scope": "Cơ quan, tổ chức, đơn vị, doanh nghiệp và cá nhân trên địa bàn phường Hồng Bàng theo Thông báo 590."
+      }
+    ],
+    "contact": "Phòng Kinh tế phường Hồng Bàng; văn bản chưa nêu điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-hong-bang-590.pdf"
+  },
+  {
+    "id": "hai-phong-dong-hai",
+    "province": "Hải Phòng",
+    "name": "Phường Đông Hải",
+    "document": "Thông báo 1368/TB-UBND",
+    "date": "07/08/2026",
+    "deadline": "Mục 3(b): tổ chức kinh tế trong nước nộp tối thiểu 50% trước 15/08, phần còn lại trước 30/11/2026. Cá nhân, tổ dân phố: trước 15/08/2026.",
+    "note": "Bản ký 4 trang do người dùng cung cấp; đối chiếu số/ngày tại trang 1 và tài khoản tại trang 3. Thông báo dẫn Kế hoạch 309/KH-UBND ngày 06/08/2026. Mục hình thức nộp tiền cuối trang 3 ghi trước 15/08/2026, trong khi mục 3(b) nêu phần còn lại của tổ chức kinh tế trước 30/11; cần xác nhận phạm vi và tiến độ hiện tại với Phòng Xây dựng và Môi trường. Có thể nộp tại phòng này hoặc chuyển tài khoản ghi trong văn bản.",
+    "accounts": [
+      {
+        "account": "3751.0.1172652.00000",
+        "payee": "Phòng Xây dựng và Môi trường phường Đông Hải",
+        "bank": "Kho bạc Nhà nước Khu vực III – Phòng Kế toán Nhà nước",
+        "pages": "3",
+        "scope": "Đơn vị và đối tượng trên địa bàn phường Đông Hải theo Thông báo 1368; xác nhận phần đóng và tiến độ với bộ phận tiếp nhận."
+      }
+    ],
+    "contact": "Phòng Xây dựng và Môi trường phường Đông Hải; văn bản chưa nêu điện thoại.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-dong-hai-1368.pdf"
+  },
+  {
+    "id": "hai-phong-thien-huong",
+    "province": "Hải Phòng",
+    "name": "Phường Thiên Hương",
+    "document": "Kế hoạch 279/KH-UBND",
+    "date": "10/11/2026",
+    "deadline": "Doanh nghiệp: tối thiểu 50% trước 31/07, phần còn lại trước 30/11/2026. Mốc 30/11 đối với cá nhân còn thiếu là đôn đốc nội bộ; mục 3.2 phấn đấu đối chiếu, chuyển nộp lên Quỹ Thành phố trước 30/11/2026.",
+    "note": "Bản ký 7 trang do người dùng cung cấp; đối chiếu số/ngày tại trang 1, thời hạn tại trang 4, tên thụ hưởng và tài khoản tại trang 4–5. Nội dung chuyển khoản: Tên tổ chức/cá nhân – nộp Quỹ PCTT năm 2026; doanh nghiệp ghi tách khoản của tổ chức và của người lao động. Mốc đôn đốc cá nhân chậm nhất 30/11 không thay thế hạn cá nhân trước 31/07. Tổ dân phố chuyển nộp, báo cáo về Phòng Kinh tế trước 20/11; đây là tiến độ nội bộ, không phải hạn nộp của doanh nghiệp. File nhắc phụ lục tổng hợp nhưng chưa kèm bảng phụ lục.",
+    "accounts": [
+      {
+        "account": "3761.0.9130054.91049",
+        "payee": "Ban Chỉ huy Phòng thủ dân sự phường Thiên Hương",
+        "bank": "Kho bạc Nhà nước khu vực III – Phòng Giao dịch số 2",
+        "pages": "4–5",
+        "scope": "Tổ chức và cá nhân trên địa bàn phường Thiên Hương theo Kế hoạch 279."
+      }
+    ],
+    "contact": "Phòng Kinh tế phường Thiên Hương; địa chỉ tài khoản: TDP Thiên Hương 4, phường Thiên Hương, Hải Phòng.",
+    "pdf": "assets/quy-pctt-2026/hai-phong-thien-huong-279.pdf"
   }
 ];
