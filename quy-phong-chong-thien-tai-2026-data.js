@@ -2093,5 +2093,113 @@ window.PCTT_DATA = [
     "contact": "Vũ Mai Phương – Phòng Kinh tế; 0944.182.818.",
     "pdf": "assets/quy-pctt-2026/duong-noi-06.pdf",
     "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-28/phuong-duong-noi.pdf"
+  },
+  {
+    "id": "hai-phong-tu-minh",
+    "province": "Hải Phòng",
+    "name": "Phường Tứ Minh",
+    "document": "Kế hoạch 146/KH-UBND",
+    "date": "04/06/2026",
+    "deadline": "Thời gian thu, nộp theo khoản 5 Điều 15 Nghị định 78/2021/NĐ-CP; xác nhận thông báo điều chỉnh tại phường.",
+    "note": "Áp dụng cho cơ quan, tổ chức, doanh nghiệp và tổ dân phố tại phường Tứ Minh. Ghi tên, địa chỉ đơn vị, năm nộp quỹ và số điện thoại liên hệ trên giấy nộp tiền. Bản kế hoạch đăng trên cổng phường, đã đối chiếu thông tin tài khoản tại trang 4.",
+    "source": "https://tuminh.haiphong.gov.vn/Default.aspx?p_steering=126388&pageid=59770",
+    "pdf": "assets/quy-pctt-2026/hai-phong-tu-minh-146.pdf",
+    "accounts": [
+      {
+        "account": "3713.0.1144302.00000",
+        "payee": "Văn phòng HĐND và UBND phường Tứ Minh",
+        "bank": "Kho bạc Nhà nước Khu vực III – Phòng Giao dịch số 5",
+        "pages": "4",
+        "scope": "Cơ quan, tổ chức, doanh nghiệp, tổ dân phố trên địa bàn phường Tứ Minh theo Kế hoạch 146."
+      }
+    ],
+    "contact": ""
+  },
+  {
+    "id": "quang-ngai-truong-quang-trong",
+    "province": "Quảng Ngãi",
+    "name": "Phường Trương Quang Trọng",
+    "document": "Thông báo 5330/TB-UBND",
+    "date": "16/11/2026 (theo bản PDF)",
+    "deadline": "Từ ngày nhận thông báo đến ngày 30/11/2026.",
+    "note": "Áp dụng cho tổ chức kinh tế trên địa bàn phường theo thông báo và danh sách đính kèm. Ngày trên PDF là 16/11/2026; trang giới thiệu ghi 19/11/2026. Nội dung chuyển khoản: tên doanh nghiệp – MST – Nộp Quỹ PCTT năm 2026. Sau khi nộp, gửi bản sao chứng từ và danh sách người lao động đóng góp (hoặc hồ sơ miễn, giảm) về Phòng Tài chính, Công thương. Các nội dung miễn, giảm cần được bộ phận tiếp nhận xác nhận theo quy định đang áp dụng.",
+    "source": "https://truongquangtrong.quangngai.gov.vn/van-ban/van-ban-chi-dao-dieu-hanh/ve-viec-thu-nop-quy-phong-chong-thien-tai-nam-2026-doi-voi-cac-to-chuc-kinh-te-trong-nuoc-va-nuoc-ngoai-tren-dia-ban-phu.html",
+    "pdf": "assets/quy-pctt-2026/quang-ngai-truong-quang-trong-5330.pdf",
+    "accounts": [
+      {
+        "account": "8604057999",
+        "payee": "Phòng Tài chính, Công thương phường Trương Quang Trọng",
+        "bank": "BIDV – Chi nhánh Dung Quất",
+        "pages": "2",
+        "scope": "Doanh nghiệp, tổ chức kinh tế trên địa bàn phường Trương Quang Trọng theo Thông báo 5330."
+      }
+    ],
+    "contact": "Mai Văn Mỹ – Phòng Tài chính, Công thương; 0912.708.252.",
+    "extraDocs": [
+      {
+        "label": "Danh sách tổ chức kinh tế kèm Thông báo 5330 (PDF)",
+        "url": "assets/quy-pctt-2026/quang-ngai-truong-quang-trong-phu-luc.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hung-yen-binh-nguyen",
+    "province": "Hưng Yên",
+    "name": "Xã Bình Nguyên",
+    "document": "Hướng dẫn thu, nộp trên cổng thông tin xã",
+    "date": "Nguồn hướng dẫn năm 2026",
+    "deadline": "Hướng dẫn trên cổng xã yêu cầu hoàn thành trước 30/07/2026; mốc đã qua, liên hệ xã để xác nhận đợt thu hiện tại.",
+    "note": "Nộp tiền mặt trực tiếp tại Phòng Kinh tế xã Bình Nguyên, trụ sở UBND xã tại thôn Quân Hành, để phòng chuyển nộp theo quy định. Nguồn chưa công bố số tài khoản chuyển tiền hoặc PDF đính kèm; chỉ hiển thị hướng dẫn chính thức.",
+    "source": "https://binhnguyen.hungyen.gov.vn/thu-nop-quy-phong-chong-thien-tai-nam-2026-tren-dia-ban-xa-binh-nguyen-c2332.html",
+    "pdf": "",
+    "accounts": [],
+    "contact": "Phòng Kinh tế xã Bình Nguyên – Trụ sở UBND xã, thôn Quân Hành, xã Bình Nguyên, tỉnh Hưng Yên."
+  },
+  {
+    "id": "dong-nai-xuan-dong",
+    "province": "Đồng Nai",
+    "name": "Xã Xuân Đông",
+    "document": "Hướng dẫn triển khai kế hoạch thu, nộp trên cổng thông tin xã",
+    "date": "26/06/2026 (ngày đăng hướng dẫn)",
+    "deadline": "Cán bộ, công chức, viên chức, người lao động hưởng lương: trước 15/10/2026; các ấp và doanh nghiệp: trước 30/10/2026.",
+    "note": "Các mốc trong bài đã qua; liên hệ Phòng Kinh tế để xác nhận đợt thu hiện tại. Bài hướng dẫn nộp vào tài khoản của UBND xã nhưng chưa ghi số tài khoản, chưa có PDF kế hoạch đính kèm để đưa lên. Không tự dùng tài khoản của địa phương khác.",
+    "source": "https://xuandong.dongnai.gov.vn/vi/news/hoat-dong-chinh-quyen-nha-nuoc/xa-xuan-dong-trien-khai-ke-hoach-thu-nop-quy-phong-chong-thien-tai-nam-2026-1000.html",
+    "pdf": "",
+    "accounts": [],
+    "contact": "Phòng Kinh tế xã Xuân Đông."
+  },
+  {
+    "id": "phu-tho-1742",
+    "province": "Phú Thọ",
+    "name": "Kế hoạch cấp tỉnh – lần 1 cho 39/148 xã, phường",
+    "document": "Quyết định 1742/QĐ-UBND",
+    "date": "01/06/2026",
+    "deadline": "Cá nhân: trước 31/07/2026; tổ chức kinh tế: tối thiểu 50% trước 31/07, phần còn lại trước 30/11/2026.",
+    "note": "Phạm vi kế hoạch lần 1 là 39/148 xã, phường trong phụ lục, không phải toàn bộ địa phương của tỉnh. PDF gồm quyết định, kế hoạch và danh sách giao thu. Đây là chỉ tiêu giao địa phương thu, không phải mức đóng của từng doanh nghiệp. Văn bản chưa nêu số tài khoản để doanh nghiệp chuyển tiền; liên hệ nơi được giao thu để xác nhận.",
+    "source": "https://congbao.phutho.gov.vn/congbao/congbao.nsf/ThuocTinh?ParentUNID=351B35B9B4EC8F3F47258E0C002A14EC&openForm=",
+    "pdf": "assets/quy-pctt-2026/phu-tho-1742.pdf",
+    "accounts": [],
+    "contact": ""
+  },
+  {
+    "id": "hung-yen-viet-yen",
+    "province": "Hưng Yên",
+    "name": "Xã Việt Yên – công văn thu gửi riêng doanh nghiệp",
+    "document": "Công văn 3655/UBND-QPCTT",
+    "date": "20/11/2026 (theo bản ký)",
+    "deadline": "Công văn yêu cầu thực hiện khi nhận được; chưa ấn định ngày hạn nộp cụ thể.",
+    "note": "Bản ký gửi riêng Công ty Cổ phần Đầu tư và Phát triển Sơn Huy, MST 0901087951. Số tiền trong công văn chỉ áp dụng cho doanh nghiệp nhận văn bản; các đơn vị khác phải đối chiếu thông báo của mình. Ngày bản ký 20/11/2026, khác ngày đăng danh mục 26/11/2026; ký hiệu trên PDF là UBND-QPCTT, khác nhãn UBND-KT của danh mục. Nội dung nộp: tên đơn vị – MST – nộp Quỹ PCTT năm 2026.",
+    "source": "https://vietyen.hungyen.gov.vn/van-ban.html?field=0&page=1&q=&type=0",
+    "pdf": "assets/quy-pctt-2026/hung-yen-viet-yen-3655.pdf",
+    "accounts": [
+      {
+        "account": "0010694040",
+        "payee": "Quỹ phòng, chống thiên tai xã Việt Yên",
+        "bank": "Phòng giao dịch Ngân hàng Chính sách xã hội Yên Mỹ",
+        "pages": "1",
+        "scope": "Thông tin trong công văn gửi riêng Công ty Sơn Huy; doanh nghiệp khác tại Việt Yên cần xác nhận theo công văn được gửi cho mình trước khi chuyển."
+      }
+    ],
+    "contact": "Nguyễn Thị Minh Tuyết – Chuyên viên Phòng Kinh tế xã; 0973.256.106."
   }
 ];
