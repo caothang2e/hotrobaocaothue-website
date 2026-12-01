@@ -2709,5 +2709,26 @@ window.PCTT_DATA = [
     "contact": "Phòng Kinh tế xã Bình Minh; phần lưu công văn ghi đầu mối Linh – 0767752276.",
     "pdf": "assets/quy-pctt-2026/dong-nai-binh-minh-418.pdf",
     "source": "https://binhminh.dongnai.gov.vn/vi/news/thong-bao/v-v-trien-khai-ke-hoach-so-26-khubnd-ngay-10-02-2026-ve-thu-nop-quy-phong-chong-thien-tai-nam-2026-tren-dia-ban-xa-binh-minh-1230.html"
+  },
+  {
+    "id": "hn-soc-son",
+    "province": "Hà Nội",
+    "name": "Xã Sóc Sơn",
+    "document": "Thông báo 07/TB-KT – thay đổi tài khoản thu, nộp Quỹ",
+    "date": "30/11/2026",
+    "deadline": "Thông báo 07 chỉ thay đổi tài khoản và hướng dẫn gửi chứng từ, không nêu thời hạn nộp mới. Không coi ngày ban hành 30/11/2026 là ngày gia hạn; xác nhận tiến độ theo thông báo thu áp dụng cho đơn vị.",
+    "note": "Bản PDF 2 trang có chữ ký, con dấu do người dùng cung cấp, đối chiếu ngày 01/12/2026. Phòng Kinh tế xã Sóc Sơn thông báo tài khoản mới cho cơ quan, đơn vị, tổ chức, doanh nghiệp, thôn và tổ dân phố trên địa bàn. Nội dung nộp tiền: Nộp Quỹ phòng chống thiên tai năm 2026 - [Tên đơn vị]. Sau khi nộp, gửi bản scan hoặc bản sao chứng từ về Phòng Hạ tầng - Nông nghiệp và Môi trường xã để theo dõi, tổng hợp số thu. Thông báo không nêu số tài khoản cũ hoặc ngày bắt đầu áp dụng riêng. Giữ nguyên PDF gốc, chưa xác định URL công bố trực tiếp của đúng tài liệu này.",
+    "accounts": [
+      {
+        "account": "3761.0.1178489.91049",
+        "payee": "Quỹ phòng chống thiên tai xã Sóc Sơn",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng Giao dịch số 11",
+        "pages": "1",
+        "scope": "Cơ quan, đơn vị, tổ chức, doanh nghiệp, thôn và tổ dân phố trên địa bàn xã Sóc Sơn, Hà Nội theo Thông báo 07/TB-KT."
+      }
+    ],
+    "contact": "Phòng Hạ tầng - Nông nghiệp và Môi trường xã Sóc Sơn, số 01 đường Núi Đôi, xã Sóc Sơn, Hà Nội. Lưu Thị Kim Dung – chuyên viên; văn bản ghi điện thoại 976 595 997 (giữ nguyên cách ghi, chưa xác nhận chữ số đầu).",
+    "pdf": "assets/quy-pctt-2026/soc-son-07.pdf",
+    "source": ""
   }
 ];
