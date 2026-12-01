@@ -526,44 +526,50 @@ window.PCTT_DATA = [
     "id": "bac-ninh",
     "province": "Bắc Ninh",
     "name": "Hướng dẫn cấp tỉnh",
-    "document": "Thông tin thu Quỹ 2026 – Báo và PTTH Bắc Ninh",
-    "date": "29/06/2026",
+    "document": "Quyết định 1670/QĐ-UBND phê duyệt kế hoạch thu Quỹ năm 2026",
+    "date": "22/06/2026 (ngày thể hiện trên bản PDF)",
     "deadline": "Cá nhân: trước 31/07/2026. Tổ chức kinh tế: tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026.",
-    "note": "Hướng dẫn báo chí địa phương: cơ quan thuộc tỉnh, đơn vị Trung ương và tổ chức kinh tế nộp cấp tỉnh; đơn vị, người lao động thuộc UBND xã/phường nộp cấp xã/phường. Chưa lưu được bản quyết định PDF; xem bài nguồn.",
+    "note": "Bổ sung bản PDF đầy đủ 504 trang trên cổng UBND tỉnh, gồm quyết định và phụ lục kế hoạch thu, ngày 01/12/2026. Đã đối chiếu tài khoản và phạm vi tại trang 2–3: sở, ban, ngành, đơn vị thuộc tỉnh, đơn vị Trung ương và tổ chức kinh tế nộp Quỹ tỉnh; cơ quan, đơn vị, người lao động thuộc UBND xã/phường nộp cấp xã/phường. Giữ nguyên PDF gốc có chữ ký, con dấu. Lưu ý trang đầu thể hiện ngày quyết định 22/06/2026 nhưng phần căn cứ dẫn Tờ trình ngày 27/06/2026; đây là điểm ngày tháng chưa thống nhất ngay trong bản công bố, không tự sửa. Bốn tài khoản khớp nguồn báo chí đã lưu.",
     "accounts": [
       {
         "account": "3761.0.9130543.91049",
         "payee": "Quỹ Phòng chống thiên tai tỉnh Bắc Ninh",
         "bank": "Kho bạc Nhà nước khu vực VI – Phòng Kế toán nhà nước",
-        "scope": "",
-        "pages": ""
+        "scope": "Sở, ban, ngành, đơn vị thuộc tỉnh, đơn vị Trung ương và tổ chức kinh tế theo mục 3.2; đối tượng thuộc UBND xã/phường nộp cấp xã/phường.",
+        "pages": "2"
       },
       {
         "account": "20662688",
         "payee": "Quỹ Phòng chống thiên tai tỉnh Bắc Ninh",
         "bank": "VietinBank – Chi nhánh Tiên Sơn",
-        "scope": "",
-        "pages": ""
+        "scope": "Sở, ban, ngành, đơn vị thuộc tỉnh, đơn vị Trung ương và tổ chức kinh tế theo mục 3.2; đối tượng thuộc UBND xã/phường nộp cấp xã/phường.",
+        "pages": "2"
       },
       {
         "account": "110600429889",
         "payee": "Quỹ Phòng chống thiên tai tỉnh Bắc Ninh",
         "bank": "VietinBank – Chi nhánh Bắc Ninh",
-        "scope": "",
-        "pages": ""
+        "scope": "Sở, ban, ngành, đơn vị thuộc tỉnh, đơn vị Trung ương và tổ chức kinh tế theo mục 3.2; đối tượng thuộc UBND xã/phường nộp cấp xã/phường.",
+        "pages": "2"
       },
       {
         "account": "26881888",
         "payee": "Quỹ Phòng chống thiên tai tỉnh Bắc Ninh",
         "bank": "VietinBank – Chi nhánh Bắc Giang",
-        "scope": "",
-        "pages": ""
+        "scope": "Sở, ban, ngành, đơn vị thuộc tỉnh, đơn vị Trung ương và tổ chức kinh tế theo mục 3.2; đối tượng thuộc UBND xã/phường nộp cấp xã/phường.",
+        "pages": "2"
       }
     ],
     "pages": "",
-    "source": "https://baobacninhtv.vn/bg2/baobacgiang.vn/bac-ninh-trien-khai-thu-hon-246-2-ty-dong-quy-phong-chong-thien-tai-nam-2026-postid448910.bbg",
-    "pdf": "",
-    "contact": ""
+    "source": "https://bacninh.gov.vn/en/van-ban-tinh-bac-ninh/-/g/vanban/4123102",
+    "pdf": "assets/quy-pctt-2026/bac-ninh-1670.pdf",
+    "contact": "",
+    "extraDocs": [
+      {
+        "label": "Bài hướng dẫn Báo Bắc Ninh đã đối chiếu",
+        "url": "https://baobacninhtv.vn/bg2/baobacgiang.vn/bac-ninh-trien-khai-thu-hon-246-2-ty-dong-quy-phong-chong-thien-tai-nam-2026-postid448910.bbg"
+      }
+    ]
   },
   {
     "id": "thanh-hoa",
@@ -872,22 +878,28 @@ window.PCTT_DATA = [
     "id": "ngoc-ha",
     "province": "Hà Nội",
     "name": "Phường Ngọc Hà",
-    "document": "Thông báo tài khoản thu Quỹ 2026; dẫn Kế hoạch 149/KH-UBND ngày 27/03/2026",
-    "date": "05/05/2026 (ngày đăng thông báo)",
-    "deadline": "Bài thông báo tài khoản chưa nêu hạn nộp; xem kế hoạch và xác nhận với phường.",
-    "note": "Thông báo trên Cổng thông tin phường hướng dẫn nộp tiền mặt hoặc chuyển khoản theo Kế hoạch 149/KH-UBND ngày 27/03/2026. Có nguồn công khai để đối chiếu tài khoản; chưa tìm được PDF kế hoạch trong đợt rà soát này.",
+    "document": "Kế hoạch 149/KH-UBND và thông báo tài khoản trên cổng phường",
+    "date": "27/03/2026 (kế hoạch); 05/05/2026 (thông báo tài khoản)",
+    "deadline": "Kế hoạch tháng 3 nêu tổ chức kinh tế nộp tối thiểu 50% trước 30/06/2026, phần còn lại trước 31/10/2026. Mốc đã qua; thông báo tài khoản tháng 5 không nêu thời hạn mới, cần xác nhận đợt tiếp nhận hiện tại.",
+    "note": "Bổ sung PDF Kế hoạch 149 gồm 5 trang có chữ ký, con dấu ngày 01/12/2026, từ bản Thư Viện Pháp Luật đăng lại. Trang 4 kế hoạch nêu tài khoản Quỹ Thành phố 2200.222.888.999 tại Agribank Hà Tây cho cơ quan, đơn vị và tổ chức kinh tế; phần tổ chức thực hiện nêu khoản thu từ tổ dân phố vào Quỹ của phòng phường. Thông báo tài khoản đăng sau, ngày 05/05/2026 trên cổng phường, đề nghị cả cơ quan, đơn vị, doanh nghiệp, tổ dân phố thực hiện theo tài khoản phường 3761.0.1146518.91049. Giữ tài khoản theo thông báo công khai sau này; không thay bằng tài khoản Thành phố chỉ vì bài tổng hợp mới đăng lại kế hoạch tháng 3. Cần đối chiếu hướng dẫn dành cho đơn vị trước khi chuyển.",
     "accounts": [
       {
         "account": "3761.0.1146518.91049",
         "payee": "Quỹ phòng, chống thiên tai của Phòng Kinh tế, Hạ tầng và Đô thị phường Ngọc Hà",
         "bank": "Phòng Giao dịch số 1 – Kho bạc Nhà nước Khu vực I; mã CTMT: 91049",
-        "scope": "Cơ quan, đơn vị, doanh nghiệp và tổ dân phố trên địa bàn theo thông báo của phường.",
+        "scope": "Theo thông báo tài khoản ngày 05/05/2026 trên cổng phường, đăng sau Kế hoạch 149 tháng 3; xác nhận hướng dẫn áp dụng cho đơn vị trước khi chuyển.",
         "pages": ""
       }
     ],
     "contact": "",
-    "pdf": "",
-    "source": "https://ngocha.hanoi.gov.vn/kinh-te-ha-tang-do-thi/thong-bao-tai-khoan-nop-quy-phong-chong-thien-tai-nam-2026-2802260505165640384.htm"
+    "pdf": "assets/quy-pctt-2026/ngoc-ha-149.pdf",
+    "source": "https://ngocha.hanoi.gov.vn/kinh-te-ha-tang-do-thi/thong-bao-tai-khoan-nop-quy-phong-chong-thien-tai-nam-2026-2802260505165640384.htm",
+    "extraDocs": [
+      {
+        "label": "Nguồn PDF Kế hoạch 149 (đăng lại)",
+        "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/tramydangtran/2026-11-30/ngoc-ha.pdf"
+      }
+    ]
   },
   {
     "id": "chuong-my",
@@ -1651,14 +1663,28 @@ window.PCTT_DATA = [
     "id": "hcm-an-khanh",
     "province": "TP. Hồ Chí Minh",
     "name": "Phường An Khánh",
-    "document": "Kế hoạch 499/KH-UBND – đợt 2",
-    "date": "30/10/2026",
+    "document": "Thông báo 584/TB-UBND; Kế hoạch 499/KH-UBND đợt 2",
+    "date": "16/11/2026 (thông báo tài khoản); 30/10/2026 (kế hoạch)",
     "deadline": "Doanh nghiệp và người lao động nộp một lần trước 30/11/2026.",
-    "note": "Bản công văn do Thư Viện Pháp Luật đăng lại; đã đối chiếu trang có thông tin nộp. Kế hoạch nói tài khoản thu của Phòng Hạ tầng sẽ được đính kèm thông báo gửi từng doanh nghiệp, chưa nêu số cụ thể. Tài khoản 3761.0.3024684.91049 tại phần phân bổ tối thiểu 72% là phường chuyển lên Quỹ Thành phố. Chưa đưa số đó thành tài khoản doanh nghiệp sử dụng; cần lấy thông báo riêng của phường. Phân biệt Phường An Khánh TP.HCM với Xã An Khánh Hà Nội.",
-    "accounts": [],
-    "contact": "Liên hệ UBND và phòng chuyên môn của địa phương để xác nhận; tài liệu chưa nêu số điện thoại.",
-    "pdf": "assets/quy-pctt-2026/hcm-an-khanh.pdf",
-    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ma-so-thue/ngngocmyduyen/2026-11-26/phuong-An-Khanh.pdf"
+    "note": "Bổ sung ngày 01/12/2026: đã đối chiếu trực tiếp bản quét Thông báo 584 có chữ ký, con dấu do Thư Viện Pháp Luật đăng lại. Thông báo cung cấp tài khoản của Phòng Hạ tầng cho tổ chức chính trị - xã hội, khu phố, đơn vị, doanh nghiệp trên địa bàn. Ghi thông tin đơn vị, thời gian nộp và lưu thông tin chuyển khoản. Tài khoản 3761.0.3024684.91049 trong Kế hoạch 499 là phường chuyển phần phân bổ lên Quỹ Thành phố, không phải tài khoản doanh nghiệp được hướng dẫn trong Thông báo 584. Phân biệt phường An Khánh TP.HCM với xã An Khánh Hà Nội. Chưa tìm được bản thông báo này trên cổng phường.",
+    "accounts": [
+      {
+        "account": "2077308888",
+        "payee": "Phòng Hạ tầng phường An Khánh",
+        "bank": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+        "pages": "1",
+        "scope": "Tổ chức chính trị - xã hội, khu phố, đơn vị, doanh nghiệp trên địa bàn phường An Khánh, TP.HCM theo Thông báo 584."
+      }
+    ],
+    "contact": "Nguyễn Thị Thùy Liên – chuyên viên Phòng Hạ tầng; 0918.048.058.",
+    "pdf": "assets/quy-pctt-2026/hcm-an-khanh-584.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/hoi-dap-phap-luat/tathanhthao/2026-11-28/an-khanh.pdf",
+    "extraDocs": [
+      {
+        "label": "Kế hoạch 499 – đợt 2",
+        "url": "assets/quy-pctt-2026/hcm-an-khanh.pdf"
+      }
+    ]
   },
   {
     "id": "hcm-phu-an",
