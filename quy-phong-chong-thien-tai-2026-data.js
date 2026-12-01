@@ -575,23 +575,37 @@ window.PCTT_DATA = [
     "id": "thanh-hoa",
     "province": "Thanh Hóa",
     "name": "Hướng dẫn cấp tỉnh",
-    "document": "Hướng dẫn theo Quyết định 1785/QĐ-UBND – Báo Thanh Hóa",
-    "date": "18/06/2026 (ngày quyết định)",
+    "document": "Công văn 371/BQLQ-PCTT&TH và Quyết định 1785/QĐ-UBND",
+    "date": "19/06/2026 (Công văn 371); 18/06/2026 (Quyết định 1785)",
     "deadline": "Cá nhân: trước 31/07/2026. Tổ chức kinh tế: tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026.",
-    "note": "Doanh nghiệp do Thuế cơ sở quản lý nộp vào tài khoản UBND xã/phường. Chỉ doanh nghiệp do Thuế tỉnh trực tiếp quản lý nộp thẳng Ban quản lý Quỹ. Chưa lưu bản quyết định PDF; xem bài hướng dẫn nguồn.",
+    "note": "Quyết định 1785, trang 4: doanh nghiệp do Thuế tỉnh quản lý nộp về Quỹ cấp tỉnh; doanh nghiệp do Thuế cơ sở quản lý nộp về tài khoản Quỹ cấp xã. Không áp dụng tài khoản cấp tỉnh cho mọi doanh nghiệp. Sau khi nộp, gửi báo cáo theo mẫu ở trang 3 Công văn 371 về số 14 Hạc Thành, phường Hạc Thành, Thanh Hóa và bản mềm đến quypcttthanhhoa@gmail.com. Hai PDF có chữ ký, dấu được đối chiếu từ bản đăng lại trên Thư Viện Pháp Luật; bản Quyết định 1785 gồm 5 trang, chưa có phụ lục 01, 02 được viện dẫn. Đây là tài liệu tháng 6 mới bổ sung vào bộ tra cứu, không phải thông báo gia hạn.",
     "accounts": [
       {
         "account": "3761.0.1114119.91049",
         "payee": "Ban quản lý Quỹ Bảo vệ, phát triển rừng, môi trường và Phòng, chống thiên tai Thanh Hóa",
         "bank": "Kho bạc Nhà nước khu vực XI – Phòng Kế toán nhà nước",
-        "scope": "Chỉ doanh nghiệp do Thuế tỉnh trực tiếp quản lý theo hướng dẫn nguồn.",
-        "pages": ""
+        "scope": "Chỉ doanh nghiệp do Thuế tỉnh quản lý; doanh nghiệp do Thuế cơ sở quản lý nộp vào tài khoản Quỹ cấp xã theo Quyết định 1785, trang 4.",
+        "pages": "Công văn 371: trang 1; Quyết định 1785: trang 4 (phạm vi nộp)."
       }
     ],
-    "pages": "",
+    "pages": "3 trang",
     "source": "https://baothanhhoa.vn/trien-khai-ke-hoach-thu-nop-quy-phong-chong-thien-tai-nam-2026-294534.htm",
-    "pdf": "",
-    "contact": ""
+    "pdf": "assets/quy-pctt-2026/thanh-hoa-371.pdf",
+    "contact": "Đ/c Thuận: 0948.383.386 · quypcttthanhhoa@gmail.com",
+    "extraDocs": [
+      {
+        "label": "Quyết định 1785/QĐ-UBND (5 trang)",
+        "url": "assets/quy-pctt-2026/thanh-hoa-1785.pdf"
+      },
+      {
+        "label": "Bản PDF Công văn 371 tại nguồn đăng lại",
+        "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-11-30/CV-371-DN-1.pdf"
+      },
+      {
+        "label": "Bản PDF Quyết định 1785 tại nguồn đăng lại",
+        "url": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/ban-an/ngngoctram/2026-11-30/QD-1785.pdf"
+      }
+    ]
   },
   {
     "id": "hung-yen-hong-quang",
