@@ -40,7 +40,7 @@ const laborContacts = {
   'Lào Cai': [['159 Đinh Tiên Hoàng, phường Yên Bái', '0216.385.2415']],
   'Lâm Đồng': [['Tầng 7, Trung tâm Hành chính tỉnh, 36 Trần Phú, phường Xuân Hương – Đà Lạt', '0263.382.2393']],
   'Nghệ An': [['30 Phan Đăng Lưu, phường Trường Vinh', '0238.384.3197']],
-  'Ninh Bình': [['Km 2 đường Trần Hưng Đạo, phường Hoa Lư', '0229.387.1155']],
+  'Ninh Bình': [['Số 02A Phạm Hồng Thái, phường Hoa Lư (theo Công văn 11492 ngày 25/11/2026)', '0229.387.1155']],
   'Phú Thọ': [['370 Nguyễn Tất Thành, phường Việt Trì', '0210.384.6594']],
   'Quảng Ngãi': [['255 Nguyễn Nghiêm, phường Cẩm Thành', '0255.382.2864']],
   'Quảng Ninh': [['Tầng 3, Trụ sở Liên cơ quan số 2, phường Hạ Long', '0203.383.5141']],
@@ -148,10 +148,29 @@ const laborEntries = {
     ]
   }],
   'Ninh Bình': [{
-    name: 'Ban Quản lý Khu kinh tế và các Khu công nghiệp tỉnh Ninh Bình',
+  "name": "Sở Nội vụ tỉnh Ninh Bình · Công văn 11492/SNV-VL ngày 25/11/2026",
+  "deadline": "Báo cáo sử dụng lao động: trước ngày 05/12/2026",
+  "skipPaperInstruction": true,
+  "note": "Công văn 11492/SNV-VL ngày 25/11/2026, áp dụng các doanh nghiệp, tổ chức, cơ sở sản xuất kinh doanh trên địa bàn tỉnh. Khi không thể nộp qua cổng, gửi bản giấy Mẫu 01/PLI đến Sở Nội vụ (Phòng Việc làm), số 02A Phạm Hồng Thái, phường Hoa Lư, đồng thời gửi file mềm đến pvlninhbinh2026@gmail.com và thông báo cơ quan BHXH nơi đặt trụ sở, chi nhánh, văn phòng đại diện. Doanh nghiệp trong KCN còn phải báo cáo Ban Quản lý KKT và các KCN. Đã đối chiếu PDF 2 trang có chữ ký, con dấu được Thư Viện Pháp Luật đăng lại; chưa tìm thấy đường dẫn công bố trực tiếp của công văn này trên cổng Sở. Công văn không kèm Mẫu 01/PLI trong file tải được và không chỉ định link nộp riêng của tỉnh. Mốc trước 10/01/2027 ở mục 2 chỉ dành cho báo cáo ATVSLĐ và tai nạn lao động, không áp dụng báo cáo sử dụng lao động.",
+  "links": [
+    [
+      "Công văn 11492/SNV-VL ngày 25/11/2026 (PDF 2 trang)",
+      "assets/bao-cao-lao-dong-2026/ninh-binh-11492.pdf"
+    ],
+    [
+      "Email gửi file mềm theo Công văn 11492",
+      "mailto:pvlninhbinh2026@gmail.com"
+    ],
+    [
+      "Nguồn bản công văn Ninh Bình (PDF đăng lại)",
+      "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/hoi-dap-phap-luat/macduyvan/2026-11-30/cv-11492.pdf"
+    ]
+  ]
+}, {
+    name: 'Ban Quản lý KKT và các KCN Ninh Bình · Hướng dẫn định kỳ tháng 6',
     deadline: 'Báo cáo năm: trước ngày 05/12/2026',
     skipPaperInstruction: true,
-    note: 'Hướng dẫn doanh nghiệp nộp báo cáo định kỳ đăng ngày 15/6/2026, trang 3, mục II.1: từ 01/7/2026 áp dụng nộp báo cáo tình hình thay đổi lao động theo Mẫu 01/PLI trên Nền tảng hợp đồng lao động điện tử của Bộ Nội vụ. Mở nền tảng → chọn Bắt đầu sử dụng → đăng nhập tài khoản người sử dụng lao động. Đây là nền tảng dùng chung, không phải Google Form riêng của tỉnh. Hướng dẫn của Ban Quản lý dành cho doanh nghiệp thuộc phạm vi quản lý KKT, KCN; đồng thời gửi bản giấy hoặc file điện tử về Ban Quản lý qua pdnld.bqlktcn@ninhbinh.gov.vn để theo dõi. Tài liệu là hướng dẫn định kỳ, không phải công văn riêng ban hành cuối năm. Đã kiểm tra trang công khai và màn hình đăng nhập; chức năng báo cáo bên trong yêu cầu tài khoản.',
+    note: 'Tham khảo hướng dẫn định kỳ cho doanh nghiệp KKT, KCN; báo cáo năm 2026 cần đối chiếu thêm Công văn 11492 ngày 25/11/2026 của Sở Nội vụ ở mục trên. Hướng dẫn doanh nghiệp nộp báo cáo định kỳ đăng ngày 15/6/2026, trang 3, mục II.1: từ 01/7/2026 áp dụng nộp báo cáo tình hình thay đổi lao động theo Mẫu 01/PLI trên Nền tảng hợp đồng lao động điện tử của Bộ Nội vụ. Mở nền tảng → chọn Bắt đầu sử dụng → đăng nhập tài khoản người sử dụng lao động. Đây là nền tảng dùng chung, không phải Google Form riêng của tỉnh. Hướng dẫn của Ban Quản lý dành cho doanh nghiệp thuộc phạm vi quản lý KKT, KCN; đồng thời gửi bản giấy hoặc file điện tử về Ban Quản lý qua pdnld.bqlktcn@ninhbinh.gov.vn để theo dõi. Tài liệu là hướng dẫn định kỳ, không phải công văn riêng ban hành cuối năm. Đã kiểm tra trang công khai và màn hình đăng nhập; chức năng báo cáo bên trong yêu cầu tài khoản.',
     links: [
       ['Mở nền tảng nộp báo cáo (cần đăng nhập)', 'https://hopdonglaodong.moha.gov.vn/landing-page', 'submit'],
       ['Hướng dẫn nộp báo cáo định kỳ Ninh Bình (PDF, xem trang 3)', 'https://iza.ninhbinh.gov.vn/public/files/Pho%20truong%20Ban%20trinh%20the%20manh/2026/PHTGS%20Hu%E1%BB%9Bng%20d%E1%BA%ABn%20DN%20n%E1%BB%99p%20bao%20cao%20d%E1%BB%8Bnh%20ky.pdf'],
