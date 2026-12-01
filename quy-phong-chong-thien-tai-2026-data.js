@@ -2688,5 +2688,26 @@ window.PCTT_DATA = [
         "url": "https://cdn.haiphong.gov.vn/gov-hpg/6845/tintuc/2026/11/tb-thu-quy-pctt-2026639316270637067150.pdf"
       }
     ]
+  },
+  {
+    "id": "dong-nai-binh-minh",
+    "province": "Đồng Nai",
+    "name": "Xã Bình Minh",
+    "document": "Công văn 418/CV-KT của Phòng Kinh tế",
+    "date": "21/09/2026 (công văn); 29/11/2026 (đăng trên cổng xã)",
+    "deadline": "Công văn 418 và bài đăng chưa nêu thời hạn nộp cụ thể. Liên hệ Phòng Kinh tế để xác nhận tiến độ tiếp nhận; ngày đăng 29/11/2026 không phải ngày gia hạn.",
+    "note": "Rà soát 01/12/2026: đã đối chiếu PDF 1 trang có chữ ký, con dấu đính kèm cổng UBND xã Bình Minh, triển khai Kế hoạch 26/KH-UBND ngày 10/02/2026. Áp dụng hợp tác xã, công ty, doanh nghiệp trên địa bàn xã. Công văn nêu tổ chức kinh tế hạch toán độc lập đóng 0,02% tổng tài sản theo báo cáo tài chính, tối thiểu 500.000 đồng, tối đa 100 triệu đồng. Nội dung chuyển khoản: Đơn vị/Công ty [tên đơn vị] nộp quỹ PCTT năm 2026. File này không kèm toàn văn Kế hoạch 26 hoặc bảng số phải nộp từng đơn vị. Không dùng tài khoản này cho xã Bình Minh thuộc tỉnh, thành khác.",
+    "accounts": [
+      {
+        "account": "3761.0.1152157.91049",
+        "payee": "Quỹ Phòng chống thiên tai xã Bình Minh",
+        "bank": "Kho bạc Nhà nước khu vực XVII – Phòng Giao dịch số 1",
+        "pages": "1",
+        "scope": "Hợp tác xã, công ty, doanh nghiệp trên địa bàn xã Bình Minh, Đồng Nai theo Công văn 418/CV-KT."
+      }
+    ],
+    "contact": "Phòng Kinh tế xã Bình Minh; phần lưu công văn ghi đầu mối Linh – 0767752276.",
+    "pdf": "assets/quy-pctt-2026/dong-nai-binh-minh-418.pdf",
+    "source": "https://binhminh.dongnai.gov.vn/vi/news/thong-bao/v-v-trien-khai-ke-hoach-so-26-khubnd-ngay-10-02-2026-ve-thu-nop-quy-phong-chong-thien-tai-nam-2026-tren-dia-ban-xa-binh-minh-1230.html"
   }
 ];
