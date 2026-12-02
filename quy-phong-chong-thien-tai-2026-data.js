@@ -2875,5 +2875,26 @@ window.PCTT_DATA = [
     "contact": "UBND xã Măng Đen, Phòng Xây dựng, Nông nghiệp và Môi trường; công văn không ghi số điện thoại.",
     "pdf": "assets/quy-pctt-2026/quang-ngai-mang-den-2480.pdf",
     "source": "https://mangden.quangngai.gov.vn/van-ban/van-ban/cv-v-v-don-doc-nop-quy-phong-chong-thien-tai-nam-2026-tren-dia-ban-xa-mang-den..html"
+  },
+  {
+    "id": "hn-yen-nghia",
+    "province": "Hà Nội",
+    "name": "Phường Yên Nghĩa",
+    "document": "Công văn 2117/UBND-KT",
+    "date": "28/11/2026",
+    "deadline": "Doanh nghiệp chưa nộp hoặc nộp chưa đủ: hoàn thành chậm nhất ngày 15/12/2026; phần người lao động nộp cùng thời hạn theo mục 1–2, trang 2. Chỉ áp dụng công văn của phường Yên Nghĩa.",
+    "note": "Nguồn: tài liệu người dùng cung cấp; đã đọc đủ PDF 3 trang có chữ ký, đóng dấu. Số 2117 và ngày 28/11/2026 hiện trên bản quét trang 1 nhưng không có trong lớp chữ trích xuất. Nội dung chuyển khoản: [MST] [Tên doanh nghiệp] nộp Quỹ PCTT năm 2026; nếu nộp cả phần người lao động, ghi thêm số người đã thu. Sau khi nộp, gửi bản chụp chứng từ kèm danh sách người lao động đã thu về Phòng Kinh tế để đối chiếu. Đơn vị đã nộp đủ không phải nộp lại, chỉ gửi chứng từ. Mục 1 ghi hoàn thành chậm nhất 15/12/2026 nhưng mục 5 cùng trang vẫn nêu xem xét xử phạt sau 30/11/2026: hai mốc cần được phường giải thích, không diễn giải thành miễn xử lý đến 15/12 hoặc gia hạn chung toàn thành phố. File 3 trang có nhắc chi tiết khoản thu, nộp kèm theo nhưng không chứa phụ lục đó.",
+    "accounts": [
+      {
+        "account": "3761.0.1148741.91049",
+        "payee": "Quỹ phòng chống thiên tai P. Yên Nghĩa",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng Giao dịch số 4, thành phố Hà Nội",
+        "pages": "2, mục 3",
+        "scope": "Doanh nghiệp, tổ chức kinh tế trên địa bàn phường Yên Nghĩa và phần người lao động do đơn vị thu, nộp theo Công văn 2117."
+      }
+    ],
+    "contact": "Đỗ Diệu Linh – Phòng Kinh tế phường Yên Nghĩa; 035.914.7898 (theo trang 3).",
+    "pdf": "assets/quy-pctt-2026/yen-nghia-2117.pdf",
+    "source": ""
   }
 ];
