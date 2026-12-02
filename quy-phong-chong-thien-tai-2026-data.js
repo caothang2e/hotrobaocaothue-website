@@ -2820,5 +2820,60 @@ window.PCTT_DATA = [
     "contact": "Nguyễn Thị Thanh Nga – Phòng Kinh tế, Hạ tầng và Đô thị; 0986.322.088 (trang 4, đầu mối nhận danh sách).",
     "pdf": "assets/quy-pctt-2026/bac-ninh-tu-son-74.pdf",
     "source": "https://tuson.bacninh.gov.vn/documents/51508/0/k%E1%BA%BF%2Bho%E1%BA%A1ch%2Bpctt%2B2026__10042026104629_signed.pdf/2ebb3671-1164-38eb-4e94-c826f2fdec21?t=1775807038403"
+  },
+  {
+    "id": "dong-nai-phuoc-tan",
+    "province": "Đồng Nai",
+    "name": "Phường Phước Tân",
+    "document": "Thông báo 567/TB-UBND",
+    "date": "01/10/2026 (ngày trên bản ký; bài công bố ngày 15/10/2026)",
+    "deadline": "Doanh nghiệp nộp một lần hoặc tối thiểu 50% trước 10/10/2026, phần còn lại trước 30/11/2026; phần người lao động nộp một lần trước 10/10/2026. Các mốc đã qua; chưa có gia hạn mới được xác minh.",
+    "note": "Đã đối chiếu PDF 3 trang có chữ ký, đóng dấu tải trực tiếp từ cổng phường. Chỉ áp dụng doanh nghiệp trên địa bàn thuộc Thuế cơ sở 3 quản lý, không thuộc đối tượng nộp về Quỹ Nông nghiệp và Môi trường thành phố Đồng Nai. Cú pháp chuyển khoản theo trang 2: Nộp Quỹ PCTT năm 2026 + [MST doanh nghiệp] + [số tiền DN] + [số tiền NLĐ]. Ghi đúng, đủ hai khoản để đối chiếu; không gộp khoản thu hộ người lao động thành khoản đóng theo tài sản của công ty. Mốc sau 30/11 ở trang 3 là việc phường tổng hợp danh sách chưa nộp, không phải gia hạn. Số/ngày Thông báo chỉ hiện rõ trên bản quét, lớp chữ trích xuất để trống; đã đọc trực tiếp trang 1.",
+    "accounts": [
+      {
+        "account": "3761.0.1154506.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Phước Tân",
+        "bank": "Kho bạc Nhà nước khu vực XVII",
+        "pages": "2",
+        "scope": "Doanh nghiệp trên địa bàn phường do Thuế cơ sở 3 quản lý, không thuộc diện nộp về Quỹ cấp thành phố, cùng phần người lao động theo Thông báo 567."
+      }
+    ],
+    "contact": "Đỗ Xuân Bình – 0988.910.979; Phòng Kinh tế, Hạ tầng và Đô thị, số 1393 Quốc lộ 51, khu phố Hương Phước.",
+    "pdf": "assets/quy-pctt-2026/dong-nai-phuoc-tan-567.pdf",
+    "source": "https://phuoctan.dongnai.gov.vn/vi/news/thong-bao/uy-ban-nhan-dan-phuong-phuoc-tan-thong-bao-380.html"
+  },
+  {
+    "id": "quang-ngai-kon-tum",
+    "province": "Quảng Ngãi",
+    "name": "Phường Kon Tum",
+    "document": "Công văn 3513/UBND-PCTT và phụ lục đôn đốc thu, nộp năm 2025, 2026",
+    "date": "26/10/2026",
+    "deadline": "Công văn yêu cầu khẩn trương hoàn thành nghĩa vụ còn thiếu theo kế hoạch; không nêu ngày chuyển tiền mới cho doanh nghiệp. Mốc trước ngày 05 của tháng kế tiếp là hạn cơ quan phường báo cáo kết quả, không phải hạn nộp của doanh nghiệp.",
+    "note": "PDF gốc 163 trang trên cổng phường: 4 trang công văn có chữ ký, đóng dấu và các phụ lục danh sách năm 2025, năm 2026; bảo toàn tệp tải gốc. Số 3513 và ngày 26/10 chỉ thấy rõ khi xem bản quét trang 1. Văn bản không chỉ định số tài khoản tiếp nhận; chưa hiển thị tài khoản để doanh nghiệp chuyển tiền. Khi đối chiếu danh sách phải chọn đúng năm, không cộng nhầm khoản truy thu 2025 với nghĩa vụ 2026 hoặc tự dùng số liệu trong bảng làm mức đóng chung. Công văn cũng yêu cầu đối chiếu chênh lệch số đã nộp giữa cơ quan Quỹ và phường; đơn vị đã nộp nên cung cấp chứng từ để kiểm tra, tránh nộp trùng.",
+    "accounts": [],
+    "contact": "UBND phường qua Phòng Xây dựng, Đô thị và Môi trường để hướng dẫn; Phòng Tài chính, Công thương đối chiếu số liệu, chứng từ. Công văn không nêu số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/quang-ngai-kon-tum-3513.pdf",
+    "source": "https://kontum.quangngai.gov.vn/upload/2007053/20261026/UBD_phuong__don_doc_thu_quy_PCTT_2026__P_KonTum__80e1f.pdf"
+  },
+  {
+    "id": "quang-ngai-mang-den",
+    "province": "Quảng Ngãi",
+    "name": "Xã Măng Đen",
+    "document": "Công văn 2480/UBND-XDNNMT và phụ lục danh sách thu, nộp",
+    "date": "25/11/2026",
+    "deadline": "Các cơ quan, đơn vị, doanh nghiệp, hợp tác xã và tổ chức, cá nhân liên quan trên địa bàn: hoàn thành trước ngày 05/12/2026 theo trang 1.",
+    "note": "Đã xem đủ bản quét 5 trang tải từ cổng xã: 2 trang công văn ký, đóng dấu và 3 trang phụ lục thu, nộp. Nội dung chuyển khoản: Nộp Quỹ phòng, chống thiên tai năm 2026 – [Tên cơ quan/đơn vị/tổ chức/cá nhân]. Tài khoản và hạn trước 05/12 được nêu trực tiếp tại trang 1, chỉ áp dụng xã Măng Đen. Danh mục trên cổng ghi ký hiệu 2480/UBND-UBND nhưng bản ký ghi 2480/UBND-XDNNMT, dùng ký hiệu trên bản ký. Phần nhắc kế hoạch cũ trong công văn ghi trước 31/8/2025 dù đang nói kế hoạch năm 2026; không tự sửa năm này hoặc lấy làm hạn hiện hành, ưu tiên mốc hoàn thành rõ ở cuối trang 1. Phụ lục có một số khoản ghi 2025+2026, cần đối chiếu đúng năm và chứng từ đã nộp.",
+    "accounts": [
+      {
+        "account": "3761.0.1178601.91049",
+        "payee": "Phòng Xây dựng, Nông nghiệp và Môi trường xã Măng Đen",
+        "bank": "Kho bạc Nhà nước khu vực XV – Phòng Giao dịch số 27",
+        "pages": "1",
+        "scope": "Cơ quan, đơn vị, doanh nghiệp, hợp tác xã và tổ chức, cá nhân liên quan trên địa bàn xã Măng Đen theo Công văn 2480."
+      }
+    ],
+    "contact": "UBND xã Măng Đen, Phòng Xây dựng, Nông nghiệp và Môi trường; công văn không ghi số điện thoại.",
+    "pdf": "assets/quy-pctt-2026/quang-ngai-mang-den-2480.pdf",
+    "source": "https://mangden.quangngai.gov.vn/van-ban/van-ban/cv-v-v-don-doc-nop-quy-phong-chong-thien-tai-nam-2026-tren-dia-ban-xa-mang-den..html"
   }
 ];
