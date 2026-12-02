@@ -216,12 +216,12 @@ window.PCTT_DATA = [
     "document": "Thông báo 55/TB-HTĐTMT",
     "date": "23/11/2026",
     "deadline": "Hoàn thành trước 30/11/2026.",
-    "note": "Áp dụng cho tổ chức kinh tế và người lao động theo thông báo. Gửi giấy nộp tiền và bảng kê kèm văn bản về Phòng Hạ tầng – Đô thị và Môi trường.",
+    "note": "Áp dụng cho tổ chức kinh tế và người lao động theo thông báo. Gửi giấy nộp tiền và bảng kê kèm văn bản về Phòng Hạ tầng – Đô thị và Môi trường. Đã rà lại trang 3–4: sau mốc 30/11, phường tiếp tục đôn đốc đến 30/12/2026; sau 31/12/2026 có thể xem xét lập đoàn kiểm tra, xử lý. Đây là các mốc đôn đốc, kiểm tra trong thông báo, không tự đổi hạn hoàn thành nộp trước 30/11 thành gia hạn đến 31/12.",
     "account": "111603082686",
     "payee": "Phòng Hạ tầng - Đô thị và Môi trường phường Đại Mỗ",
     "bank": "VietinBank – Chi nhánh Thăng Long",
     "pages": "3",
-    "contact": "Phạm Gia Giang – 0982878868",
+    "contact": "Phạm Gia Hoàng – Chuyên viên Phòng Hạ tầng, Đô thị và Môi trường; 0982.878868 (trang 4).",
     "pdf": "assets/quy-pctt-2026/dai-mo.pdf",
     "province": "Hà Nội"
   },
@@ -2744,5 +2744,26 @@ window.PCTT_DATA = [
     "contact": "Phòng Hạ tầng - Nông nghiệp và Môi trường xã Sóc Sơn, số 01 đường Núi Đôi, xã Sóc Sơn, Hà Nội. Lưu Thị Kim Dung – chuyên viên; văn bản ghi điện thoại 976 595 997 (giữ nguyên cách ghi, chưa xác nhận chữ số đầu).",
     "pdf": "assets/quy-pctt-2026/soc-son-07.pdf",
     "source": ""
+  },
+  {
+    "id": "hn-giang-vo",
+    "province": "Hà Nội",
+    "name": "Phường Giảng Võ",
+    "document": "Thông báo 202/TB-UBND",
+    "date": "30/11/2026",
+    "deadline": "Cơ quan, đơn vị, doanh nghiệp trên địa bàn phường: hoàn thành trích nộp Quỹ PCTT năm 2026 trước ngày 15/12/2026 (mục 3, trang 2).",
+    "note": "Đã đối chiếu PDF 2 trang có chữ ký, con dấu được Thư Viện Pháp Luật đăng lại; chưa xác định được URL công bố khớp trên cổng UBND phường. Mốc trước 15/12 chỉ áp dụng theo thông báo của phường Giảng Võ, không suy rộng cho Hà Nội. Ngay sau khi nộp, gửi 01 bản sao giấy nộp tiền/ủy nhiệm chi và danh sách trích nộp về UBND phường qua Phòng Hạ tầng Đô thị và Môi trường để đối chiếu. Tổ chức thuộc diện miễn, giảm, tạm hoãn lập hồ sơ gửi UBND phường qua Phòng Kinh tế. Trang 1 ghi mức thu người lao động năm 2026 là 102.000 đồng/năm đồng thời nêu công thức theo số ngày làm việc; cần liên hệ phường xác nhận cách áp dụng cho hợp đồng cụ thể, không dùng số này làm mức chung của các địa phương.",
+    "accounts": [
+      {
+        "account": "2200.222.888.999",
+        "payee": "Quỹ phòng, chống thiên tai thành phố Hà Nội",
+        "bank": "Ngân hàng Nông nghiệp và Phát triển nông thôn (Agribank) – Chi nhánh Hà Tây",
+        "pages": "2, mục 4",
+        "scope": "Tổ chức kinh tế trong và ngoài nước, cùng người lao động tại doanh nghiệp/tổ chức kinh tế có trụ sở trên địa bàn phường Giảng Võ, theo mục 4 của Thông báo 202."
+      }
+    ],
+    "contact": "Nguyễn Hồng Long – Chuyên viên Phòng Hạ tầng Đô thị và Môi trường; 0988.707.655.",
+    "pdf": "assets/quy-pctt-2026/giang-vo-202.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/phamphananhthu/2026-12-01/giang-vo-new.pdf"
   }
 ];
