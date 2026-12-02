@@ -94,6 +94,24 @@ const laborEmails = {
 const laborCities = ['Cần Thơ', 'Đà Nẵng', 'Đồng Nai', 'Hà Nội', 'Hải Phòng', 'Hồ Chí Minh', 'Huế'];
 
 const laborEntries = {
+  "Hưng Yên": [
+  {
+    "name": "Ban Quản lý các KCN tỉnh Hưng Yên · Hướng dẫn định kỳ cho doanh nghiệp KCN",
+    "deadline": "Trang hướng dẫn định kỳ ghi báo cáo cả năm trước 25/11 hằng năm; mốc năm 2026 đã qua. Chưa xác minh được thông báo gia hạn riêng.",
+    "skipPaperInstruction": true,
+    "note": "Mục 2 – Quản lý nhà nước về lao động trên cổng Ban Quản lý hướng dẫn báo cáo thay đổi lao động 6 tháng và cuối năm theo Mẫu 01/PLI, áp dụng doanh nghiệp trong các KCN tỉnh. Đây là hướng dẫn định kỳ, không phải công văn riêng ban hành cuối năm 2026; không áp dụng cho doanh nghiệp ngoài KCN. Khi không báo cáo được qua cổng, trang cho phép gửi bản giấy nhưng chưa nêu riêng bộ phận, địa chỉ nhận hồ sơ này; liên hệ Ban xác nhận trước khi gửi. Danh bạ trên cổng: 613 Nguyễn Văn Linh, phường Mỹ Hào; 0221.3942.862; bqlkcn@hungyen.gov.vn (email liên hệ, chưa được chỉ định nhận báo cáo). Tệp DOCX được trang dẫn đúng Mẫu 01/PLI, đường dẫn lưu từ 2021: mẫu dùng chung, không có sẵn kỳ năm 2026. Không nhầm hạn 20/12 của báo cáo cho thuê lại lao động hoặc hạn báo cáo đầu tư với hạn báo cáo này.",
+    "links": [
+      [
+        "Hướng dẫn định kỳ trên cổng Ban Quản lý KCN Hưng Yên",
+        "https://banqlkcn.hungyen.gov.vn/bao-cao-thong-ke-dinh-ky-c2597.html"
+      ],
+      [
+        "Tải Mẫu 01/PLI do Ban dẫn (Word, mẫu dùng chung)",
+        "https://banqlkcn.hungyen.gov.vn/portal/VanBan/2021-06/7f276ed056259f8dM%E1%BA%ABu%20s%E1%BB%91%2001.docx"
+      ]
+    ]
+  }
+],
   "Thái Nguyên": [
   {
     "name": "Sở Nội vụ tỉnh Thái Nguyên",
@@ -329,11 +347,12 @@ const laborEntries = {
   ],
   'Hà Nội': [
     {
-      name: 'Kênh chuyên trách nộp báo cáo Hà Nội · hces.vn',
+      name: 'Kênh chuyên trách Hà Nội · hces.vn · đăng ký/đăng nhập theo hệ thống',
       deadline: 'Kỳ báo cáo 6 tháng cuối năm 2026 · Đến hết ngày 05/12/2026 theo Công văn 8865/SNV-VLATLĐ',
-      note: 'Theo thông báo bổ sung kênh tiếp nhận: không phải đăng ký tài khoản, không phải kích hoạt và không sử dụng mật khẩu. Các bước: truy cập hces.vn → chọn báo cáo tình hình sử dụng lao động → điền mã số thuế → điền email nhận xác nhận → điền thông tin đơn vị, chọn đúng Doanh nghiệp/Tổ chức/Hợp tác xã → điền thông tin báo cáo và tải PDF báo cáo đã ký số hoặc bản scan đã ký, đóng dấu → nộp báo cáo → kiểm tra email xác nhận nộp thành công. Lưu lại email xác nhận. Nếu cần hỗ trợ, nhắn Fanpage Cổng thông tin việc làm thành phố Hà Nội bên dưới.',
+      note: 'Rà soát ngày 02/12/2026: hces.vn hiện có luồng Đăng nhập/Đăng ký bằng mã số thuế và email, không dùng mật khẩu; thực hiện các bước xác minh hệ thống hiển thị, có thể yêu cầu email và số điện thoại đơn vị đã khai. Hướng dẫn cũ “không phải đăng ký tài khoản” không còn phù hợp với phiên bản hiện hành. Truy cập hces.vn → nhập MST → đăng ký hoặc đăng nhập theo màn hình → kiểm tra thông tin đơn vị, chọn đúng Doanh nghiệp/Tổ chức/Hợp tác xã → chọn đúng báo cáo tình hình sử dụng lao động và kỳ 6 tháng cuối năm 2026 → điền thông tin, tải báo cáo đã ký số hoặc scan có ký, đóng dấu theo yêu cầu → nộp và lưu thông báo/email xác nhận. Hệ thống có nhiều loại báo cáo; không chọn nhầm báo cáo lần đầu, biến động hằng tháng hay ATVSLĐ. Đã kiểm tra nội dung công khai của phiên bản hiện hành; chưa đăng nhập, chưa kiểm tra các bước bên trong và không gửi thử. Nếu cần hỗ trợ, liên hệ Fanpage Cổng thông tin việc làm Hà Nội bên dưới.',
       links: [
-        ['Mở bảng khai trực tuyến Hà Nội (không cần tài khoản)', 'https://hces.vn/', 'submit'],
+        ['Mở kênh Hà Nội (đăng ký/đăng nhập theo hệ thống)', 'https://hces.vn/', 'submit'],
+        ['Kênh hces.vn và hướng dẫn cập nhật ngày 02/12 (Thư Viện Pháp Luật)', 'https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/hces-vn-duong-link-nop-bao-cao-tinh-hinh-su-dung-lao-dong-6-thang-cuoi-nam-2026-tai-ha-noi-ra-sao-305095.html'],
         ['Hướng dẫn thao tác trên hces.vn (Thư Viện Pháp Luật)', 'https://thuvienphapluat.vn/phap-luat/ho-tro-phap-luat/huong-dan-nop-bao-cao-tinh-hinh-su-dung-lao-dong-ha-noi-tren-httpshcesvn-6-thang-cuoi-nam-2026-the-303363.html'],
         ['Fanpage hỗ trợ Cổng thông tin việc làm Hà Nội', 'https://www.facebook.com/profile.php?id=61584342332490']
       ]
