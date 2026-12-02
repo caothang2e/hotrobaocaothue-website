@@ -2896,5 +2896,116 @@ window.PCTT_DATA = [
     "contact": "Đỗ Diệu Linh – Phòng Kinh tế phường Yên Nghĩa; 035.914.7898 (theo trang 3).",
     "pdf": "assets/quy-pctt-2026/yen-nghia-2117.pdf",
     "source": ""
+  },
+  {
+    "id": "hn-tay-mo",
+    "province": "Hà Nội",
+    "name": "Phường Tây Mỗ",
+    "document": "Thông báo 184/VP",
+    "date": "25/11/2026",
+    "deadline": "Thông tin tài khoản áp dụng từ ngày 27/11/2026; văn bản không quy định hạn nộp mới.",
+    "note": "Thông báo thay đổi thông tin Quỹ được cổng phường đăng ngày 01/12/2026; đã đối chiếu bản quét 1 trang có chữ ký và đóng dấu. Mã Kho bạc: 0026. Địa chỉ niêm yết: số 169 đường Đại Mỗ, phường Tây Mỗ. Ngày áp dụng tài khoản không phải ngày gia hạn nộp.",
+    "accounts": [
+      {
+        "account": "3761.0.1151541.91049",
+        "payee": "Quỹ phòng chống thiên tai phường Tây Mỗ",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 4; mã Kho bạc 0026",
+        "pages": "1",
+        "scope": "Tổ chức, đơn vị và đối tượng đóng Quỹ trên địa bàn Phường Tây Mỗ."
+      }
+    ],
+    "contact": "Văn phòng HĐND và UBND phường; số 169 đường Đại Mỗ.",
+    "pdf": "assets/quy-pctt-2026/tay-mo-184.pdf",
+    "source": "https://taymo.hanoi.gov.vn/thong-tin-cong-khai/thong-bao-ve-viec-thay-doi-thong-tin-quy-phong-chong-thien-tai-phuong-tay-mo-thanh-pho-ha-noi-269626120115083983.htm"
+  },
+  {
+    "id": "hn-hoang-liet",
+    "province": "Hà Nội",
+    "name": "Phường Hoàng Liệt",
+    "document": "Thông báo 1513/TB-UBND",
+    "date": "27/11/2026",
+    "deadline": "Hoàn thành chậm nhất hết ngày 30/11/2026 (mốc đã qua). Ngày 15/12/2026 là hạn Thuế cơ sở 13 gửi kết quả, không phải gia hạn cho doanh nghiệp.",
+    "note": "Đã kiểm tra PDF 3 trang có chữ ký, đóng dấu và biểu tổng hợp. Chứng từ ghi rõ tên đơn vị, địa chỉ, năm nộp Quỹ; gửi bản scan chứng từ kèm biểu tổng hợp về Phòng Hạ tầng - Đô thị và Môi trường. Mức 91.000 đồng/người ở phụ lục là số liệu ví dụ, không dùng làm mức cố định cho mọi lao động.",
+    "accounts": [
+      {
+        "account": "3761.0.1178769.91049",
+        "payee": "Phòng Hạ tầng - Đô thị và Môi trường phường Hoàng Liệt",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 8",
+        "pages": "1",
+        "scope": "Tổ chức, đơn vị và đối tượng đóng Quỹ trên địa bàn Phường Hoàng Liệt."
+      }
+    ],
+    "contact": "Nguyễn Hoàng Long – Phòng Hạ tầng - Đô thị và Môi trường; 0856.132.478.",
+    "pdf": "assets/quy-pctt-2026/hoang-liet-1513.pdf",
+    "source": "https://hoangliet.hanoi.gov.vn/thong-bao/thong-bao-ve-thu-nop-quy-phong-chong-thien-tai-tren-dia-ban-phuong-hoang-liet-nam-2026-2820261130223521904.htm"
+  },
+  {
+    "id": "hn-yen-so",
+    "province": "Hà Nội",
+    "name": "Phường Yên Sở",
+    "document": "Thông báo 1647/TB-UBND",
+    "date": "20/11/2026",
+    "deadline": "Chậm nhất 27/11/2026 hoàn thành và gửi đối chiếu; tiến độ chung trước 30/11/2026. Các mốc đã qua; bài đăng 02/12/2026 không phải gia hạn.",
+    "note": "Đã đọc PDF 4 trang có chữ ký, đóng dấu và danh sách đã nộp. Nội dung chuyển khoản: Nộp Quỹ phòng chống thiên tai năm 2026 - [Tên đơn vị/người nộp] - [MST nếu có]. Gửi bản sao chứng từ kèm tên đơn vị, số tiền về UBND phường qua Phòng Kinh tế; khoản đã nộp hợp lệ và được xác nhận không nộp lại.",
+    "accounts": [
+      {
+        "account": "3761.0.1178701.91049",
+        "payee": "Phòng Kinh tế phường Yên Sở",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 8",
+        "pages": "1–2",
+        "scope": "Tổ chức, đơn vị và đối tượng đóng Quỹ trên địa bàn Phường Yên Sở."
+      }
+    ],
+    "contact": "Đặng Thị Thảo – Phòng Kinh tế; 0988.477.298.",
+    "pdf": "assets/quy-pctt-2026/yen-so-1647.pdf",
+    "source": "https://yenso.hanoi.gov.vn/thong-bao/ve-viec-don-doc-thuc-hien-thu-nop-quy-phong-chong-thien-tai-nam-2026-tren-dia-ban-phuong-yen-so-2797261202151702395.htm"
+  },
+  {
+    "id": "hn-thuong-cat",
+    "province": "Hà Nội",
+    "name": "Phường Thượng Cát",
+    "document": "Thông báo 4250/TB-UBND",
+    "date": "23/09/2026",
+    "deadline": "Văn bản công khai danh sách đã nộp và tài khoản; không ghi hạn nộp mới.",
+    "note": "Đã kiểm tra PDF thông báo 2 trang có chữ ký, đóng dấu; kèm riêng danh sách đã nộp từ 30/06 đến 31/08/2026. Tên tài khoản: Quỹ Phòng, chống thiên tai phường Thượng Cát; đơn vị nhận tiền ghi theo mục 2. Nội dung nộp: [Tên đơn vị] nộp Quỹ phòng chống thiên tai trên địa bàn phường Thượng Cát.",
+    "accounts": [
+      {
+        "account": "3761.0.1146523.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Thượng Cát",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 10",
+        "pages": "1",
+        "scope": "Tổ chức, đơn vị và đối tượng đóng Quỹ trên địa bàn Phường Thượng Cát."
+      }
+    ],
+    "contact": "UBND phường Thượng Cát; số 55 đường Yên Nội; ubnd_thuongcat@hanoi.gov.vn (theo cổng phường).",
+    "pdf": "assets/quy-pctt-2026/thuong-cat-4250.pdf",
+    "source": "https://thuongcat.hanoi.gov.vn/chi-tiet-van-ban/cong-khai-danh-sach-nop-quy-phong-chong-thien-tai-va-tai-khoan-quy-phong-chong-thien-tai-phuong-thu-287777",
+    "extraDocs": [
+      {
+        "label": "Danh sách đã nộp 30/06–31/08/2026",
+        "url": "assets/quy-pctt-2026/thuong-cat-danh-sach-da-nop.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hn-xuan-dinh",
+    "province": "Hà Nội",
+    "name": "Phường Xuân Đỉnh",
+    "document": "Công văn 2496/UBND-KT,HT&ĐT",
+    "date": "29/09/2026",
+    "deadline": "Thu, nộp và gửi báo cáo kèm chứng từ không quá 05 ngày kể từ ngày nhận Công văn theo mục 2.1; không tự quy đổi thành hạn mới tháng 12.",
+    "note": "Đã đối chiếu đủ PDF 2 trang có chữ ký, đóng dấu. Bản được tải trực tiếp từ nút tải của mục văn bản trên cổng phường; liên kết trang chi tiết hiện trả về trang chủ. Photo chứng từ nộp về UBND qua Phòng Kinh tế, Hạ tầng và Đô thị. Văn bản hướng dẫn nộp tại Vietinbank hoặc Vietcombank gần nhất; tài khoản thụ hưởng là tài khoản Kho bạc bên dưới.",
+    "accounts": [
+      {
+        "account": "3761.0.1155078.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Xuân Đỉnh",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 10",
+        "pages": "2",
+        "scope": "Tổ chức, đơn vị và đối tượng đóng Quỹ trên địa bàn Phường Xuân Đỉnh."
+      }
+    ],
+    "contact": "Nguyễn Tuấn Anh – Phòng Kinh tế, Hạ tầng và Đô thị; 086.885.5586.",
+    "pdf": "assets/quy-pctt-2026/xuan-dinh-2496.pdf",
+    "source": "https://xuandinh.hanoi.gov.vn/van-ban-chi-dao-dieu-hanh"
   }
 ];
