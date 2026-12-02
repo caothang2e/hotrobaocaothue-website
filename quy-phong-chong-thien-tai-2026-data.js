@@ -2765,5 +2765,60 @@ window.PCTT_DATA = [
     "contact": "Nguyễn Hồng Long – Chuyên viên Phòng Hạ tầng Đô thị và Môi trường; 0988.707.655.",
     "pdf": "assets/quy-pctt-2026/giang-vo-202.pdf",
     "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/phamphananhthu/2026-12-01/giang-vo-new.pdf"
+  },
+  {
+    "id": "hn-dong-ngac",
+    "province": "Hà Nội",
+    "name": "Phường Đông Ngạc",
+    "document": "Thông báo 2173/TB-UBND",
+    "date": "01/12/2026",
+    "deadline": "Trước ngày 05/12/2026 theo mục III.1, trang 2; chỉ áp dụng thông báo tại phường Đông Ngạc.",
+    "note": "Đã đối chiếu bản quét 3 trang có chữ ký, đóng dấu được Thư Viện Pháp Luật đăng lại. Tổ chức kinh tế đóng 0,02% tổng tài sản, tối thiểu 500.000 đồng, tối đa 100 triệu đồng; người lao động theo hợp đồng đóng theo công thức riêng trong văn bản. Mục III.2 ghi ngân hàng được ủy quyền thu thay Kho bạc là hệ thống Vietcombank hoặc VietinBank; đây không phải hai số tài khoản thương mại khác. Chưa xác định được URL công bố đúng Thông báo 2173 trên cổng UBND phường.",
+    "accounts": [
+      {
+        "account": "3761.0.1149365.91049",
+        "payee": "Quỹ phòng chống thiên tai phường Đông Ngạc",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng Giao dịch số 10",
+        "pages": "2",
+        "scope": "Tổ chức kinh tế và cá nhân thuộc đối tượng đóng góp trên địa bàn phường Đông Ngạc theo Thông báo 2173."
+      }
+    ],
+    "contact": "Phòng Hạ tầng – Đô thị và Môi trường là cơ quan thường trực; Phòng Kinh tế tổ chức thu, quản lý, quyết toán theo trang 3. Văn bản không ghi số điện thoại hỗ trợ.",
+    "pdf": "assets/quy-pctt-2026/dong-ngac-2173.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/tramydangtran/2026-12-02/TB-2173.pdf"
+  },
+  {
+    "id": "hn-cua-nam",
+    "province": "Hà Nội",
+    "name": "Phường Cửa Nam",
+    "document": "Kế hoạch 132/KH-UBND",
+    "date": "29/04/2026",
+    "deadline": "Mục II.3.5, trang 4: cá nhân trước 31/07/2026; tổ chức kinh tế tối thiểu 50% trước 31/07/2026, phần còn lại trước 30/11/2026. Các mốc này đã qua; chưa xác minh được thông báo gia hạn riêng.",
+    "note": "Bổ sung bản kế hoạch 8 trang có chữ ký, đóng dấu được Thư Viện Pháp Luật đăng lại; đây là văn bản tháng 4, không phải công văn mới tháng 12. Nội dung nộp: Nộp Quỹ PCTT năm 2026 – Tên đơn vị/người nộp; ghi thêm thông tin đơn vị và số điện thoại để đối chiếu. Sau khi nộp, gửi bản scan hoặc bản sao chứng từ về Phòng Kinh tế, Hạ tầng và Đô thị, số 44 Trần Hưng Đạo. Mốc báo cáo năm trước 31/01/2027 tại trang 7 dành cho cơ quan phường, không phải hạn nộp của doanh nghiệp. Phần miễn, giảm trong bản kế hoạch có nội dung chưa thống nhất: mục 2.1.k nêu miễn khi được miễn thuế TNDN, trong khi mục 2.2.a nêu giảm 50% cùng trường hợp; cần xác nhận với phường khi lập hồ sơ miễn, giảm, không tự áp dụng tỷ lệ. Chưa xác định được URL công bố khớp trên cổng phường.",
+    "accounts": [
+      {
+        "account": "3761.0.1145869.91049",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Cửa Nam",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng Giao dịch số 3",
+        "pages": "5, mục 3.8",
+        "scope": "Tài khoản thu tại phường Cửa Nam theo Kế hoạch 132; tổ chức kinh tế trên địa bàn đối chiếu thêm mục 3.1 và thông báo thu áp dụng cho đơn vị."
+      }
+    ],
+    "contact": "Đỗ Việt Thành – 0833.265.995; dovietthanh_cuanam@hanoi.gov.vn; Phòng Kinh tế, Hạ tầng và Đô thị, 44 Trần Hưng Đạo, phường Cửa Nam.",
+    "pdf": "assets/quy-pctt-2026/cua-nam-132.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/ngdobaotrung/2026-11-30/ke-hoach-132-kh-ubnd-phuong-cua-nam-tp-ha-noi-2026.pdf"
+  },
+  {
+    "id": "bac-ninh-tu-son",
+    "province": "Bắc Ninh",
+    "name": "Phường Từ Sơn",
+    "document": "Kế hoạch 74/KH-UBND",
+    "date": "06/04/2026",
+    "deadline": "Kế hoạch yêu cầu gửi danh sách đối tượng nộp, miễn, giảm trước 10/05/2026; đây là hạn lập danh sách, không phải hạn doanh nghiệp chuyển tiền. Chưa xác định hạn chuyển tiền riêng của doanh nghiệp từ văn bản này.",
+    "note": "PDF 5 trang có chữ ký, đóng dấu tải trực tiếp từ cổng phường Từ Sơn. Đây là kế hoạch tháng 4 mới bổ sung vào bộ tra cứu, không phải thông báo gia hạn. Trang 3 nêu tài khoản Kho bạc để hướng dẫn các cơ quan, đơn vị nộp phần cán bộ, công chức, viên chức và người lao động khác; chưa ghi rõ dùng tài khoản đó cho khoản đóng theo tài sản và người lao động tại doanh nghiệp, cũng chưa ghi đầy đủ tên chủ tài khoản. Vì vậy chưa hiển thị tài khoản để doanh nghiệp chuyển tiền; liên hệ Phòng Kinh tế, Hạ tầng và Đô thị hoặc Thuế cơ sở 8 để xác nhận thông báo thu áp dụng. Không suy rộng tài khoản của phường thành tài khoản chung của tỉnh.",
+    "accounts": [],
+    "contact": "Nguyễn Thị Thanh Nga – Phòng Kinh tế, Hạ tầng và Đô thị; 0986.322.088 (trang 4, đầu mối nhận danh sách).",
+    "pdf": "assets/quy-pctt-2026/bac-ninh-tu-son-74.pdf",
+    "source": "https://tuson.bacninh.gov.vn/documents/51508/0/k%E1%BA%BF%2Bho%E1%BA%A1ch%2Bpctt%2B2026__10042026104629_signed.pdf/2ebb3671-1164-38eb-4e94-c826f2fdec21?t=1775807038403"
   }
 ];
