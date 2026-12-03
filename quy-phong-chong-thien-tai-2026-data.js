@@ -3090,5 +3090,47 @@ window.PCTT_DATA = [
     "contact": "Dương Xuân Quyết – Phòng Hạ tầng - Đô thị và Môi trường; 0906.989.969.",
     "pdf": "assets/quy-pctt-2026/ba-dinh-295.pdf",
     "source": ""
+  },
+  {
+    "id": "an-giang-phu-huu",
+    "province": "An Giang",
+    "name": "Xã Phú Hữu",
+    "document": "Kế hoạch 97/KH-UBND",
+    "date": "08/06/2026 (theo bản ký)",
+    "deadline": "Doanh nghiệp, tổ chức kinh tế: trước 20/07/2026 theo mục III.3 (đã qua). Phòng Kinh tế có thêm mốc hoàn thành thu trước 30/07/2026 ở mục III.1; không dùng mốc tổng hợp này thay hạn của doanh nghiệp.",
+    "note": "Mới bổ sung vào thư viện ngày 03/12/2026; đây là kế hoạch ban hành tháng 6, không phải công văn mới tháng 12. Đã đọc PDF gốc 5 trang có chữ ký, đóng dấu trên cổng UBND xã. Sau khi nộp, cung cấp chứng từ cho Phòng Kinh tế để theo dõi. Nội dung kế hoạch có mốc báo cáo kế hoạch trước 20/05/2026 sớm hơn ngày ký và có hai mốc hoàn thành thu 20/07, 30/07; liên hệ xã để xác nhận tiến độ còn phải thực hiện. Không coi các mốc này là gia hạn hiện hành. Phần miễn, giảm và mức thu cá nhân phải đối chiếu quy định hiện hành, không áp dụng máy móc toàn bộ nội dung kế hoạch cũ.",
+    "accounts": [
+      {
+        "account": "6703201007064",
+        "payee": "PHÒNG KINH TẾ XÃ PHÚ HỮU",
+        "bank": "Ngân hàng Agribank – Chi nhánh An Phú, An Giang",
+        "pages": "3, mục II.3",
+        "scope": "Các phòng, ban, đơn vị, trường học, trạm y tế và tổ chức kinh tế (doanh nghiệp, HTX) trên địa bàn xã Phú Hữu theo Kế hoạch 97."
+      }
+    ],
+    "contact": "Đinh Thị Trúc Linh – Phòng Kinh tế xã; điện thoại/Zalo 0913.881.772.",
+    "pdf": "assets/quy-pctt-2026/an-giang-phu-huu-97.pdf",
+    "source": "https://phuhuu.angiang.gov.vn/sites/default/files/2026-06/document-72.pdf"
+  },
+  {
+    "id": "an-giang-tan-hoi",
+    "province": "An Giang",
+    "name": "Xã Tân Hội",
+    "document": "Kế hoạch 175/KH-UBND",
+    "date": "30/07/2026 (theo bản ký)",
+    "deadline": "Theo mục V: cá nhân nộp trước 30/07/2026; tổ chức kinh tế nếu nộp 2 lần thì tối thiểu 50% trước 30/07/2026, phần còn lại trước 30/12/2026. Mốc 30/12 là nội dung kế hoạch của xã; cần xác nhận với xã, không suy rộng thành gia hạn toàn tỉnh.",
+    "note": "Mới bổ sung vào thư viện ngày 03/12/2026; kế hoạch đã ban hành tháng 7. Đã đọc đủ PDF gốc 7 trang có chữ ký, đóng dấu. Danh mục văn bản có nhãn ngày 30/06/2026 nhưng bản ký và cột ngày ban hành ghi 30/07/2026; sử dụng ngày trên bản ký. Kế hoạch có dẫn Phụ lục II–V nhưng PDF 7 trang không kèm các phụ lục đó. Cách tính, mức lương và đối tượng miễn trong tài liệu có chi tiết cần đối chiếu quy định hiện hành; không sử dụng các mức cá nhân ghi sẵn để tính chung cho mọi trường hợp. Nội dung chuyển khoản ghi nộp Quỹ Phòng, chống thiên tai xã Tân Hội và thông tin đơn vị để đối chiếu.",
+    "accounts": [
+      {
+        "account": "3722.0.1150670.00000",
+        "payee": "Phòng Kinh tế xã Tân Hội",
+        "bank": "Kho bạc Nhà nước khu vực XX",
+        "pages": "5, mục V.3",
+        "scope": "Cơ quan, đơn vị, công ty, doanh nghiệp, HTX và đối tượng đóng góp trên địa bàn xã Tân Hội theo Kế hoạch 175."
+      }
+    ],
+    "contact": "Quách Chí Tâm: 0939.818.192 (tiếp nhận tiền mặt); đồng chí Hậu – Phòng Kinh tế: 0919.473.268 (hướng dẫn theo trang 7).",
+    "pdf": "assets/quy-pctt-2026/an-giang-tan-hoi-175.pdf",
+    "source": "https://tanhoi.angiang.gov.vn/sites/default/files/2026/07/van-ban/ke-hoach-thu-qpctt-2026-xa-tan-hoisigned.pdf"
   }
 ];
