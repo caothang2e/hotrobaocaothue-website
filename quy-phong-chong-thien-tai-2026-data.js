@@ -3007,5 +3007,36 @@ window.PCTT_DATA = [
     "contact": "Nguyễn Tuấn Anh – Phòng Kinh tế, Hạ tầng và Đô thị; 086.885.5586.",
     "pdf": "assets/quy-pctt-2026/xuan-dinh-2496.pdf",
     "source": "https://xuandinh.hanoi.gov.vn/van-ban-chi-dao-dieu-hanh"
+  },
+  {
+    "id": "hung-yen-van-giang",
+    "province": "Hưng Yên",
+    "name": "Xã Văn Giang",
+    "document": "Quyết định 5596/QĐ-UBND",
+    "date": "11/11/2026",
+    "deadline": "Quyết định giao chỉ tiêu thu năm 2026 (đợt 2); bản 2 trang không quy định riêng hạn nộp mới. Liên hệ Phòng Kinh tế xã để đối chiếu khoản phải nộp.",
+    "note": "Đã đối chiếu đủ PDF gốc 2 trang có chữ ký, đóng dấu trên cổng xã. Điều 2 mục 3 hướng dẫn doanh nghiệp ghi rõ tên đơn vị, nội dung và số tiền của năm 2026 hoặc khoản truy thu các năm trước; cần tách rõ năm và phần đóng góp để đối chiếu, tránh nộp trùng khoản đã hoàn thành. PDF dẫn Phụ lục 01 nhưng phụ lục không nằm trong file 2 trang; cổng xã có tệp Excel riêng được liên kết bên dưới. Không lấy tổng chỉ tiêu toàn xã làm số tiền một doanh nghiệp phải nộp.",
+    "accounts": [
+      {
+        "account": "2406201005090",
+        "payee": "Văn phòng HĐND-UBND xã Văn Giang",
+        "bank": "Ngân hàng Agribank – Chi nhánh Văn Giang Hưng Yên II",
+        "pages": "2, Điều 2 mục 3",
+        "scope": "Các công ty, doanh nghiệp trên địa bàn xã Văn Giang theo Quyết định 5596/QĐ-UBND, gồm khoản của doanh nghiệp và phần người lao động theo danh sách được giao."
+      }
+    ],
+    "contact": "Phòng Kinh tế xã Văn Giang; Thuế cơ sở 3 tỉnh Hưng Yên phối hợp thông báo, đôn đốc theo Điều 2.",
+    "pdf": "assets/quy-pctt-2026/hung-yen-van-giang-5596.pdf",
+    "source": "https://vangiang.hungyen.gov.vn/uploads/files/vanban/2026/11/11.11_Q%C4%90_UBND_giao_thu_qu%E1%BB%B9_%C4%91%C6%B0%E1%BB%A3t_02_n%C4%83m_2026_20261113094337_3d67af.pdf",
+    "extraDocs": [
+      {
+        "label": "Phụ lục giao thu đợt 2 năm 2026 trên cổng xã (Excel)",
+        "url": "https://vangiang.hungyen.gov.vn/uploads/files/vanban/2026/11/Bi%E1%BB%83u_Quy%E1%BA%BFt_%C4%91%E1%BB%8Bnh_v%E1%BB%81_giao_thu_qu%E1%BB%B9_%C4%91%E1%BB%A3t_2_n%C4%83m_2026_-_Copy_20261113094610_dcf696.xlsx"
+      },
+      {
+        "label": "Danh mục văn bản chính thức xã Văn Giang",
+        "url": "https://vangiang.hungyen.gov.vn/van-ban.html"
+      }
+    ]
   }
 ];
