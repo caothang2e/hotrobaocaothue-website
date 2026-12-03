@@ -183,17 +183,29 @@ window.PCTT_DATA = [
   {
     "id": "yen-hoa",
     "name": "Phường Yên Hòa",
-    "document": "Kế hoạch 111/KH-UBND",
-    "date": "18/03/2026",
-    "deadline": "Văn bản nêu nộp quỹ Thành phố trước 31/12/2026; xác nhận tiến độ thu đối với đơn vị tại phường.",
-    "note": "Gửi giấy nộp tiền về Phòng Kinh tế, Hạ tầng và Đô thị. Mốc 31/12/2026 trong kế hoạch là nộp quỹ Thành phố; không tự coi đây là gia hạn nộp của doanh nghiệp. Cần xác nhận tiến độ thu tại phường.",
-    "account": "2200.222.888.999",
-    "payee": "Quỹ phòng, chống thiên tai thành phố Hà Nội",
-    "bank": "Agribank – Chi nhánh Hà Tây",
-    "pages": "3",
-    "contact": "",
-    "pdf": "assets/quy-pctt-2026/yen-hoa.pdf",
-    "province": "Hà Nội"
+    "document": "Công văn 3245/UBND-HTĐTMT",
+    "date": "01/12/2026",
+    "deadline": "Mục 3 Công văn 3245 ghi: Nộp quỹ Thành phố trước ngày 31/12/2026. Hướng dẫn này dành cho các cơ quan, đơn vị, doanh nghiệp, tổ chức, cá nhân trên địa bàn phường Yên Hòa; không suy rộng thành gia hạn chung toàn Hà Nội.",
+    "note": "Nguồn: PDF 2 trang người dùng cung cấp, đã đối chiếu số/ngày trên bản quét, chữ ký và con dấu. Nội dung nộp: [Tên đơn vị, tổ dân phố...] nộp Quỹ phòng, chống thiên tai phường Yên Hòa năm 2026. Sau khi nộp, chụp gửi phiếu nộp tiền ghi rõ đơn vị, cá nhân về UBND phường qua Phòng Hạ tầng - Đô thị và Môi trường để tổng hợp, đối chiếu; công văn lưu ý đơn vị không gửi giấy nộp tiền sẽ chưa được ghi nhận. Công văn tiếp tục dẫn Kế hoạch 111/KH-UBND ngày 18/03/2026; bản kế hoạch cũ được giữ ở liên kết bên dưới.",
+    "contact": "Lê Ngọc Minh – Phòng Hạ tầng - Đô thị và Môi trường; điện thoại/Zalo 0912.666.243.",
+    "pdf": "assets/quy-pctt-2026/yen-hoa-3245.pdf",
+    "province": "Hà Nội",
+    "accounts": [
+      {
+        "account": "2200.222.888.999",
+        "payee": "Quỹ phòng, chống thiên tai thành phố Hà Nội",
+        "bank": "Ngân hàng Agribank – Chi nhánh Hà Tây",
+        "pages": "2, mục 2",
+        "scope": "Cơ quan, đơn vị, doanh nghiệp, tổ chức và cá nhân trên địa bàn phường Yên Hòa theo Công văn 3245."
+      }
+    ],
+    "source": "",
+    "extraDocs": [
+      {
+        "label": "Kế hoạch 111/KH-UBND ngày 18/03/2026",
+        "url": "assets/quy-pctt-2026/yen-hoa.pdf"
+      }
+    ]
   },
   {
     "id": "o-cho-dua",
@@ -3057,5 +3069,26 @@ window.PCTT_DATA = [
         "url": "assets/quy-pctt-2026/hoang-mai-huong-dan-chua-ky.docx"
       }
     ]
+  },
+  {
+    "id": "hn-ba-dinh",
+    "province": "Hà Nội",
+    "name": "Phường Ba Đình",
+    "document": "Thông báo 295/TB-UBND",
+    "date": "01/12/2026",
+    "deadline": "Cơ quan, đơn vị, doanh nghiệp trên địa bàn phường hoàn thành trích nộp Quỹ PCTT năm 2026 trước ngày 05/12/2026 theo mục 3. Đây là hạn đơn vị hoàn thành, không phải hạn phường chuyển tiền lên thành phố.",
+    "note": "Nguồn: PDF 2 trang người dùng cung cấp, đã đối chiếu số/ngày trên bản quét, chữ ký và con dấu. Nội dung chuyển khoản: [Tên cơ quan/đơn vị/doanh nghiệp] - Nộp Quỹ Phòng, chống thiên tai năm 2026. Ngay sau khi nộp, gửi 01 bản sao giấy nộp tiền/ủy nhiệm chi và danh sách trích nộp về UBND phường qua Phòng Hạ tầng - Đô thị và Môi trường để tổng hợp, đối chiếu. Tài khoản giữ nguyên đuôi 91999 đúng bản ký, không tự đổi thành 91049. Thông báo ghi mức thu người lao động tại địa bàn năm 2026 là 102.000 đồng/năm; không dùng số này làm mức chung cho mọi địa phương. Đơn vị thuộc diện miễn, giảm, tạm hoãn lập hồ sơ gửi phường để được hướng dẫn, giải quyết.",
+    "accounts": [
+      {
+        "account": "3761.0.1178775.91999",
+        "payee": "Phòng Hạ tầng - đô thị và Môi trường phường Ba Đình",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng Giao dịch số 1",
+        "pages": "2, mục 4",
+        "scope": "Quỹ của cơ quan, đơn vị, doanh nghiệp trên địa bàn phường Ba Đình và phần người lao động thuộc phạm vi quản lý theo Thông báo 295."
+      }
+    ],
+    "contact": "Dương Xuân Quyết – Phòng Hạ tầng - Đô thị và Môi trường; 0906.989.969.",
+    "pdf": "assets/quy-pctt-2026/ba-dinh-295.pdf",
+    "source": ""
   }
 ];
