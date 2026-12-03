@@ -3038,5 +3038,24 @@ window.PCTT_DATA = [
         "url": "https://vangiang.hungyen.gov.vn/van-ban.html"
       }
     ]
+  },
+  {
+    "id": "hn-hoang-mai",
+    "province": "Hà Nội",
+    "name": "Phường Hoàng Mai",
+    "document": "Văn bản triển khai kế hoạch thu Quỹ PCTT năm 2026 (Word chưa ký)",
+    "date": "Chưa ghi số và ngày ban hành",
+    "deadline": "Tệp Word nêu trước ngày 30/11/2026; mốc đã qua. Bản chưa ký không xác nhận việc gia hạn hay hạn nộp mới.",
+    "note": "Bổ sung để tham khảo theo yêu cầu của chủ website. Tệp Word được Thư Viện Pháp Luật đăng lại còn trống số, ngày ban hành và không có chữ ký, con dấu; chưa xác minh được bản đã ban hành. Văn bản có phân biệt doanh nghiệp/tổ chức kinh tế với khối Đảng, đoàn thể, phòng ban và đơn vị sự nghiệp. Tạm chưa hiển thị tài khoản chuyển tiền; liên hệ phường xác nhận văn bản và đúng đối tượng trước khi sử dụng thông tin trong tệp.",
+    "accounts": [],
+    "contact": "Tệp Word nêu Hoàng Thị Thanh Mai, phòng 109, Phòng Hạ tầng - Đô thị và Môi trường; 0972.855.794 (đầu mối ghi trong bản chưa ký).",
+    "pdf": "",
+    "source": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/tong-hop-huong-dan-nop-quy-phong-chong-thien-tai-cac-phuong-ha-noi-2026-50200.html",
+    "extraDocs": [
+      {
+        "label": "Tải văn bản Hoàng Mai (Word chưa ký)",
+        "url": "assets/quy-pctt-2026/hoang-mai-huong-dan-chua-ky.docx"
+      }
+    ]
   }
 ];
