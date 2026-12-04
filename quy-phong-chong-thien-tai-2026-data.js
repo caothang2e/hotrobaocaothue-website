@@ -2602,15 +2602,21 @@ window.PCTT_DATA = [
   {
     "id": "khanh-hoa-quy-tinh",
     "province": "Khánh Hòa",
-    "name": "Quỹ PCTT tỉnh Khánh Hòa – chờ công văn năm 2026",
-    "document": "Thông tin chủ web cung cấp – đang đối chiếu với văn bản cũ",
-    "date": "Chưa rõ ngày văn bản; tiếp nhận thông tin 30/11/2026",
-    "deadline": "Đoạn trích chưa nêu thời hạn nộp. Cần đối chiếu công văn đầy đủ để xác định kỳ thu, đối tượng và hạn áp dụng.",
-    "note": "Chủ web cung cấp đoạn trích mục 3 có số tài khoản 3761.0.1122654.91099 nhưng chưa có số, ngày văn bản hoặc PDF đầy đủ. Khi rà soát lại, cùng số tài khoản này xuất hiện trong Quyết định 1318/QĐ-UBND ngày 16/05/2018 về kế hoạch thu Quỹ năm 2018. Chưa đủ căn cứ kết luận đoạn trích được lấy từ văn bản năm 2018, cũng chưa xác nhận tài khoản còn áp dụng năm 2026. Tạm không hiển thị ô tài khoản nhận tiền; chờ công văn năm 2026 hoặc xác nhận của cơ quan quản lý Quỹ. Không dùng văn bản cũ để hướng dẫn nộp kỳ hiện tại.",
+    "name": "Quỹ PCTT tỉnh Khánh Hòa – hướng dẫn lập kế hoạch thu",
+    "document": "Tin hướng dẫn của Thuế tỉnh dẫn Công văn 04/QPCTT",
+    "date": "Công văn 01/12/2026; bài Thuế tỉnh đăng 03/12/2026",
+    "deadline": "Trước ngày 05/12/2026: lập, gửi kế hoạch thu Quỹ năm 2026 về cơ quan quản lý Quỹ. Đây là hạn gửi kế hoạch, không phải hạn chuyển tiền đóng Quỹ.",
+    "note": "Thuế tỉnh Khánh Hòa hướng dẫn doanh nghiệp lập kế hoạch thu theo Mẫu số 4 đính kèm Công văn 8771/UBND-KT ngày 10/12/2025, gửi cơ quan quản lý Quỹ. Đây là tin hướng dẫn trên cổng Thuế; tệp 4_0001.pdf đính kèm hiện bị máy chủ từ chối truy cập nên chưa đọc được bản công văn và mẫu gốc. Chưa có căn cứ xác nhận tài khoản nộp tiền năm 2026. Số tài khoản chủ web gửi trước đây trùng văn bản năm 2018, vẫn để chờ đối chiếu, không công bố thành tài khoản hiện hành.",
     "accounts": [],
-    "contact": "Cơ quan quản lý Quỹ PCTT tỉnh Khánh Hòa; đoạn trích chưa có địa chỉ, điện thoại hoặc email.",
+    "contact": "Quỹ PCTT tỉnh Khánh Hòa: Lô 7–8, KDC Hòn Rớ II, phường Nam Nha Trang; email quypcttkh@gmail.com. Bài ghi điện thoại 3.523.613, fax 3.523.648, không ghi mã vùng.",
     "pdf": "",
-    "source": "https://vanbanphapluat.co/quyet-dinh-1318-qd-ubnd-2018-phe-duyet-ke-hoach-thu-quy-phong-chong-thien-tai-khanh-hoa"
+    "source": "https://khanhhoa.gdt.gov.vn/wps/portal/!ut/p/z0/JY3RCoIwFEC_xsdxr-bUPRpGKElQELqXmGO5pWyJs_r8Bj0eOJwDHDrgVrzNKLxxVsyBe57dMWX1qbhdz021z7E-XNoyP7IE2wwa4OPshr9qnsvCS-DSWa--HrpJC6u1ExGuxqsIrfqsEcpNer0F3MUJjakcCA0xkqJCIiTNSKGYKB45C1-E18T7H8Z7UZY!/",
+    "extraDocs": [
+      {
+        "label": "Tệp đính kèm trên cổng Thuế (hiện chưa đọc được)",
+        "url": "https://khanhhoa.gdt.gov.vn/wps/wcm/connect/abf50145-e674-4e88-8eb5-8dc25f51dd5c/4_0001.pdf?CACHEID=ROOTWORKSPACEabf50145-e674-4e88-8eb5-8dc25f51dd5c&MOD=AJPERES"
+      }
+    ]
   },
   {
     "id": "hai-phong-phu-thai",
@@ -2671,10 +2677,10 @@ window.PCTT_DATA = [
     "id": "hn-van-mieu-quoc-tu-giam",
     "province": "Hà Nội",
     "name": "Phường Văn Miếu - Quốc Tử Giám",
-    "document": "Công văn 238/UBND-HTĐTMT",
+    "document": "Công văn 2381/UBND-HTĐTMT",
     "date": "27/11/2026",
     "deadline": "Các cơ quan, tổ chức, doanh nghiệp và cá nhân chưa nộp hoặc nộp chưa đủ Quỹ năm 2026: hoàn thành từ 30/11/2026 đến hết 10/12/2026 (mục 3, trang 3).",
-    "note": "Đối chiếu bản PDF 4 trang có chữ ký, đóng dấu do người dùng cung cấp ngày 30/11/2026. Doanh nghiệp đóng 0,02% tổng tài sản theo báo cáo tài chính lập ngày 31/12 năm trước, tối thiểu 500.000 đồng, tối đa 100 triệu đồng; thu, nộp riêng phần người lao động thuộc diện đóng. Nội dung chuyển khoản: [Tên đơn vị] - [Mã số thuế] nộp Quỹ PCTT năm 2026. Sau khi nộp, gửi chứng từ và danh sách cán bộ, người lao động đã đóng về Phòng Kinh tế để đối chiếu. Mốc 15/02/2027 ở trang 4 là hạn quyết toán của cơ quan phường, không phải hạn nộp của doanh nghiệp.",
+    "note": "Đối chiếu bản PDF 4 trang có chữ ký, đóng dấu do người dùng cung cấp ngày 30/11/2026. Rà ngày 04/12/2026: sửa số công văn từng ghi thiếu thành 2381/UBND-HTĐTMT theo số hiệu trong bản đăng lại công khai; nội dung về tài khoản và hạn nộp khớp bản đang lưu. Doanh nghiệp đóng 0,02% tổng tài sản theo báo cáo tài chính lập ngày 31/12 năm trước, tối thiểu 500.000 đồng, tối đa 100 triệu đồng; thu, nộp riêng phần người lao động thuộc diện đóng. Nội dung chuyển khoản: [Tên đơn vị] - [Mã số thuế] nộp Quỹ PCTT năm 2026. Sau khi nộp, gửi chứng từ và danh sách cán bộ, người lao động đã đóng về Phòng Kinh tế để đối chiếu. Mốc 15/02/2027 ở trang 4 là hạn quyết toán của cơ quan phường, không phải hạn nộp của doanh nghiệp.",
     "accounts": [
       {
         "account": "3761.0.1148812.91049",
@@ -2686,7 +2692,7 @@ window.PCTT_DATA = [
     ],
     "contact": "Phòng Kinh tế: đồng chí Nguyễn Thị Ngọc Hà, số 118 Đê La Thành; nhận chứng từ và danh sách người đã đóng. Cá nhân thuộc tổ dân phố: nộp qua tổ trưởng, gửi về Văn phòng HĐND và UBND phường (bộ phận Kế toán), số 188 phố Kim Hoa.",
     "pdf": "assets/quy-pctt-2026/van-mieu-quoc-tu-giam-238.pdf",
-    "source": ""
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/ThiNgoc/thang-12-2026/2381.pdf"
   },
   {
     "id": "hai-phong-pham-su-manh",
