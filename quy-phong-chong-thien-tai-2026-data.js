@@ -407,23 +407,33 @@ window.PCTT_DATA = [
     "id": "quang-tri",
     "province": "Quảng Trị",
     "name": "Hướng dẫn cấp tỉnh",
-    "document": "Quyết định 3851/QĐ-UBND (theo nguồn giới thiệu)",
-    "date": "14/09/2026 (theo nguồn giới thiệu)",
+    "document": "Quyết định 3851/QĐ-UBND (được thông báo trên cổng Quỹ viện dẫn)",
+    "date": "14/09/2026 theo thông báo của Quỹ; trang thông báo đăng 21/09/2026",
     "deadline": "Cá nhân: trước 15/10/2026. Tổ chức kinh tế: tối thiểu 50% trước 30/09, phần còn lại trước 30/11/2026.",
-    "note": "Quyết định kèm kế hoạch thu năm 2026 và truy thu năm 2025. Bản PDF nguồn chưa hiện số/ngày ở trang đầu; số hiệu và ngày nêu theo bảng tổng hợp nguồn. Đối chiếu thông báo thu của đơn vị.",
+    "note": "Ngày 05/12/2026 đối chiếu trực tiếp mục Kế hoạch thu Quỹ trên cổng Ban Chỉ huy PCTT và TKCN tỉnh. File quyết định 306 trang công khai trùng hoàn toàn bản đã lưu; bản hiển thị còn trống số/ngày và chưa có chữ ký, con dấu. Thông báo thu, nộp 3 trang cùng cổng viện dẫn rõ Quyết định 3851 ngày 14/09/2026 và xác nhận cùng tài khoản 5331238686 tại BIDV Quảng Bình; bản thông báo công khai cũng chưa điền số/ngày, không có chữ ký, con dấu. Đây là hướng dẫn được cơ quan công bố, không giới thiệu các tệp này là bản ký. Nội dung chuyển tiền ghi tên tổ chức kinh tế, MST, khoản nộp năm 2025 và năm 2026 riêng; liên hệ Quỹ đối chiếu số thực nộp. Các mốc tháng 9, 10, 11 đã qua; chưa xác minh được thông báo gia hạn mới. Không áp dụng mốc xã báo cáo hoặc tỷ lệ xã chuyển lên Quỹ làm hạn của doanh nghiệp.",
     "accounts": [
       {
         "account": "5331238686",
         "payee": "Quỹ Phòng chống thiên tai tỉnh Quảng Trị",
         "bank": "BIDV – Chi nhánh Quảng Bình",
-        "scope": "",
+        "scope": "Tổ chức kinh tế, cơ quan, đơn vị thuộc kế hoạch cấp tỉnh; cấp xã chuyển phần Quỹ đã thu theo phân công. Đối chiếu danh sách và thông báo thu của đơn vị.",
         "pages": "2"
       }
     ],
     "pages": "",
-    "source": "https://cdn.thuvienphapluat.vn/phap-luat/2022-2/NDBT/171126/quyet-dinh-3851-qd-ubnd-quang-tri-2026.pdf",
+    "source": "https://pcttquangtri.com/?p=6864",
     "pdf": "assets/quy-pctt-2026/quang-tri.pdf",
-    "contact": ""
+    "contact": "Quỹ PCTT tỉnh: 111 Hữu Nghị, phường Đồng Hới; (0232)383.6006 hoặc 0935.29.24.26; hộp thư ghi trong thông báo: Quyphongchongthientaiquangtri@gmail.com.",
+    "extraDocs": [
+      {
+        "label": "Thông báo thu, nộp trên cổng Quỹ (PDF công khai chưa ký)",
+        "url": "assets/quy-pctt-2026/quang-tri-thong-bao-2026.pdf"
+      },
+      {
+        "label": "Trang công bố kế hoạch và quyết định trên cổng Quỹ",
+        "url": "https://pcttquangtri.com/?p=6855"
+      }
+    ]
   },
   {
     "id": "tay-ninh",
@@ -3167,5 +3177,24 @@ window.PCTT_DATA = [
     "contact": "Quách Chí Tâm: 0939.818.192 (tiếp nhận tiền mặt); đồng chí Hậu – Phòng Kinh tế: 0919.473.268 (hướng dẫn theo trang 7).",
     "pdf": "assets/quy-pctt-2026/an-giang-tan-hoi-175.pdf",
     "source": "https://tanhoi.angiang.gov.vn/sites/default/files/2026/07/van-ban/ke-hoach-thu-qpctt-2026-xa-tan-hoisigned.pdf"
+  },
+  {
+    "id": "quang-ngai-nghia-hanh",
+    "province": "Quảng Ngãi",
+    "name": "Xã Nghĩa Hành",
+    "document": "Công văn 2412/UBND-TCCT và phụ lục đôn đốc thu, nộp Quỹ năm 2025, 2026",
+    "date": "29/10/2026 (bản ký); bổ sung thư viện 05/12/2026",
+    "deadline": "Công văn không đặt hạn chuyển tiền mới cho doanh nghiệp. Mốc chậm nhất ngày 05 tháng tiếp theo là hạn xã báo cáo tình hình thu, không phải hạn doanh nghiệp nộp Quỹ. Xác nhận thông báo riêng của đơn vị với Phòng Tài chính, Công thương.",
+    "note": "Nguồn chính thức: mục Văn bản trên cổng UBND xã Nghĩa Hành. Đã đọc công văn 2 trang có số/ngày, chữ ký và con dấu; có phụ lục 6 trang tách khoản tiếp tục nộp năm 2026, phần doanh nghiệp, phần thu người lao động và nợ năm 2025. Phụ lục chốt đến 28/10/2026, không phản ánh số dư hiện tại; đơn vị cần đối chiếu chứng từ đã nộp sau ngày này, không nộp lại máy móc theo danh sách. Công văn dẫn Kế hoạch 109/KH-UBND ngày 22/04/2026 nhưng không ghi tài khoản nhận tiền. Cổng xã còn có các thông báo đôn đốc riêng từng doanh nghiệp trong tháng 11; chỉ áp dụng đúng đơn vị được nêu. Đây là tài liệu tháng 10 mới bổ sung vào thư viện, không phải văn bản mới ban hành hôm nay hoặc thông báo gia hạn.",
+    "accounts": [],
+    "contact": "UBND xã Nghĩa Hành, qua Phòng Tài chính, Công thương; công văn không ghi số điện thoại riêng.",
+    "pdf": "assets/quy-pctt-2026/nghia-hanh-2412.pdf",
+    "source": "https://nghiahanh.quangngai.gov.vn/van-ban-phap-quy",
+    "extraDocs": [
+      {
+        "label": "Phụ lục theo Công văn 2412 – số liệu đến 28/10/2026, cần đối chiếu khoản đã nộp",
+        "url": "assets/quy-pctt-2026/nghia-hanh-2412-phu-luc.pdf"
+      }
+    ]
   }
 ];
