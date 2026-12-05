@@ -17,17 +17,24 @@ window.PCTT_DATA = [
   {
     "id": "cau-giay",
     "name": "Phường Cầu Giấy",
-    "document": "Kế hoạch 158/KH-UBND",
-    "date": "29/04/2026",
-    "deadline": "Văn bản nêu nộp quỹ Thành phố trước 31/12/2026; xác nhận tiến độ thu đối với đơn vị tại phường.",
-    "note": "Mốc 31/12/2026 là nộp quỹ Thành phố theo kế hoạch; không tự coi đây là gia hạn nộp của doanh nghiệp. Xác nhận tiến độ thu tại phường. Sau khi nộp, gửi giấy nộp tiền về Phòng Kinh tế, Hạ tầng và Đô thị để phường ghi nhận, tổng hợp báo cáo.",
+    "document": "Thông báo 908/TB-UBND; kèm Kế hoạch 158/KH-UBND",
+    "date": "30/11/2026 (Thông báo 908); 29/04/2026 (Kế hoạch 158)",
+    "deadline": "Mục 3.3 của Thông báo 908 yêu cầu cơ quan, đơn vị, doanh nghiệp hoàn thành trước 05/12/2026. Tuy nhiên mục 2.1 và 3.8 còn ghi trước 30/11/2026; liên hệ phường xác nhận khi nộp sau các mốc này. Không tự coi thông báo là quyết định gia hạn của Thành phố.",
+    "note": "Đã đọc đủ bản PDF 3 trang có chữ ký, con dấu được Thư Viện Pháp Luật đăng lại, bổ sung ngày 05/12/2026. Tài khoản tại mục 2.2, trang 1 trùng kế hoạch cũ. Nội dung nộp: [Tên đơn vị] nộp Quỹ phòng, chống thiên tai phường Cầu Giấy năm 2026. Sau khi nộp, gửi bản chụp chứng từ và danh sách người lao động đã đóng đến Phòng Hạ tầng - Đô thị và Môi trường. Mốc trước 05/12 ở mục 3.3 áp dụng trực tiếp doanh nghiệp, không chỉ là hạn tổ dân phố gửi tổng hợp. Giữ rõ các mốc không thống nhất 30/11 và 05/12 trong cùng thông báo; không dùng mốc 31/12 nộp lên Thành phố của kế hoạch cũ làm hạn doanh nghiệp.",
     "account": "2200.222.888.999",
     "payee": "Quỹ phòng, chống thiên tai thành phố Hà Nội",
     "bank": "Agribank – Chi nhánh Hà Tây",
-    "pages": "3",
-    "contact": "Đỗ Thanh Chúc – Chuyên viên Phòng Kinh tế, Hạ tầng và Đô thị; 0982.962.935 (trang 4).",
-    "pdf": "assets/quy-pctt-2026/cau-giay.pdf",
-    "province": "Hà Nội"
+    "pages": "1, mục 2.2",
+    "contact": "Đỗ Thanh Chúc – Phòng Hạ tầng - Đô thị và Môi trường; 0982.962.935.",
+    "pdf": "assets/quy-pctt-2026/cau-giay-908.pdf",
+    "province": "Hà Nội",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/ThiNgoc/thang-12-2026/908.pdf",
+    "extraDocs": [
+      {
+        "label": "Kế hoạch 158/KH-UBND (bản đã lưu để đối chiếu)",
+        "url": "assets/quy-pctt-2026/cau-giay.pdf"
+      }
+    ]
   },
   {
     "id": "hoan-kiem",
@@ -2603,17 +2610,17 @@ window.PCTT_DATA = [
     "id": "khanh-hoa-quy-tinh",
     "province": "Khánh Hòa",
     "name": "Quỹ PCTT tỉnh Khánh Hòa – hướng dẫn lập kế hoạch thu",
-    "document": "Tin hướng dẫn của Thuế tỉnh dẫn Công văn 04/QPCTT",
+    "document": "Công văn 04/QPCTT – đôn đốc báo cáo kế hoạch thu Quỹ năm 2026",
     "date": "Công văn 01/12/2026; bài Thuế tỉnh đăng 03/12/2026",
     "deadline": "Trước ngày 05/12/2026: lập, gửi kế hoạch thu Quỹ năm 2026 về cơ quan quản lý Quỹ. Đây là hạn gửi kế hoạch, không phải hạn chuyển tiền đóng Quỹ.",
-    "note": "Thuế tỉnh Khánh Hòa hướng dẫn doanh nghiệp lập kế hoạch thu theo Mẫu số 4 đính kèm Công văn 8771/UBND-KT ngày 10/12/2025, gửi cơ quan quản lý Quỹ. Đây là tin hướng dẫn trên cổng Thuế; tệp 4_0001.pdf đính kèm hiện bị máy chủ từ chối truy cập nên chưa đọc được bản công văn và mẫu gốc. Chưa có căn cứ xác nhận tài khoản nộp tiền năm 2026. Số tài khoản chủ web gửi trước đây trùng văn bản năm 2018, vẫn để chờ đối chiếu, không công bố thành tài khoản hiện hành.",
+    "note": "Ngày 05/12/2026 đã tải và đọc bản PDF 1 trang có số/ngày, chữ ký, con dấu trực tiếp từ cổng Thuế tỉnh. Công văn 04 ngày 01/12 nêu chưa đủ cơ sở trình phê duyệt kế hoạch thu Quỹ năm 2026, yêu cầu các địa phương, đơn vị và doanh nghiệp gửi kế hoạch thu trước 05/12; không nêu tài khoản hay hạn chuyển tiền. Tin hướng dẫn của Thuế tỉnh dẫn Mẫu số 4 kèm Công văn 8771/UBND-KT ngày 10/12/2025; bản PDF 04 tải được không kèm mẫu này. Chưa có căn cứ xác nhận tài khoản nộp tiền năm 2026; số chủ web gửi trước đây trùng văn bản năm 2018 nên tiếp tục không hiển thị để chuyển tiền.",
     "accounts": [],
     "contact": "Quỹ PCTT tỉnh Khánh Hòa: Lô 7–8, KDC Hòn Rớ II, phường Nam Nha Trang; email quypcttkh@gmail.com. Bài ghi điện thoại 3.523.613, fax 3.523.648, không ghi mã vùng.",
-    "pdf": "",
+    "pdf": "assets/quy-pctt-2026/khanh-hoa-04.pdf",
     "source": "https://khanhhoa.gdt.gov.vn/wps/portal/!ut/p/z0/JY3RCoIwFEC_xsdxr-bUPRpGKElQELqXmGO5pWyJs_r8Bj0eOJwDHDrgVrzNKLxxVsyBe57dMWX1qbhdz021z7E-XNoyP7IE2wwa4OPshr9qnsvCS-DSWa--HrpJC6u1ExGuxqsIrfqsEcpNer0F3MUJjakcCA0xkqJCIiTNSKGYKB45C1-E18T7H8Z7UZY!/",
     "extraDocs": [
       {
-        "label": "Tệp đính kèm trên cổng Thuế (hiện chưa đọc được)",
+        "label": "Bản công văn 04/QPCTT trên cổng Thuế tỉnh",
         "url": "https://khanhhoa.gdt.gov.vn/wps/wcm/connect/abf50145-e674-4e88-8eb5-8dc25f51dd5c/4_0001.pdf?CACHEID=ROOTWORKSPACEabf50145-e674-4e88-8eb5-8dc25f51dd5c&MOD=AJPERES"
       }
     ]
@@ -3061,14 +3068,36 @@ window.PCTT_DATA = [
     "id": "hn-hoang-mai",
     "province": "Hà Nội",
     "name": "Phường Hoàng Mai",
-    "document": "Văn bản triển khai kế hoạch thu Quỹ PCTT năm 2026 (Word chưa ký)",
-    "date": "Chưa ghi số và ngày ban hành",
-    "deadline": "Tệp Word nêu trước ngày 30/11/2026; mốc đã qua. Bản chưa ký không xác nhận việc gia hạn hay hạn nộp mới.",
-    "note": "Bổ sung để tham khảo theo yêu cầu của chủ website. Tệp Word được Thư Viện Pháp Luật đăng lại còn trống số, ngày ban hành và không có chữ ký, con dấu; chưa xác minh được bản đã ban hành. Văn bản có phân biệt doanh nghiệp/tổ chức kinh tế với khối Đảng, đoàn thể, phòng ban và đơn vị sự nghiệp. Tạm chưa hiển thị tài khoản chuyển tiền; liên hệ phường xác nhận văn bản và đúng đối tượng trước khi sử dụng thông tin trong tệp.",
-    "accounts": [],
-    "contact": "Tệp Word nêu Hoàng Thị Thanh Mai, phòng 109, Phòng Hạ tầng - Đô thị và Môi trường; 0972.855.794 (đầu mối ghi trong bản chưa ký).",
-    "pdf": "",
-    "source": "https://thuvienphapluat.vn/phap-luat-doanh-nghiep/bai-viet/tong-hop-huong-dan-nop-quy-phong-chong-thien-tai-cac-phuong-ha-noi-2026-50200.html",
+    "document": "Công văn 3396/UBND-HTĐTMT – bản ký",
+    "date": "30/11/2026",
+    "deadline": "Công văn yêu cầu doanh nghiệp, cơ quan, đơn vị và tổ dân phố hoàn thành trước ngày 04/12/2026. Mốc đã qua; chưa xác minh được thông báo điều chỉnh mới, liên hệ phường để xác nhận việc tiếp nhận hiện tại.",
+    "note": "Đã thay trạng thái tham khảo Word chưa ký bằng bản quét công văn 3 trang có số/ngày, chữ ký và con dấu được Thư Viện Pháp Luật đăng lại. Doanh nghiệp và người lao động tại doanh nghiệp dùng tài khoản Quỹ Thành phố theo mục 1; khối cơ quan, tổ chức, đơn vị sự nghiệp dùng tài khoản của Phòng Hạ tầng - Đô thị và Môi trường theo mục 2. Chứng từ ghi rõ tên đơn vị, địa chỉ và năm nộp; sau đó gửi bản scan kèm biểu tổng hợp về Phòng để đối chiếu, tổng hợp. Không dùng tài khoản khối cơ quan, đơn vị sự nghiệp thay tài khoản doanh nghiệp. Bản Word chưa ký trước đây được giữ làm tài liệu đối chiếu, không phải căn cứ chính. Đây là bổ sung bản đã ban hành, không phải thông báo mới về gia hạn.",
+    "accounts": [
+      {
+        "account": "2200.222.888.999",
+        "payee": "Quỹ phòng, chống thiên tai thành phố Hà Nội",
+        "bank": "Agribank – Chi nhánh Hà Tây",
+        "pages": "2, mục 1",
+        "scope": "Doanh nghiệp trên địa bàn phường và phần thu người lao động làm việc tại doanh nghiệp theo mục 1."
+      },
+      {
+        "account": "3761.0.1156502.91049",
+        "payee": "Phòng Hạ tầng - Đô thị và Môi trường phường Hoàng Mai",
+        "bank": "Kho bạc Nhà nước khu vực I – Phòng giao dịch số 8",
+        "pages": "2, mục 2",
+        "scope": "Cơ quan, tổ chức, đơn vị sự nghiệp theo mục 2; không dùng thay tài khoản doanh nghiệp tại mục 1."
+      },
+      {
+        "account": "120000146394",
+        "payee": "Phòng Hạ tầng - Đô thị và Môi trường phường Hoàng Mai",
+        "bank": "Vietinbank – Chi nhánh Bắc Thăng Long",
+        "pages": "2, mục 2",
+        "scope": "Tài khoản thay thế được nêu cho khối cơ quan, tổ chức, đơn vị sự nghiệp ở mục 2."
+      }
+    ],
+    "contact": "Hoàng Thị Thanh Mai – Phòng Hạ tầng - Đô thị và Môi trường, phòng 109; 0972.855.794.",
+    "pdf": "assets/quy-pctt-2026/hoang-mai-3396.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/mst/images/ThiNgoc/thang-12-2026/3396.pdf",
     "extraDocs": [
       {
         "label": "Tải văn bản Hoàng Mai (Word chưa ký)",
