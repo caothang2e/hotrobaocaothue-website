@@ -94,6 +94,33 @@ const laborEmails = {
 const laborCities = ['Cần Thơ', 'Đà Nẵng', 'Đồng Nai', 'Hà Nội', 'Hải Phòng', 'Hồ Chí Minh', 'Huế'];
 
 const laborEntries = {
+  "Quảng Ninh": [
+  {
+    "name": "Sở Nội vụ Quảng Ninh · Công văn 6504/SNV-CSLĐ",
+    "deadline": "Báo cáo hằng năm: trước ngày 05/12; chưa xác minh được thông báo gia hạn năm 2026.",
+    "skipPaperInstruction": true,
+    "note": "Công văn 6504/SNV-CSLĐ ngày 30/11/2026: áp dụng cơ quan, tổ chức, doanh nghiệp, hợp tác xã, hộ gia đình, cá nhân sử dụng lao động có trụ sở, địa điểm hoạt động ngoài khu công nghiệp. Nếu nộp theo kênh Sở, thực hiện đồng thời: gửi bản điện tử Mẫu 01/PLI có dấu đến csld.qni@gmail.com, lưu bản gốc tại đơn vị; và kê khai Google Form. Đã đọc đủ PDF 2 trang có số/ngày, chữ ký, con dấu được Thư Viện Pháp Luật đăng lại. Link forms.gle/8nvHVPNZDV7zmYhU8 trong công văn dẫn đúng biểu mẫu dài người dùng cung cấp; biểu mẫu mở được, có lựa chọn 6 tháng đầu năm/Cả năm và ngày chốt số liệu. Chưa gửi thử. Chưa tìm được bản công bố trực tiếp trên cổng Sở; giữ nguyên tên cơ quan theo tài liệu đăng lại, không coi việc mở được biểu mẫu là xác nhận đã tiếp nhận hồ sơ. Hỗ trợ: ông Lê Mạnh Hùng, Phòng Chính sách lao động, 090.8728.688.",
+    "links": [
+      [
+        "Mở biểu mẫu Quảng Ninh theo Công văn 6504",
+        "https://forms.gle/8nvHVPNZDV7zmYhU8",
+        "submit"
+      ],
+      [
+        "Công văn 6504/SNV-CSLĐ ngày 30/11/2026 (PDF 2 trang, bản đăng lại)",
+        "assets/bao-cao-lao-dong-2026/quang-ninh-6504.pdf"
+      ],
+      [
+        "Email gửi bản điện tử có dấu theo công văn",
+        "mailto:csld.qni@gmail.com"
+      ],
+      [
+        "Nguồn bản công văn Quảng Ninh (PDF đăng lại)",
+        "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/hoi-dap-phap-luat/leminhthy/2026-12-04/CV-6504-SNV.pdf"
+      ]
+    ]
+  }
+],
   "Hưng Yên": [
   {
     "name": "Ban Quản lý các KCN tỉnh Hưng Yên · Hướng dẫn định kỳ cho doanh nghiệp KCN",
@@ -117,7 +144,7 @@ const laborEntries = {
     "name": "Sở Nội vụ tỉnh Thái Nguyên",
     "deadline": "Trước ngày 05/12/2026",
     "skipPaperInstruction": true,
-    "note": "Công văn 10062/SNV-LĐVL ngày 17/11/2026: sử dụng Mẫu 01/PLI. Trường hợp nộp bản giấy, gửi đến Sở Nội vụ tại số 17 đường Đội Cấn, phường Phan Đình Phùng; đồng thời nhập số liệu qua biểu mẫu được công văn dẫn, đính kèm PDF đã ký số hoặc bản scan có ký tên, đóng dấu và file Excel (.xls, .xlsx). Thông báo cho cơ quan BHXH nơi đặt trụ sở, chi nhánh, văn phòng đại diện. Đơn vị trong KCN còn phải gửi Ban Quản lý KCN theo mục 2. Sở ghi không tiếp nhận sau hạn. Đã đối chiếu số/ngày, chữ ký, con dấu và link trong PDF 3 trang được Thư Viện Pháp Luật đăng lại; chưa truy cập được nội dung biểu mẫu do yêu cầu đăng nhập hoặc quyền truy cập, chưa kiểm tra câu hỏi bên trong và không gửi thử. Công văn không chỉ định email tiếp nhận báo cáo.",
+    "note": "Công văn 10062/SNV-LĐVL ngày 17/11/2026: sử dụng Mẫu 01/PLI. Trường hợp nộp bản giấy, gửi đến Sở Nội vụ tại số 17 đường Đội Cấn, phường Phan Đình Phùng; đồng thời nhập số liệu qua biểu mẫu được công văn dẫn, đính kèm PDF đã ký số hoặc bản scan có ký tên, đóng dấu và file Excel (.xls, .xlsx). Thông báo cho cơ quan BHXH nơi đặt trụ sở, chi nhánh, văn phòng đại diện. Đơn vị trong KCN còn phải gửi Ban Quản lý KCN theo mục 2. Sở ghi không tiếp nhận sau hạn. Đã đối chiếu số/ngày, chữ ký, con dấu và link trong PDF 3 trang được Thư Viện Pháp Luật đăng lại. Rà ngày 05/12/2026: link rút gọn trong công văn dẫn đúng link dài người dùng cung cấp; hiện đọc được biểu mẫu công khai có tiêu đề báo cáo năm 2026 và các chỉ tiêu lao động. Không gửi thử. Công văn không chỉ định email tiếp nhận báo cáo.",
     "links": [
       [
         "Xem Công văn 10062/SNV-LĐVL ngày 17/11/2026 (PDF)",
