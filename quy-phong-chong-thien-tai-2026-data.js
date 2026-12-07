@@ -3196,5 +3196,24 @@ window.PCTT_DATA = [
         "url": "assets/quy-pctt-2026/nghia-hanh-2412-phu-luc.pdf"
       }
     ]
+  },
+  {
+    "id": "lang-son-1860",
+    "province": "Lạng Sơn",
+    "name": "Hướng dẫn cấp tỉnh – Quyết định 1860",
+    "document": "Quyết định 1860/QĐ-UBND phê duyệt kế hoạch thu, nộp Quỹ năm 2026",
+    "date": "06/10/2026 theo bản ký; bổ sung thư viện 07/12/2026",
+    "deadline": "File quyết định 2 trang không nêu hạn thu của doanh nghiệp hoặc hạn xã chuyển lên tỉnh. Chưa có đầy đủ kế hoạch kèm theo; liên hệ cơ quan quản lý Quỹ để xác nhận thời hạn áp dụng. Không coi đây là thông báo gia hạn.",
+    "note": "Đã đọc và đối chiếu trực quan PDF 2 trang có số/ngày, chữ ký, con dấu tải từ trang Văn bản của UBND tỉnh Lạng Sơn. Bản ký ghi ngày 06/10/2026, trùng bài giới thiệu ngày 09/10; bảng siêu dữ liệu văn bản lại ghi 08/10, nên dùng ngày trên bản ký và ghi rõ khác biệt này. Điều 1 dẫn kế hoạch ban hành kèm theo nhưng tệp tải được chỉ có quyết định, chưa có kế hoạch chi tiết/phụ lục. Bài giới thiệu chính thức nêu mức đóng doanh nghiệp 0,02% tổng tài sản, tối thiểu 500.000 đồng, tối đa 100 triệu đồng và phân biệt phần người lao động; chưa công bố số tài khoản trong hai nguồn đã kiểm tra. Không dùng tài khoản Quỹ Nhân đạo hoặc tài khoản một xã thay Quỹ PCTT tỉnh. Đây là văn bản tháng 10 mới bổ sung vào thư viện, không phải văn bản vừa ban hành hôm nay.",
+    "accounts": [],
+    "contact": "Cơ quan quản lý Quỹ PCTT tỉnh/Sở Nông nghiệp và Môi trường hoặc UBND xã nơi đơn vị đóng trụ sở; nguồn chưa ghi đầu mối điện thoại riêng.",
+    "pdf": "assets/quy-pctt-2026/lang-son-1860.pdf",
+    "source": "https://langson.gov.vn/van-ban/quyet-dinh-ve-viec-phe-duyet-ke-hoach-thu-nop-quy-phong-chong-thien-tai-tren-dia-ban-tinh-lang-son-nam-2026-html-0c1fd806",
+    "extraDocs": [
+      {
+        "label": "Bài giới thiệu kế hoạch thu năm 2026 trên cổng tỉnh",
+        "url": "https://langson.gov.vn/tin-tuc-su-kien/quyet-dinh-phe-duyet-ke-hoach-thu-nop-quy-phong-chong-thien-tai-tren-dia-ban-tinh-nam-2026-html-e1667474"
+      }
+    ]
   }
 ];
