@@ -2191,8 +2191,8 @@ window.PCTT_DATA = [
     "name": "Phường Tứ Minh",
     "document": "Kế hoạch 146/KH-UBND",
     "date": "04/06/2026",
-    "deadline": "Thời gian thu, nộp theo khoản 5 Điều 15 Nghị định 78/2021/NĐ-CP; xác nhận thông báo điều chỉnh tại phường.",
-    "note": "Áp dụng cho cơ quan, tổ chức, doanh nghiệp và tổ dân phố tại phường Tứ Minh. Ghi tên, địa chỉ đơn vị, năm nộp quỹ và số điện thoại liên hệ trên giấy nộp tiền. Bản kế hoạch đăng trên cổng phường, đã đối chiếu thông tin tài khoản tại trang 4.",
+    "deadline": "Mục IV.2 dẫn thời gian thu, nộp theo khoản 5 Điều 15 Nghị định 78/2021/NĐ-CP; không nêu mốc gia hạn riêng. Mốc trước 10/12/2026 tại mục V.1 là hạn phường gửi danh sách doanh nghiệp không thu được Quỹ, không phải hạn doanh nghiệp nộp tiền.",
+    "note": "Áp dụng cho cơ quan, tổ chức, doanh nghiệp và tổ dân phố tại phường Tứ Minh. Ghi tên, địa chỉ đơn vị, năm nộp quỹ và số điện thoại liên hệ trên giấy nộp tiền. Bản kế hoạch đăng trên cổng phường, đã đối chiếu thông tin tài khoản tại trang 4. Rà ngày 07/12/2026: đã đọc đủ 5 trang có chữ ký, con dấu; giữ nguyên tài khoản, bổ sung phân biệt hạn báo cáo danh sách với hạn nộp tiền. Chưa xác minh được thông báo thay đổi tài khoản hoặc gia hạn mới hơn.",
     "source": "https://tuminh.haiphong.gov.vn/Default.aspx?p_steering=126388&pageid=59770",
     "pdf": "assets/quy-pctt-2026/hai-phong-tu-minh-146.pdf",
     "accounts": [
@@ -3215,5 +3215,26 @@ window.PCTT_DATA = [
         "url": "https://langson.gov.vn/tin-tuc-su-kien/quyet-dinh-phe-duyet-ke-hoach-thu-nop-quy-phong-chong-thien-tai-tren-dia-ban-tinh-nam-2026-html-e1667474"
       }
     ]
+  },
+  {
+    "id": "quang-ngai-cam-thanh",
+    "province": "Quảng Ngãi",
+    "name": "Phường Cẩm Thành",
+    "document": "Kế hoạch 114/KH-UBND",
+    "date": "05/05/2026",
+    "deadline": "Mục II.3 (trang 3) yêu cầu hoàn thành trước 30/06/2026, trong khi phần tổ chức kinh tế ở trang 5 ghi tối thiểu 50% trước 30/06/2026, phần còn lại trước 30/11/2026; người lao động trước 30/06/2026. Các mốc đã qua và không thống nhất trong cùng văn bản; liên hệ phường xác nhận tiến độ hiện hành.",
+    "note": "Đã xem đủ bản quét PDF 6 trang có chữ ký, con dấu trên cổng phường; tài khoản đối chiếu trực tiếp trang 3. Sau khi nộp gửi chứng từ cho Phòng Kinh tế, Hạ tầng và Đô thị qua đồng chí Đào Thị Hồng Nga để theo dõi. Tài liệu dẫn Phụ lục 01-04 nhưng tệp tải hiện có không kèm các phụ lục. Phần miễn đóng ở trang 2 còn ghi nuôi con dưới 12 tháng, khác quy định sửa đổi; không dùng đoạn này thay cho hướng dẫn miễn, giảm hiện hành. Chưa tìm được văn bản điều chỉnh hoặc gia hạn mới hơn.",
+    "accounts": [
+      {
+        "account": "110670497939",
+        "payee": "Phòng Kinh tế, Hạ tầng và Đô thị phường Cẩm Thành",
+        "bank": "Ngân hàng TMCP Công thương Việt Nam (VietinBank) - Chi nhánh Quảng Ngãi",
+        "scope": "Cơ quan, đơn vị, tổ chức kinh tế trên địa bàn phường theo mục II.3; văn bản loại trừ cơ quan, tổ chức trong lực lượng vũ trang hưởng lương trên địa bàn.",
+        "pages": "3"
+      }
+    ],
+    "contact": "Đào Thị Hồng Nga - Phòng Kinh tế, Hạ tầng và Đô thị; điện thoại/Zalo 0935.540.739 (trang 3).",
+    "pdf": "assets/quy-pctt-2026/cam-thanh-114.pdf",
+    "source": "https://camthanh.quangngai.gov.vn/upload/2007014/20260509/K%E1%BA%BF%20ho%E1%BA%A1ch%20Thu%20qu%E1%BB%B9%20ph%C3%B2ng,%20ch%E1%BB%91ng%20thi%C3%AAn%20tai%20n%C4%83m%202026_0001.pdf"
   }
 ];
