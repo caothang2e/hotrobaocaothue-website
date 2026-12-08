@@ -3236,5 +3236,25 @@ window.PCTT_DATA = [
     "contact": "Đào Thị Hồng Nga - Phòng Kinh tế, Hạ tầng và Đô thị; điện thoại/Zalo 0935.540.739 (trang 3).",
     "pdf": "assets/quy-pctt-2026/cam-thanh-114.pdf",
     "source": "https://camthanh.quangngai.gov.vn/upload/2007014/20260509/K%E1%BA%BF%20ho%E1%BA%A1ch%20Thu%20qu%E1%BB%B9%20ph%C3%B2ng,%20ch%E1%BB%91ng%20thi%C3%AAn%20tai%20n%C4%83m%202026_0001.pdf"
+  },
+  {
+    "id": "hn-hong-ha",
+    "province": "Hà Nội",
+    "name": "Phường Hồng Hà",
+    "document": "Kế hoạch 458/KH-UBND (thay Kế hoạch 202/KH-UBND)",
+    "date": "01/12/2026",
+    "deadline": "Mục II.4.2, trang 4: cơ quan, đơn vị, doanh nghiệp, cá nhân nộp trước 28/12/2026. Mốc 10/12 ở mục II.3.c là xử lý hồ sơ miễn, giảm, tạm hoãn; không phải hạn chuyển tiền.",
+    "note": "PDF 9 trang có chữ ký, con dấu được Thư Viện Pháp Luật đăng lại; chưa tìm được bản công bố khớp trên cổng phường. Trang 6 còn ghi phường chuyển lên Thành phố trước 30/11, không thống nhất với mốc thu 28/12; cần xác nhận với phường. Trang 4 ghi tên tài khoản Phòng Kinh tế, trang 6 gọi Quỹ PCTT phường, cùng số tài khoản; đối chiếu tên thụ hưởng trước khi chuyển. Báo cáo kết quả thu, nộp về Phòng Kinh tế và Phòng Hạ tầng Đô thị và Môi trường.",
+    "accounts": [
+      {
+        "account": "3761.0.1154970.91049",
+        "payee": "Phòng Kinh tế phường Hồng Hà (mục II.4.1)",
+        "bank": "Phòng Giao dịch số 3 - Kho bạc Nhà nước khu vực I",
+        "pages": "4, 6"
+      }
+    ],
+    "contact": "Phòng Kinh tế hoặc Phòng Hạ tầng Đô thị và Môi trường phường.",
+    "pdf": "assets/quy-pctt-2026/hong-ha-458.pdf",
+    "source": "https://cdn.thuvienphapluat.vn/uploads/tvpldatanew/phap-luat/phamphananhthu/2026-12-04/hong-ha-1.pdf"
   }
 ];
