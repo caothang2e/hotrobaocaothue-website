@@ -391,7 +391,7 @@ const laborEntries = {
       links: [
         ['Cổng thông tin việc làm TP. Hà Nội (cần đăng nhập)', 'https://congvieclam.hanoi.gov.vn/', 'submit'],
         ['Hướng dẫn thao tác của Hà Nội', 'https://docs.google.com/document/d/1GmMvOIneTiB2Hl8FZyQpDfIiW-GstEjzxYXGhMuEOtg/edit'],
-        ['Nhóm Zalo hỗ trợ của Hỗ Trợ Báo Cáo Thuế', 'https://zalo.me/g/okalvetw1do7qclfml84'],
+        ['Nhóm Zalo hỗ trợ của Hỗ Trợ Báo Cáo Thuế', 'https://zalo.me/g/ecklmsuz2ayojvv6rmfc'],
         ['Công văn 8865/SNV-VLATLĐ ngày 17/11/2026', 'https://cdn.thuvienphapluat.vn/phap-luat/2022-2/TTKP/CV-8865.pdf']
       ]
     }
