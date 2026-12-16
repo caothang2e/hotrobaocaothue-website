@@ -68,7 +68,7 @@ header{max-width:1170px;margin:auto;display:flex;align-items:center;justify-cont
     <button id="convertBtn">2. Chuyển sang cấu trúc HTKK mới</button>
     <button id="downloadBtn" class="secondary" disabled>3. Tải XML mới</button>
     <button id="reportBtn" class="secondary" disabled hidden>Tải kết quả đối chiếu</button>
-    <div class="small" style="margin-top:10px">Đã bổ sung 01/GTGT → HTKK 5.8.1: giữ số liệu, thông tin kê khai và toàn bộ phụ lục NQ142; đối chiếu trước khi tải.</div>
+    <div class="small" style="margin-top:10px">Hỗ trợ 01/GTGT → HTKK 5.8.1 và 03/TNDN năm 2021 XML 2.5.1 → 2.9.4: giữ số liệu, thuế suất 20% và các phụ lục 03-1A/TNDN, 03-2/TNDN, Nghị định 92; đối chiếu trước khi tải.</div>
 
     <div id="summary" class="small" style="margin-top:14px">Chưa chọn file.</div>
     <div id="log" style="display:none"></div>
@@ -82,7 +82,7 @@ header{max-width:1170px;margin:auto;display:flex;align-items:center;justify-cont
 </div>
 
 <script>
-// Build v28: verified 01/GTGT HTKK 5.8.1 with lossless NQ142 preservation
+// Build v29: isolated 03/TNDN 2021 XML 2.5.1 -> 2.9.4 with lossless appendix verification
 const DBKEY="htkk_schema_library_v1";
 
 const BUILTIN_SCHEMA_XMLS = [
@@ -658,6 +658,39 @@ function verify01GTGT(source,result,frame,logs){
     logs.push("Chữ ký số cũ đã bỏ; XML cần được kiểm tra nhập lại trong HTKK. Đối chiếu dữ liệu không thay thế xác thực XSD/HTKK.");
   }
 }
+// v29: narrowly scoped, reversible 03/TNDN conversion; 01/GTGT lossless conversion.
+function guard(ok,msg){if(!ok)throw new Error(msg)}
+function shape(e){return JSON.stringify([e.namespaceURI,local(e),Array.from(e.children).map(shape)])}
+function tree(e){return JSON.stringify([e.namespaceURI,local(e),Array.from(e.attributes).filter(a=>a.namespaceURI!=="http://www.w3.org/2000/xmlns/").map(a=>[a.namespaceURI||"",a.localName,a.value]).sort(),e.children.length?Array.from(e.children).map(tree):e.textContent])}
+function replaceService(doc,frame){const s=first(doc,"TTinDVu");s.parentNode.replaceChild(doc.importNode(first(frame,"TTinDVu"),true),s);first(doc,"HSoKhaiThue").setAttribute("id",first(frame,"HSoKhaiThue").getAttribute("id"))}
+function legacyTNDN(i){return i.ma==="892"&&i.xmlVersion==="2.5.1"&&i.ky==="2021"&&i.loai==="C"&&i.soLan==="0"}
+function restoreEnvelope(doc,src){replaceService(doc,src);const a=first(doc,"HSoKhaiThue"),b=first(src,"HSoKhaiThue");if(!b.hasAttribute("id"))a.removeAttribute("id");first(doc,"pbanTKhaiXML").textContent=val(src,"pbanTKhaiXML")}
+function verifyLossless(src,result,frame,legacy){
+ const a=src.cloneNode(true),b=result.cloneNode(true);removeSignature(a);removeSignature(b);
+ guard(tree(first(result,"TTinDVu"))===tree(first(frame,"TTinDVu"))&&val(result,"pbanTKhaiXML")===val(frame,"pbanTKhaiXML"),"Sai phiên bản đích.");
+ if(legacy){const am=first(a,"CTieuTKhaiChinh"),bm=first(b,"CTieuTKhaiChinh"),d=qttDirect;
+ guard(d(bm,"ctC7_thuNhap").textContent===d(am,"ctC7").textContent&&d(bm,"ctC7_thueSuat").textContent==="20","Sai C7 hoặc thuế suất.");
+ guard(shape(bm)===shape(first(frame,"CTieuTKhaiChinh")),"Sai cấu trúc chỉ tiêu đích.");
+ for(const n of ["ctC7_thuNhap","ctC7_tenThueSuat","ctC7_thueSuat"])guard(qttDirect(bm,n).attributes.length===0,"Thuộc tính C7 đích khác mẫu.");
+ guard(d(bm,"ctC7_tenThueSuat").textContent===d(first(frame,"CTieuTKhaiChinh"),"ctC7_tenThueSuat").textContent,"Sai tên thuế suất.");
+ guard(tree(d(bm,"dsThMienThue"))===tree(d(first(frame,"CTieuTKhaiChinh"),"dsThMienThue")),"Sai nhóm miễn thuế.");
+ const ex=d(bm,"dsThMienThue");for(const n of ["ma_loaiMien","ten_loaiMien"])bm.insertBefore(b.importNode(d(am,n),true),ex);ex.remove();
+ bm.insertBefore(b.importNode(d(am,"ctC7"),true),d(bm,"ctC7_thuNhap"));for(const n of ["ctC7_thuNhap","ctC7_tenThueSuat","ctC7_thueSuat"])d(bm,n).remove();}
+ restoreEnvelope(b,a);guard(tree(a.documentElement)===tree(b.documentElement),"Đối chiếu dữ liệu không khớp; đã chặn tải.");guard(!all(result,"CKyDTu").length&&!all(result,"Signature").length,"Chữ ký cũ chưa được loại bỏ.");
+}
+function convertLossless(src,frame,logs,legacy){
+ const doc=src.cloneNode(true);removeSignature(doc);
+ if(legacy){for(const tag of ["HSoKhaiThue","TTinChung","TTinDVu","TTinTKhaiThue","TKhaiThue","pbanTKhaiXML","CTieuTKhaiChinh"]){guard(all(src,tag).length===1 && all(frame,tag).length===1,"Thiếu hoặc trùng khối "+tag+".")}guard(all(src,"PLuc").length<=1,"Trùng khối phụ lục 03/TNDN.")}
+ if(legacy){const m=first(doc,"CTieuTKhaiChinh"),t=first(frame,"CTieuTKhaiChinh"),d=qttDirect;
+ guard(val(frame,"pbanTKhaiXML")==="2.9.4"&&val(frame,"maTKhai")==="892","Sai mẫu đích TNDN.");
+ const c=d(m,"ctC7"),a=d(m,"ma_loaiMien"),b=d(m,"ten_loaiMien");for(const tag of ["ctC7","ma_loaiMien","ten_loaiMien","ctC2","ctC8","ctC8a","ctC9"]){const nodes=qttDirectAll(m,tag);guard(nodes.length===1 && !nodes[0].children.length,"Thiếu, trùng hoặc sai chỉ tiêu "+tag+".")}guard([c,a,b].every(e=>e.attributes.length===0),"Chỉ tiêu có thuộc tính khác mẫu; cần đối chiếu riêng.");guard(c&&a&&b&&!a.textContent.trim()&&!b.textContent.trim()&&d(m,"ctC2").textContent==="0","Cấu trúc miễn thuế khác mẫu; cần kiểm tra riêng.");
+ const income=c.textContent;guard(/^\d+$/.test(income)&&d(m,"ctC8").textContent==="0"&&d(m,"ctC8a").textContent==="0"&&/^\d+$/.test(d(m,"ctC9").textContent)&&(BigInt(income)*20n+50n)/100n===BigInt(d(m,"ctC9").textContent),"Không xác định được thuế suất 20% an toàn.");
+ m.replaceChild(doc.importNode(d(t,"dsThMienThue"),true),a);b.remove();for(const n of ["ctC7_thuNhap","ctC7_tenThueSuat","ctC7_thueSuat"]){const e=doc.importNode(d(t,n),true);if(n==="ctC7_thuNhap")e.textContent=income;m.insertBefore(e,c)}c.remove();guard(shape(m)===shape(t),"Cấu trúc tờ chính khác mẫu đích.");first(doc,"pbanTKhaiXML").textContent=val(frame,"pbanTKhaiXML");
+ }else{guard(val(src,"maTKhai")==="842"&&val(frame,"maTKhai")==="842"&&val(src,"pbanTKhaiXML")===val(frame,"pbanTKhaiXML"),"Sai mẫu 01/GTGT.");for(const n of ["TTinChung","CTieuTKhaiChinh"])guard(shape(first(src,n))===shape(first(frame,n)),"Cấu trúc "+n+" khác mẫu; cần kiểm tra riêng.")}
+ replaceService(doc,frame);verifyLossless(src,doc,frame,legacy);logs.push("ĐỐI CHIẾU ĐẠT: giữ số liệu và toàn bộ phụ lục: "+appendixSignature(doc).join(", "));logs.push("Giữ nguyên thông tin doanh nghiệp và CQT nguồn. Kiểm tra danh mục hành chính và nhập lại HTKK trước khi sử dụng.");return doc;
+}
+
+
 let outReport="", conversionRun=0;
 function resetConversion(){
   conversionRun++;
@@ -719,7 +752,12 @@ document.getElementById("convertBtn").onclick=async()=>{
     let newDoc=parseXml(schema.xml);
     removeSignature(newDoc);
 
-    if(schema.profile && schema.profile.preserveGTGT){
+    const tndn2021=oldInfo.ma==="892" && oldInfo.xmlVersion==="2.5.1";
+    if(tndn2021){
+      guard(legacyTNDN(oldInfo),"03/TNDN XML 2.5.1 hiện chỉ hỗ trợ tờ khai chính thức L00 năm 2021 đã đối chiếu.");
+      newDoc=convertLossless(oldDoc,newDoc,logs,true);
+      logs.push("03/TNDN: năm 2021; thuế suất 20%; giữ nguyên 03-1A/TNDN, 03-2/TNDN, Nghị định 92 theo file nguồn.");
+    }else if(schema.profile && schema.profile.preserveGTGT){
       newDoc=convert01GTGT(oldDoc,newDoc,logs);
     }else if(String(oldInfo.ma||"")==="953" && schema.profile){
       convert05QTTVerifiedFrame(oldDoc,newDoc,logs);
@@ -735,10 +773,11 @@ document.getElementById("convertBtn").onclick=async()=>{
 
     outXml=serialize(newDoc);
     const reloaded=parseXml(outXml);
-    if(schema.profile && schema.profile.preserveGTGT){
-      verify01GTGT(oldDoc,reloaded,parseXml(schema.xml));
+    if(tndn2021 || (schema.profile && schema.profile.preserveGTGT)){
+      if(tndn2021)verifyLossless(oldDoc,reloaded,parseXml(schema.xml),true);
+      else verify01GTGT(oldDoc,reloaded,parseXml(schema.xml));
       logs.push("XML đầu ra đã được đọc lại và đối chiếu thành công.");
-      outReport=["KẾT QUẢ ĐỐI CHIẾU 01/GTGT", "MST: "+oldInfo.mst+" | Kỳ: "+oldInfo.ky, ...logs].join("\n");
+      outReport=[tndn2021?"KẾT QUẢ ĐỐI CHIẾU 03/TNDN NĂM 2021":"KẾT QUẢ ĐỐI CHIẾU 01/GTGT", "MST: "+oldInfo.mst+" | Kỳ: "+oldInfo.ky, ...logs].join("\n");
       document.getElementById("reportBtn").hidden=false;
       document.getElementById("reportBtn").disabled=false;
     }
@@ -752,7 +791,7 @@ document.getElementById("convertBtn").onclick=async()=>{
        <div style="margin-top:6px">Bấm <b>Tải XML mới</b> rồi nhập vào HTKK để kiểm tra.</div>`;
     if(outReport){
       const note=document.createElement("p"); note.className="ok";
-      note.textContent=logs.find(line=>line.startsWith("NQ142:"))+" Đối chiếu toàn bộ dữ liệu: khớp nguồn. Chữ ký số cũ đã bỏ.";
+      note.textContent=logs.find(line=>line.startsWith(tndn2021?"03/TNDN:":"NQ142:"))+" Đối chiếu toàn bộ dữ liệu: khớp nguồn. Chữ ký số cũ đã bỏ.";
       document.getElementById("summary").appendChild(note);
     }
     document.getElementById("log").textContent=logs.join("\n");
